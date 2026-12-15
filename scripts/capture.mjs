@@ -1,0 +1,10 @@
+import {chromium} from '@playwright/test';
+import {writeFile} from 'node:fs/promises';
+const browser=await chromium.launch(),page=await browser.newPage({viewport:{width:1366,height:768}});const base='http://127.0.0.1:4173/agentic-arcade/';
+await page.goto(base);await page.screenshot({path:'evidence/dashboard.png',fullPage:true});await page.locator('#launch').click();await page.locator('#primary').waitFor();await page.screenshot({path:'evidence/ready.png',fullPage:true});
+await page.locator('#primary').click();await page.locator('#primary').click();await page.locator('#details-button').click();await page.screenshot({path:'evidence/paused.png',fullPage:true});
+const tree=await page.locator('main').ariaSnapshot();await writeFile('evidence/accessibility-tree.txt',tree);
+await page.locator('#reset').click();await page.screenshot({path:'evidence/reset.png',fullPage:true});await page.locator('#cancel-reset').click();
+await page.evaluate(()=>document.documentElement.style.fontSize='200%');await page.setViewportSize({width:360,height:800});await page.screenshot({path:'evidence/text-zoom.png',fullPage:true});console.log('200% text zoom horizontal overflow',await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth));
+await page.evaluate(()=>{document.documentElement.style.fontSize='';document.documentElement.style.filter='grayscale(1)';});await page.screenshot({path:'evidence/monochrome.png',fullPage:true});
+await page.route('**/snake-*.js?*',r=>r.abort());await page.reload();await page.getByRole('heading',{name:'Snake could not start'}).waitFor();await page.screenshot({path:'evidence/error.png',fullPage:true});await browser.close();

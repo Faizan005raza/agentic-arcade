@@ -1,0 +1,11 @@
+# Candidate and release operations
+
+Build with pinned Node/npm and `npm ci`; run README checks. Retain the reviewed git SHA, `sha256sum dist/index.html dist/assets/*`, lockfile, logs and this evidence report. Do not rebuild a released candidate with floating dependencies. Local preview is a test environment, not deployed staging.
+
+CI uses read-only contents permission, no deployment credentials and standard `ubuntu-24.04` runners. Repository was verified public on 2026-12-16; GitHub documents standard runners free for public repositories: https://docs.github.com/en/actions/reference/runners/github-hosted-runners . The job refuses private repositories, sets a timeout and does not upload billable artifacts. Review billing/visibility again before changing this policy. No paid runner, external load test or hosting action is configured.
+
+Before production, CEO must obtain independent QA and technical review, user product acceptance, and explicit candidate-bound approval. Agree host eligibility/default domain, logs (categories/retention/access/location/deletion limitations), owner/support hours, escalation, monitoring samples/notification route, observation duration from deployment completion, error/performance thresholds, response deadlines and rollback executor/authority. No unresolved operating value is implied by the proposed GitHub Pages design. Do not change visibility, connect hosting or enable auto deployment.
+
+Serve the **identical** reviewed artifact on the agreed staging origin/base path, verify dashboard → ready → Start → food/score → loss → restart → dashboard, and separately verify controlled win. Rehearse restoring a previous retained artifact with its base configuration and verify revision and journey. For the first release, agree a safe withdrawal/recovery procedure in lieu of a nonexistent known-good release. Storage v1 must remain compatible; rollback never deletes scores.
+
+Only after explicit production go/no-go deploy that artifact, record URL/time/revision, perform live full-game smoke and monitor through the agreed window. Failure, threshold breach or missing monitoring triggers the agreed escalation/rollback; verify the restored artifact and journey. Record support handover acknowledgement. L1–L4 remain open until evidenced. Capacity/load and monthly availability targets N4/N5 are deferred and unachieved.

@@ -1,0 +1,259 @@
+import { test, expect } from "@playwright/test";
+test("built resource retry: five fresh identities, one ready and reusable code", async ({
+  page,
+}) => {
+  const identities: string[] = [];
+  let failures = 5;
+  await page.route("**/snake-*.js?*", (route) => {
+    identities.push(route.request().url());
+    if (failures-- > 0) return route.abort();
+    return route.continue();
+  });
+  await page.goto("./");
+  await page.getByRole("link", { name: "Play Snake" }).click();
+  for (let i = 0; i < 5; i++) {
+    await expect(
+      page.getByRole("heading", { name: "Snake could not start" }),
+    ).toBeVisible();
+    await page.getByRole("button", { name: "Retry", exact: true }).click();
+  }
+  await expect(
+    page.getByRole("heading", { name: "Ready", exact: true }),
+  ).toBeVisible();
+  expect(new Set(identities).size).toBe(6);
+  await expect(page.locator("canvas")).toHaveCount(1);
+  await page.waitForTimeout(450);
+  await expect(
+    page.getByRole("heading", { name: "Ready", exact: true }),
+  ).toBeVisible();
+  await page.getByRole("button", { name: "Start", exact: true }).click();
+  await expect(
+    page.getByRole("heading", { name: "Running", exact: true }),
+  ).toBeVisible();
+  await page.getByRole("link", { name: "Back to games" }).click();
+  await page.getByRole("link", { name: "Play Snake" }).click();
+  await expect(
+    page.getByRole("heading", { name: "Ready", exact: true }),
+  ).toBeVisible();
+  expect(identities).toHaveLength(6);
+});
+test("keyboard controls, exclusions, pause, restart, reset and twenty route cycles", async ({
+  page,
+}) => {
+  await page.goto("./#/games/snake");
+  await page.getByRole("button", { name: "Start", exact: true }).focus();
+  await page.keyboard.press("Enter");
+  const play = page.getByRole("group", { name: "Snake gameplay" });
+  await expect(play).toBeFocused();
+  await page.keyboard.press("ArrowLeft");
+  await expect(page.locator("#accepted")).toHaveText("Last accepted turn: —");
+  await page.keyboard.press("ArrowUp");
+  await expect(page.locator("#accepted")).toHaveText(
+    "Last accepted turn: Up · input 1",
+  );
+  await page.keyboard.press("p");
+  await expect(page.locator("#state")).toContainText("Paused");
+  await page.keyboard.press("ArrowLeft");
+  await expect(page.locator("#accepted")).toHaveText(
+    "Last accepted turn: Up · input 1",
+  );
+  await page.getByRole("button", { name: "Show paused board details" }).click();
+  await expect(page.locator("#details")).toContainText("Length 3");
+  await page.getByRole("button", { name: "Restart", exact: true }).click();
+  await expect(
+    page.getByRole("button", { name: "Start", exact: true }),
+  ).toBeFocused();
+  await expect(page.locator("#accepted")).toHaveText("Last accepted turn: —");
+  await page
+    .getByRole("button", { name: "Reset saved best", exact: true })
+    .click();
+  await page.getByRole("button", { name: "Cancel", exact: true }).click();
+  await page
+    .getByRole("button", { name: "Reset saved best", exact: true })
+    .click();
+  await page.getByRole("button", { name: "Confirm reset" }).click();
+  for (let i = 0; i < 20; i++) {
+    await page.getByRole("button", { name: "Start", exact: true }).click();
+    if (i % 2 === 0) {
+      await page.getByRole("button", { name: "Restart", exact: true }).click();
+    } else {
+      await page.getByRole("link", { name: "Back to games" }).click();
+      await page.getByRole("link", { name: "Play Snake" }).click();
+    }
+    await expect(page.locator("#state")).toHaveText("Ready");
+    await expect(page.locator("canvas")).toHaveCount(1);
+  }
+});
+test("ordinary food/score/loss/reload journey with deterministic RNG, no state setter", async ({
+  page,
+}) => {
+  // Choose food immediately ahead at (9,8): index 134 of 253 free cells.
+  await page.addInitScript(() => {
+    Math.random = () => 134 / 253 + 0.00001;
+  });
+  await page.goto("./#/games/snake");
+  await page.getByRole("button", { name: "Start", exact: true }).click();
+  await expect(page.locator("#score")).toHaveText("10");
+  await expect(page.locator("#best")).toHaveText("10");
+  await expect(
+    page.getByRole("heading", { name: "Game over", exact: true }),
+  ).toBeVisible();
+  await expect(page.locator("#score")).toHaveText("10");
+  await page.reload();
+  await expect(page.locator("#score")).toHaveText("0");
+  await expect(page.locator("#best")).toHaveText("10");
+  await expect(page.locator("#state")).toHaveText("Ready");
+});
+test("responsive layout, state-preserving resize pause and unknown route", async ({
+  page,
+}, info) => {
+  await page.goto("./#/games/snake");
+  await page.getByRole("button", { name: "Start", exact: true }).click();
+  await page.setViewportSize({ width: 360, height: 800 });
+  await expect(page.locator("#state")).toContainText("Paused");
+  for (const size of [
+    { width: 360, height: 800 },
+    { width: 800, height: 360 },
+    { width: 768, height: 1024 },
+  ]) {
+    await page.setViewportSize(size);
+    expect(
+      await page.evaluate(
+        () => document.documentElement.scrollWidth <= innerWidth,
+      ),
+    ).toBe(true);
+    for (const button of await page.locator("button:visible").all()) {
+      const box = await button.boundingBox();
+      expect(box!.width).toBeGreaterThanOrEqual(44);
+      expect(box!.height).toBeGreaterThanOrEqual(44);
+    }
+  }
+  await page.setViewportSize({ width: 360, height: 800 });
+  await page.screenshot({
+    path: `test-results/snake-${info.project.name}.png`,
+    fullPage: true,
+  });
+  await page.goto("./#/missing");
+  await expect(
+    page.getByRole("heading", { name: "Game not found" }),
+  ).toBeFocused();
+});
+
+test("five initializer failures release partial resources and reuse acquired code", async ({
+  page,
+}) => {
+  await page.route("**/snake-*.js?*", async (route) => {
+    const original = await route.fetch();
+    const source = await original.text();
+    // The fixture lives in interception only, never in the candidate artifact.
+    const wrapped =
+      source.replace(/export\s*\{[\s\S]*?\}\s*;?\s*$/, "") +
+      `
+  let failures=5; export async function initialize(root,deps,scope){
+    if(failures-->0){
+      const node=document.createElement('i');node.className='partial';root.append(node);
+      scope.listen(window,'fixture-event',()=>{document.body.dataset.stale='listener';});
+      scope.timeout(()=>{document.body.dataset.stale='timer';},500);
+      scope.observe(root,()=>{});
+      scope.own(()=>node.remove());
+      throw new Error('injected after partial acquisition');
+    }
+    return ${source.match(/(\w+) as initialize/)?.[1]}(root,deps,scope);
+  }`;
+    await route.fulfill({
+      response: original,
+      body: wrapped,
+      contentType: "text/javascript",
+    });
+  });
+  await page.goto("./#/games/snake");
+  for (let i = 0; i < 5; i++) {
+    await expect(
+      page.getByRole("heading", { name: "Snake could not start" }),
+    ).toBeVisible();
+    await expect(page.locator(".attempt,.partial")).toHaveCount(0);
+    await page.evaluate(() => window.dispatchEvent(new Event("fixture-event")));
+    expect(await page.locator("body").getAttribute("data-stale")).toBeNull();
+    await page.getByRole("button", { name: "Retry", exact: true }).click();
+  }
+  await expect(page.locator("#state")).toHaveText("Ready");
+  await page.waitForTimeout(600);
+  expect(await page.locator("body").getAttribute("data-stale")).toBeNull();
+  await expect(page.locator("canvas")).toHaveCount(1);
+});
+
+test("pending initialization times out and late continuation cannot revive abandoned DOM", async ({
+  page,
+}) => {
+  await page.clock.install();
+  await page.route("**/snake-*.js?*", async (route) => {
+    await route.fulfill({
+      contentType: "text/javascript",
+      body: `export async function initialize(root,deps,scope){
+   const node=document.createElement('i');root.append(node);scope.own(()=>node.remove());
+   await new Promise(resolve=>setTimeout(resolve,12000));
+   scope.listen(window,'late-event',()=>{document.body.dataset.stale='late';});
+   scope.timeout(()=>{document.body.dataset.stale='late-timer';},1);
+   if(scope.canCommit())root.append(document.createElement('canvas'));
+   return {dispose:scope.dispose,activate:()=>{document.body.dataset.stale='activate';}};
+  }`,
+    });
+  });
+  await page.goto("./#/games/snake");
+  await expect(page.locator(".attempt i")).toHaveCount(1);
+  await page.clock.runFor(10000);
+  await expect(
+    page.getByRole("heading", { name: "Snake could not start" }),
+  ).toBeVisible();
+  await expect(page.locator(".attempt")).toHaveCount(0);
+  await page.getByRole("link", { name: "Back to games" }).click();
+  await expect(page.locator("#launch")).toBeVisible();
+  await page.clock.runFor(3000);
+  await page.evaluate(() => window.dispatchEvent(new Event("late-event")));
+  expect(await page.locator("body").getAttribute("data-stale")).toBeNull();
+  await expect(page.locator("canvas")).toHaveCount(0);
+});
+
+test("controlled full-board browser win commits final score and locks steering", async ({
+  page,
+}) => {
+  await page.route("**/snake-*.js?*", async (route) => {
+    const response = await route.fetch();
+    const source = await response.text();
+    const snake = [{ x: 0, y: 0 }];
+    for (let y = 1; y < 16; y++) snake.push({ x: 0, y });
+    for (let x = 1; x < 16; x++) {
+      if (x % 2) for (let y = 15; y >= 1; y--) snake.push({ x, y });
+      else for (let y = 1; y < 16; y++) snake.push({ x, y });
+    }
+    for (let x = 15; x >= 2; x--) snake.push({ x, y: 0 });
+    const fixture = {
+      status: "ready",
+      snake,
+      direction: "right",
+      queue: [],
+      food: { x: 1, y: 0 },
+      score: 2520,
+      pauseReason: null,
+    };
+    const pattern =
+      /function (\w+)\((\w+)\) \{\n\tlet (\w+) = \[\n[\s\S]*?\n\}\n(?=function)/;
+    expect(source).toMatch(pattern);
+    const body = source.replace(
+      pattern,
+      (_all, name, arg) =>
+        `function ${name}(${arg}) { return ${JSON.stringify(fixture)}; }\n`,
+    );
+    await route.fulfill({ response, body, contentType: "text/javascript" });
+  });
+  await page.goto("./#/games/snake");
+  await page.getByRole("button", { name: "Start", exact: true }).focus();
+  await page.keyboard.press("Enter");
+  await expect(page.locator("#state")).toHaveText("You won!");
+  await expect(page.locator("#score")).toHaveText("2530");
+  await expect(page.locator("#best")).toHaveText("2530");
+  await expect(page.locator("#state")).toBeFocused();
+  await page.keyboard.press("ArrowUp");
+  await expect(page.locator("#accepted")).toHaveText("Last accepted turn: —");
+  await expect(page.locator("#primary")).toBeDisabled();
+});
