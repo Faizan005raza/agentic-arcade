@@ -19,3 +19,7 @@ With the documented browser cache environment when needed, run `node scripts/end
 Input evidence uses screenshots cropped to the persistent accepted direction/sequence node. Both event receipt and the timestamp obtained after screenshot completion use the same page's monotonic clock; completion is a conservative upper bound for a frame already captured with that acknowledgement. Keep all 100 samples, including slow/uncertain samples, and the matching PNGs. It is not a DOM-commit/rAF paint claim. Compare each viewport separately with the accepted 95/100<=100ms threshold. Preserve earlier runs when changing measurement methods; a new capture cannot retroactively turn an earlier nonpass into a pass.
 
 The recorded `sourceCommit` identifies the source checkout when evidence was collected. Documentation/test-only commits can follow; verify recorded source hashes against the final review head. Artifact hashes identify the particular build, not an assumption that an independently rebuilt bundle is byte-identical.
+
+### Durable endurance check
+
+The Candidate endurance workflow runs on feature-branch pushes, builds the exact head, generates its manifest, and runs `node scripts/endurance-ci.mjs` for ten minutes. It retains the result, manifest and dist as a commit-named CI artifact for 30 days, including on failure. The wrapper checks elapsed duration, page errors and the first 100 tick intervals; inspect handled pauses and all raw intervals separately before claiming stability. This is laboratory CI evidence, not deployed uptime. A running job has no verdict.
