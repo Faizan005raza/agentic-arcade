@@ -5,9 +5,9 @@
     "cpu": "13th Gen Intel(R) Core(TM) i7-1355U",
     "origin": "http://127.0.0.1:4173/agentic-arcade/",
     "network": "10Mbps down, 1Mbps up, 100ms RTT via CDP; no CPU throttle",
-    "date": "2026-12-16T02:40:14.500Z",
+    "date": "2026-12-16T07:26:33.613Z",
     "captureMethod": "Cropped persistent acknowledgement screenshot; screenshot completion and subsequent performance.now bound visible render from above. Same page monotonic clock for event and bound; no rAF-only paint inference.",
-    "manifestSha256": "f37f4aff2c63c3e3e0a6b99aaa16e583b112e5d30811765d8add02a40e7bd8c1"
+    "manifestSha256": "850bdea17548fa0f7b56178daea090d05ef9d15769fc216e6b34957559ee6563"
   },
   "cold": [
     {
@@ -16,8 +16,8 @@
         "height": 768
       },
       "i": 0,
-      "dashboard": 325,
-      "ready": 237
+      "dashboard": 371,
+      "ready": 224
     },
     {
       "viewport": {
@@ -25,8 +25,8 @@
         "height": 768
       },
       "i": 1,
-      "dashboard": 299,
-      "ready": 225
+      "dashboard": 283,
+      "ready": 201
     },
     {
       "viewport": {
@@ -34,8 +34,8 @@
         "height": 768
       },
       "i": 2,
-      "dashboard": 302,
-      "ready": 214
+      "dashboard": 269,
+      "ready": 231
     },
     {
       "viewport": {
@@ -43,25 +43,7 @@
         "height": 768
       },
       "i": 3,
-      "dashboard": 292,
-      "ready": 221
-    },
-    {
-      "viewport": {
-        "width": 1366,
-        "height": 768
-      },
-      "i": 4,
-      "dashboard": 293,
-      "ready": 226
-    },
-    {
-      "viewport": {
-        "width": 1366,
-        "height": 768
-      },
-      "i": 5,
-      "dashboard": 291,
+      "dashboard": 276,
       "ready": 214
     },
     {
@@ -69,17 +51,8 @@
         "width": 1366,
         "height": 768
       },
-      "i": 6,
-      "dashboard": 292,
-      "ready": 222
-    },
-    {
-      "viewport": {
-        "width": 1366,
-        "height": 768
-      },
-      "i": 7,
-      "dashboard": 287,
+      "i": 4,
+      "dashboard": 288,
       "ready": 218
     },
     {
@@ -87,80 +60,26 @@
         "width": 1366,
         "height": 768
       },
-      "i": 8,
-      "dashboard": 291,
-      "ready": 219
+      "i": 5,
+      "dashboard": 275,
+      "ready": 206
     },
     {
       "viewport": {
         "width": 1366,
         "height": 768
       },
-      "i": 9,
-      "dashboard": 306,
-      "ready": 237
+      "i": 6,
+      "dashboard": 254,
+      "ready": 218
     },
     {
       "viewport": {
         "width": 1366,
         "height": 768
       },
-      "i": 10,
-      "dashboard": 283,
-      "ready": 221
-    },
-    {
-      "viewport": {
-        "width": 1366,
-        "height": 768
-      },
-      "i": 11,
-      "dashboard": 287,
-      "ready": 223
-    },
-    {
-      "viewport": {
-        "width": 1366,
-        "height": 768
-      },
-      "i": 12,
-      "dashboard": 298,
-      "ready": 223
-    },
-    {
-      "viewport": {
-        "width": 1366,
-        "height": 768
-      },
-      "i": 13,
-      "dashboard": 298,
-      "ready": 232
-    },
-    {
-      "viewport": {
-        "width": 1366,
-        "height": 768
-      },
-      "i": 14,
-      "dashboard": 285,
-      "ready": 230
-    },
-    {
-      "viewport": {
-        "width": 1366,
-        "height": 768
-      },
-      "i": 15,
-      "dashboard": 280,
-      "ready": 219
-    },
-    {
-      "viewport": {
-        "width": 1366,
-        "height": 768
-      },
-      "i": 16,
-      "dashboard": 294,
+      "i": 7,
+      "dashboard": 261,
       "ready": 212
     },
     {
@@ -168,9 +87,90 @@
         "width": 1366,
         "height": 768
       },
+      "i": 8,
+      "dashboard": 259,
+      "ready": 224
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 9,
+      "dashboard": 265,
+      "ready": 227
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 10,
+      "dashboard": 277,
+      "ready": 224
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 11,
+      "dashboard": 278,
+      "ready": 214
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 12,
+      "dashboard": 265,
+      "ready": 221
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 13,
+      "dashboard": 262,
+      "ready": 218
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 14,
+      "dashboard": 266,
+      "ready": 225
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 15,
+      "dashboard": 262,
+      "ready": 215
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 16,
+      "dashboard": 270,
+      "ready": 226
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
       "i": 17,
-      "dashboard": 282,
-      "ready": 220
+      "dashboard": 272,
+      "ready": 211
     },
     {
       "viewport": {
@@ -178,8 +178,8 @@
         "height": 768
       },
       "i": 18,
-      "dashboard": 293,
-      "ready": 230
+      "dashboard": 265,
+      "ready": 217
     },
     {
       "viewport": {
@@ -187,8 +187,8 @@
         "height": 768
       },
       "i": 19,
-      "dashboard": 282,
-      "ready": 222
+      "dashboard": 275,
+      "ready": 225
     },
     {
       "viewport": {
@@ -196,16 +196,7 @@
         "height": 800
       },
       "i": 0,
-      "dashboard": 315,
-      "ready": 244
-    },
-    {
-      "viewport": {
-        "width": 360,
-        "height": 800
-      },
-      "i": 1,
-      "dashboard": 295,
+      "dashboard": 259,
       "ready": 209
     },
     {
@@ -213,9 +204,18 @@
         "width": 360,
         "height": 800
       },
+      "i": 1,
+      "dashboard": 278,
+      "ready": 218
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
       "i": 2,
-      "dashboard": 287,
-      "ready": 221
+      "dashboard": 276,
+      "ready": 226
     },
     {
       "viewport": {
@@ -223,7 +223,7 @@
         "height": 800
       },
       "i": 3,
-      "dashboard": 289,
+      "dashboard": 258,
       "ready": 219
     },
     {
@@ -232,8 +232,8 @@
         "height": 800
       },
       "i": 4,
-      "dashboard": 287,
-      "ready": 219
+      "dashboard": 274,
+      "ready": 228
     },
     {
       "viewport": {
@@ -241,8 +241,8 @@
         "height": 800
       },
       "i": 5,
-      "dashboard": 284,
-      "ready": 227
+      "dashboard": 269,
+      "ready": 208
     },
     {
       "viewport": {
@@ -250,88 +250,7 @@
         "height": 800
       },
       "i": 6,
-      "dashboard": 289,
-      "ready": 212
-    },
-    {
-      "viewport": {
-        "width": 360,
-        "height": 800
-      },
-      "i": 7,
-      "dashboard": 284,
-      "ready": 213
-    },
-    {
-      "viewport": {
-        "width": 360,
-        "height": 800
-      },
-      "i": 8,
-      "dashboard": 284,
-      "ready": 222
-    },
-    {
-      "viewport": {
-        "width": 360,
-        "height": 800
-      },
-      "i": 9,
-      "dashboard": 288,
-      "ready": 227
-    },
-    {
-      "viewport": {
-        "width": 360,
-        "height": 800
-      },
-      "i": 10,
-      "dashboard": 294,
-      "ready": 220
-    },
-    {
-      "viewport": {
-        "width": 360,
-        "height": 800
-      },
-      "i": 11,
-      "dashboard": 291,
-      "ready": 223
-    },
-    {
-      "viewport": {
-        "width": 360,
-        "height": 800
-      },
-      "i": 12,
-      "dashboard": 293,
-      "ready": 219
-    },
-    {
-      "viewport": {
-        "width": 360,
-        "height": 800
-      },
-      "i": 13,
-      "dashboard": 290,
-      "ready": 214
-    },
-    {
-      "viewport": {
-        "width": 360,
-        "height": 800
-      },
-      "i": 14,
-      "dashboard": 292,
-      "ready": 225
-    },
-    {
-      "viewport": {
-        "width": 360,
-        "height": 800
-      },
-      "i": 15,
-      "dashboard": 292,
+      "dashboard": 276,
       "ready": 216
     },
     {
@@ -339,9 +258,90 @@
         "width": 360,
         "height": 800
       },
+      "i": 7,
+      "dashboard": 282,
+      "ready": 201
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 8,
+      "dashboard": 273,
+      "ready": 216
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 9,
+      "dashboard": 248,
+      "ready": 218
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 10,
+      "dashboard": 263,
+      "ready": 219
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 11,
+      "dashboard": 260,
+      "ready": 221
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 12,
+      "dashboard": 272,
+      "ready": 215
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 13,
+      "dashboard": 267,
+      "ready": 210
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 14,
+      "dashboard": 261,
+      "ready": 230
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 15,
+      "dashboard": 262,
+      "ready": 218
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
       "i": 16,
-      "dashboard": 288,
-      "ready": 227
+      "dashboard": 251,
+      "ready": 222
     },
     {
       "viewport": {
@@ -349,8 +349,8 @@
         "height": 800
       },
       "i": 17,
-      "dashboard": 282,
-      "ready": 227
+      "dashboard": 271,
+      "ready": 223
     },
     {
       "viewport": {
@@ -358,8 +358,8 @@
         "height": 800
       },
       "i": 18,
-      "dashboard": 289,
-      "ready": 225
+      "dashboard": 269,
+      "ready": 213
     },
     {
       "viewport": {
@@ -367,8 +367,8 @@
         "height": 800
       },
       "i": 19,
-      "dashboard": 299,
-      "ready": 234
+      "dashboard": 277,
+      "ready": 230
     }
   ],
   "inputs": [
@@ -381,10 +381,10 @@
       "frame": "frames/1366-0.png",
       "acknowledgement": "Last accepted turn: Down · input 1",
       "source": "arrows",
-      "event": 354.29999999701977,
-      "captureStart": 366.5,
-      "renderUpperBound": 409.09999999403954,
-      "latencyUpperBound": 54.79999999701977
+      "event": 316.29999999981374,
+      "captureStart": 327.5,
+      "renderUpperBound": 371.6000000005588,
+      "latencyUpperBound": 55.30000000074506
     },
     {
       "viewport": {
@@ -395,10 +395,10 @@
       "frame": "frames/1366-1.png",
       "acknowledgement": "Last accepted turn: Left · input 2",
       "source": "arrows",
-      "event": 554.3999999910593,
-      "captureStart": 564.0999999940395,
-      "renderUpperBound": 623.5999999940395,
-      "latencyUpperBound": 69.20000000298023
+      "event": 514,
+      "captureStart": 519.1000000005588,
+      "renderUpperBound": 553,
+      "latencyUpperBound": 39
     },
     {
       "viewport": {
@@ -409,10 +409,10 @@
       "frame": "frames/1366-2.png",
       "acknowledgement": "Last accepted turn: Up · input 3",
       "source": "arrows",
-      "event": 768.6999999880791,
-      "captureStart": 778.3999999910593,
-      "renderUpperBound": 820.7999999970198,
-      "latencyUpperBound": 52.1000000089407
+      "event": 713.5,
+      "captureStart": 720.2999999998137,
+      "renderUpperBound": 765.9000000003725,
+      "latencyUpperBound": 52.40000000037253
     },
     {
       "viewport": {
@@ -423,10 +423,10 @@
       "frame": "frames/1366-3.png",
       "acknowledgement": "Last accepted turn: Right · input 4",
       "source": "arrows",
-      "event": 967.7999999970198,
-      "captureStart": 975.6999999880791,
-      "renderUpperBound": 1022.2999999970198,
-      "latencyUpperBound": 54.5
+      "event": 914.4000000003725,
+      "captureStart": 920.7999999998137,
+      "renderUpperBound": 967.5,
+      "latencyUpperBound": 53.09999999962747
     },
     {
       "viewport": {
@@ -437,10 +437,10 @@
       "frame": "frames/1366-4.png",
       "acknowledgement": "Last accepted turn: Down · input 5",
       "source": "arrows",
-      "event": 1168.5,
-      "captureStart": 1177.699999988079,
-      "renderUpperBound": 1222.5,
-      "latencyUpperBound": 54
+      "event": 1116.2999999998137,
+      "captureStart": 1123.1000000005588,
+      "renderUpperBound": 1167.1000000005588,
+      "latencyUpperBound": 50.80000000074506
     },
     {
       "viewport": {
@@ -451,10 +451,10 @@
       "frame": "frames/1366-5.png",
       "acknowledgement": "Last accepted turn: Left · input 6",
       "source": "arrows",
-      "event": 1368,
-      "captureStart": 1377.199999988079,
-      "renderUpperBound": 1423.5,
-      "latencyUpperBound": 55.5
+      "event": 1315.7999999998137,
+      "captureStart": 1324,
+      "renderUpperBound": 1371.1000000005588,
+      "latencyUpperBound": 55.30000000074506
     },
     {
       "viewport": {
@@ -465,10 +465,10 @@
       "frame": "frames/1366-6.png",
       "acknowledgement": "Last accepted turn: Up · input 7",
       "source": "arrows",
-      "event": 1568.199999988079,
-      "captureStart": 1577,
-      "renderUpperBound": 1623.2999999970198,
-      "latencyUpperBound": 55.1000000089407
+      "event": 1515.2000000001863,
+      "captureStart": 1522.9000000003725,
+      "renderUpperBound": 1569.4000000003725,
+      "latencyUpperBound": 54.200000000186265
     },
     {
       "viewport": {
@@ -479,10 +479,10 @@
       "frame": "frames/1366-7.png",
       "acknowledgement": "Last accepted turn: Right · input 8",
       "source": "arrows",
-      "event": 1768.2999999970198,
-      "captureStart": 1777.0999999940395,
-      "renderUpperBound": 1822.199999988079,
-      "latencyUpperBound": 53.8999999910593
+      "event": 1714.5,
+      "captureStart": 1721.2999999998137,
+      "renderUpperBound": 1769.6000000005588,
+      "latencyUpperBound": 55.10000000055879
     },
     {
       "viewport": {
@@ -493,10 +493,10 @@
       "frame": "frames/1366-8.png",
       "acknowledgement": "Last accepted turn: Down · input 9",
       "source": "arrows",
-      "event": 1967.8999999910593,
-      "captureStart": 1977,
-      "renderUpperBound": 2022.0999999940395,
-      "latencyUpperBound": 54.20000000298023
+      "event": 1933.4000000003725,
+      "captureStart": 1941.6000000005588,
+      "renderUpperBound": 1984.2000000001863,
+      "latencyUpperBound": 50.799999999813735
     },
     {
       "viewport": {
@@ -507,10 +507,10 @@
       "frame": "frames/1366-9.png",
       "acknowledgement": "Last accepted turn: Left · input 10",
       "source": "arrows",
-      "event": 2168.2999999970198,
-      "captureStart": 2177.7999999970198,
-      "renderUpperBound": 2220,
-      "latencyUpperBound": 51.70000000298023
+      "event": 2130.2999999998137,
+      "captureStart": 2135.4000000003725,
+      "renderUpperBound": 2183.2999999998137,
+      "latencyUpperBound": 53
     },
     {
       "viewport": {
@@ -521,10 +521,10 @@
       "frame": "frames/1366-10.png",
       "acknowledgement": "Last accepted turn: Up · input 11",
       "source": "arrows",
-      "event": 2370.3999999910593,
-      "captureStart": 2380.3999999910593,
-      "renderUpperBound": 2420.0999999940395,
-      "latencyUpperBound": 49.70000000298023
+      "event": 2332.4000000003725,
+      "captureStart": 2338.7000000001863,
+      "renderUpperBound": 2385.2999999998137,
+      "latencyUpperBound": 52.89999999944121
     },
     {
       "viewport": {
@@ -535,10 +535,10 @@
       "frame": "frames/1366-11.png",
       "acknowledgement": "Last accepted turn: Right · input 12",
       "source": "arrows",
-      "event": 2569.2999999970198,
-      "captureStart": 2576.0999999940395,
-      "renderUpperBound": 2621.5999999940395,
-      "latencyUpperBound": 52.29999999701977
+      "event": 2533.2999999998137,
+      "captureStart": 2542.2999999998137,
+      "renderUpperBound": 2586.100000000559,
+      "latencyUpperBound": 52.80000000074506
     },
     {
       "viewport": {
@@ -549,10 +549,10 @@
       "frame": "frames/1366-12.png",
       "acknowledgement": "Last accepted turn: Down · input 13",
       "source": "arrows",
-      "event": 2772.8999999910593,
-      "captureStart": 2783.5,
-      "renderUpperBound": 2824.0999999940395,
-      "latencyUpperBound": 51.20000000298023
+      "event": 2730.2000000001863,
+      "captureStart": 2735.7000000001863,
+      "renderUpperBound": 2781.100000000559,
+      "latencyUpperBound": 50.90000000037253
     },
     {
       "viewport": {
@@ -563,10 +563,10 @@
       "frame": "frames/1366-13.png",
       "acknowledgement": "Last accepted turn: Left · input 14",
       "source": "arrows",
-      "event": 2985.7999999970198,
-      "captureStart": 2994.0999999940395,
-      "renderUpperBound": 3039.8999999910593,
-      "latencyUpperBound": 54.099999994039536
+      "event": 2930.2999999998137,
+      "captureStart": 2935.7000000001863,
+      "renderUpperBound": 2965,
+      "latencyUpperBound": 34.700000000186265
     },
     {
       "viewport": {
@@ -577,10 +577,10 @@
       "frame": "frames/1366-14.png",
       "acknowledgement": "Last accepted turn: Up · input 15",
       "source": "arrows",
-      "event": 3186.8999999910593,
-      "captureStart": 3197.5,
-      "renderUpperBound": 3239.0999999940395,
-      "latencyUpperBound": 52.20000000298023
+      "event": 3130.2000000001863,
+      "captureStart": 3135.5,
+      "renderUpperBound": 3164.7999999998137,
+      "latencyUpperBound": 34.59999999962747
     },
     {
       "viewport": {
@@ -591,10 +591,10 @@
       "frame": "frames/1366-15.png",
       "acknowledgement": "Last accepted turn: Right · input 16",
       "source": "arrows",
-      "event": 3384.5,
-      "captureStart": 3394.2999999970198,
-      "renderUpperBound": 3438.199999988079,
-      "latencyUpperBound": 53.69999998807907
+      "event": 3331.2999999998137,
+      "captureStart": 3340.7000000001863,
+      "renderUpperBound": 3381.2000000001863,
+      "latencyUpperBound": 49.90000000037253
     },
     {
       "viewport": {
@@ -605,10 +605,10 @@
       "frame": "frames/1366-16.png",
       "acknowledgement": "Last accepted turn: Down · input 17",
       "source": "arrows",
-      "event": 3585.199999988079,
-      "captureStart": 3594.2999999970198,
-      "renderUpperBound": 3638.0999999940395,
-      "latencyUpperBound": 52.900000005960464
+      "event": 3531.4000000003725,
+      "captureStart": 3539.5,
+      "renderUpperBound": 3583.7999999998137,
+      "latencyUpperBound": 52.39999999944121
     },
     {
       "viewport": {
@@ -619,10 +619,10 @@
       "frame": "frames/1366-17.png",
       "acknowledgement": "Last accepted turn: Left · input 18",
       "source": "arrows",
-      "event": 3784.3999999910593,
-      "captureStart": 3793.199999988079,
-      "renderUpperBound": 3837.8999999910593,
-      "latencyUpperBound": 53.5
+      "event": 3730.2000000001863,
+      "captureStart": 3735.2000000001863,
+      "renderUpperBound": 3765.4000000003725,
+      "latencyUpperBound": 35.200000000186265
     },
     {
       "viewport": {
@@ -633,10 +633,10 @@
       "frame": "frames/1366-18.png",
       "acknowledgement": "Last accepted turn: Up · input 19",
       "source": "arrows",
-      "event": 3983.8999999910593,
-      "captureStart": 3992.5,
-      "renderUpperBound": 4040.5999999940395,
-      "latencyUpperBound": 56.70000000298023
+      "event": 3930.9000000003725,
+      "captureStart": 3937.5,
+      "renderUpperBound": 3981.2999999998137,
+      "latencyUpperBound": 50.39999999944121
     },
     {
       "viewport": {
@@ -647,10 +647,10 @@
       "frame": "frames/1366-19.png",
       "acknowledgement": "Last accepted turn: Right · input 20",
       "source": "arrows",
-      "event": 4185.0999999940395,
-      "captureStart": 4193,
-      "renderUpperBound": 4238.79999999702,
-      "latencyUpperBound": 53.70000000298023
+      "event": 4130.200000000186,
+      "captureStart": 4135.100000000559,
+      "renderUpperBound": 4164.700000000186,
+      "latencyUpperBound": 34.5
     },
     {
       "viewport": {
@@ -661,10 +661,10 @@
       "frame": "frames/1366-20.png",
       "acknowledgement": "Last accepted turn: Down · input 21",
       "source": "arrows",
-      "event": 4390.79999999702,
-      "captureStart": 4407,
-      "renderUpperBound": 4473,
-      "latencyUpperBound": 82.20000000298023
+      "event": 4330.200000000186,
+      "captureStart": 4336.9000000003725,
+      "renderUpperBound": 4383.9000000003725,
+      "latencyUpperBound": 53.700000000186265
     },
     {
       "viewport": {
@@ -675,10 +675,10 @@
       "frame": "frames/1366-21.png",
       "acknowledgement": "Last accepted turn: Left · input 22",
       "source": "arrows",
-      "event": 4585,
-      "captureStart": 4594,
-      "renderUpperBound": 4637.699999988079,
-      "latencyUpperBound": 52.69999998807907
+      "event": 4529.9000000003725,
+      "captureStart": 4535.600000000559,
+      "renderUpperBound": 4569,
+      "latencyUpperBound": 39.09999999962747
     },
     {
       "viewport": {
@@ -689,10 +689,10 @@
       "frame": "frames/1366-22.png",
       "acknowledgement": "Last accepted turn: Up · input 23",
       "source": "arrows",
-      "event": 4801.699999988079,
-      "captureStart": 4810.199999988079,
-      "renderUpperBound": 4854.29999999702,
-      "latencyUpperBound": 52.6000000089407
+      "event": 4733.4000000003725,
+      "captureStart": 4740.5,
+      "renderUpperBound": 4784.600000000559,
+      "latencyUpperBound": 51.200000000186265
     },
     {
       "viewport": {
@@ -703,10 +703,10 @@
       "frame": "frames/1366-23.png",
       "acknowledgement": "Last accepted turn: Right · input 24",
       "source": "arrows",
-      "event": 5001,
-      "captureStart": 5009.29999999702,
-      "renderUpperBound": 5054.29999999702,
-      "latencyUpperBound": 53.29999999701977
+      "event": 4931.4000000003725,
+      "captureStart": 4937.5,
+      "renderUpperBound": 4984.4000000003725,
+      "latencyUpperBound": 53
     },
     {
       "viewport": {
@@ -717,10 +717,10 @@
       "frame": "frames/1366-24.png",
       "acknowledgement": "Last accepted turn: Down · input 25",
       "source": "arrows",
-      "event": 5201.699999988079,
-      "captureStart": 5211.399999991059,
-      "renderUpperBound": 5257.79999999702,
-      "latencyUpperBound": 56.1000000089407
+      "event": 5132,
+      "captureStart": 5139.4000000003725,
+      "renderUpperBound": 5185.700000000186,
+      "latencyUpperBound": 53.700000000186265
     },
     {
       "viewport": {
@@ -731,10 +731,10 @@
       "frame": "frames/1366-25.png",
       "acknowledgement": "Last accepted turn: Left · input 26",
       "source": "wasd",
-      "event": 5400.699999988079,
-      "captureStart": 5409.5999999940395,
-      "renderUpperBound": 5454.29999999702,
-      "latencyUpperBound": 53.6000000089407
+      "event": 5348,
+      "captureStart": 5355.200000000186,
+      "renderUpperBound": 5402,
+      "latencyUpperBound": 54
     },
     {
       "viewport": {
@@ -745,10 +745,10 @@
       "frame": "frames/1366-26.png",
       "acknowledgement": "Last accepted turn: Up · input 27",
       "source": "wasd",
-      "event": 5600.0999999940395,
-      "captureStart": 5607.199999988079,
-      "renderUpperBound": 5653.199999988079,
-      "latencyUpperBound": 53.099999994039536
+      "event": 5547.299999999814,
+      "captureStart": 5554.200000000186,
+      "renderUpperBound": 5602.4000000003725,
+      "latencyUpperBound": 55.10000000055879
     },
     {
       "viewport": {
@@ -759,10 +759,10 @@
       "frame": "frames/1366-27.png",
       "acknowledgement": "Last accepted turn: Right · input 28",
       "source": "wasd",
-      "event": 5802.79999999702,
-      "captureStart": 5811.399999991059,
-      "renderUpperBound": 5874,
-      "latencyUpperBound": 71.20000000298023
+      "event": 5746,
+      "captureStart": 5750.700000000186,
+      "renderUpperBound": 5782.200000000186,
+      "latencyUpperBound": 36.200000000186265
     },
     {
       "viewport": {
@@ -773,10 +773,10 @@
       "frame": "frames/1366-28.png",
       "acknowledgement": "Last accepted turn: Down · input 29",
       "source": "wasd",
-      "event": 6002.5999999940395,
-      "captureStart": 6010.29999999702,
-      "renderUpperBound": 6056.199999988079,
-      "latencyUpperBound": 53.599999994039536
+      "event": 5949,
+      "captureStart": 5959.4000000003725,
+      "renderUpperBound": 5999.5,
+      "latencyUpperBound": 50.5
     },
     {
       "viewport": {
@@ -787,10 +787,10 @@
       "frame": "frames/1366-29.png",
       "acknowledgement": "Last accepted turn: Left · input 30",
       "source": "wasd",
-      "event": 6202,
-      "captureStart": 6210.29999999702,
-      "renderUpperBound": 6255.699999988079,
-      "latencyUpperBound": 53.69999998807907
+      "event": 6146.799999999814,
+      "captureStart": 6152.100000000559,
+      "renderUpperBound": 6183.200000000186,
+      "latencyUpperBound": 36.40000000037253
     },
     {
       "viewport": {
@@ -801,10 +801,10 @@
       "frame": "frames/1366-30.png",
       "acknowledgement": "Last accepted turn: Up · input 31",
       "source": "wasd",
-      "event": 6403.5999999940395,
-      "captureStart": 6411.29999999702,
-      "renderUpperBound": 6452.79999999702,
-      "latencyUpperBound": 49.20000000298023
+      "event": 6346.600000000559,
+      "captureStart": 6351.100000000559,
+      "renderUpperBound": 6384,
+      "latencyUpperBound": 37.39999999944121
     },
     {
       "viewport": {
@@ -815,10 +815,10 @@
       "frame": "frames/1366-31.png",
       "acknowledgement": "Last accepted turn: Right · input 32",
       "source": "wasd",
-      "event": 6601.399999991059,
-      "captureStart": 6608.5999999940395,
-      "renderUpperBound": 6653.5,
-      "latencyUpperBound": 52.1000000089407
+      "event": 6549.600000000559,
+      "captureStart": 6556.200000000186,
+      "renderUpperBound": 6599.700000000186,
+      "latencyUpperBound": 50.09999999962747
     },
     {
       "viewport": {
@@ -829,10 +829,10 @@
       "frame": "frames/1366-32.png",
       "acknowledgement": "Last accepted turn: Down · input 33",
       "source": "wasd",
-      "event": 6801.699999988079,
-      "captureStart": 6811.29999999702,
-      "renderUpperBound": 6854.899999991059,
-      "latencyUpperBound": 53.20000000298023
+      "event": 6747.4000000003725,
+      "captureStart": 6753.299999999814,
+      "renderUpperBound": 6804.100000000559,
+      "latencyUpperBound": 56.700000000186265
     },
     {
       "viewport": {
@@ -843,10 +843,10 @@
       "frame": "frames/1366-33.png",
       "acknowledgement": "Last accepted turn: Left · input 34",
       "source": "wasd",
-      "event": 7002.399999991059,
-      "captureStart": 7011.29999999702,
-      "renderUpperBound": 7055.5999999940395,
-      "latencyUpperBound": 53.20000000298023
+      "event": 6947.200000000186,
+      "captureStart": 6954.600000000559,
+      "renderUpperBound": 6999.600000000559,
+      "latencyUpperBound": 52.40000000037253
     },
     {
       "viewport": {
@@ -857,10 +857,10 @@
       "frame": "frames/1366-34.png",
       "acknowledgement": "Last accepted turn: Up · input 35",
       "source": "wasd",
-      "event": 7217.899999991059,
-      "captureStart": 7225.5999999940395,
-      "renderUpperBound": 7271.79999999702,
-      "latencyUpperBound": 53.900000005960464
+      "event": 7146.200000000186,
+      "captureStart": 7154.100000000559,
+      "renderUpperBound": 7197.5,
+      "latencyUpperBound": 51.299999999813735
     },
     {
       "viewport": {
@@ -871,10 +871,10 @@
       "frame": "frames/1366-35.png",
       "acknowledgement": "Last accepted turn: Right · input 36",
       "source": "wasd",
-      "event": 7419,
-      "captureStart": 7427.29999999702,
-      "renderUpperBound": 7470.399999991059,
-      "latencyUpperBound": 51.3999999910593
+      "event": 7346.700000000186,
+      "captureStart": 7353.799999999814,
+      "renderUpperBound": 7398.299999999814,
+      "latencyUpperBound": 51.59999999962747
     },
     {
       "viewport": {
@@ -885,10 +885,10 @@
       "frame": "frames/1366-36.png",
       "acknowledgement": "Last accepted turn: Down · input 37",
       "source": "wasd",
-      "event": 7619.899999991059,
-      "captureStart": 7630,
-      "renderUpperBound": 7670.0999999940395,
-      "latencyUpperBound": 50.20000000298023
+      "event": 7548.700000000186,
+      "captureStart": 7556.100000000559,
+      "renderUpperBound": 7599.799999999814,
+      "latencyUpperBound": 51.09999999962747
     },
     {
       "viewport": {
@@ -899,10 +899,10 @@
       "frame": "frames/1366-37.png",
       "acknowledgement": "Last accepted turn: Left · input 38",
       "source": "wasd",
-      "event": 7818.5999999940395,
-      "captureStart": 7827.0999999940395,
-      "renderUpperBound": 7869.899999991059,
-      "latencyUpperBound": 51.29999999701977
+      "event": 7747.299999999814,
+      "captureStart": 7754,
+      "renderUpperBound": 7799,
+      "latencyUpperBound": 51.700000000186265
     },
     {
       "viewport": {
@@ -913,10 +913,10 @@
       "frame": "frames/1366-38.png",
       "acknowledgement": "Last accepted turn: Up · input 39",
       "source": "wasd",
-      "event": 8019.79999999702,
-      "captureStart": 8028.29999999702,
-      "renderUpperBound": 8070.399999991059,
-      "latencyUpperBound": 50.599999994039536
+      "event": 7946.700000000186,
+      "captureStart": 7953.200000000186,
+      "renderUpperBound": 7999.700000000186,
+      "latencyUpperBound": 53
     },
     {
       "viewport": {
@@ -927,10 +927,10 @@
       "frame": "frames/1366-39.png",
       "acknowledgement": "Last accepted turn: Right · input 40",
       "source": "wasd",
-      "event": 8219.59999999404,
-      "captureStart": 8228.09999999404,
-      "renderUpperBound": 8272.29999999702,
-      "latencyUpperBound": 52.70000000298023
+      "event": 8148.4000000003725,
+      "captureStart": 8155.9000000003725,
+      "renderUpperBound": 8202,
+      "latencyUpperBound": 53.59999999962747
     },
     {
       "viewport": {
@@ -941,10 +941,10 @@
       "frame": "frames/1366-40.png",
       "acknowledgement": "Last accepted turn: Down · input 41",
       "source": "wasd",
-      "event": 8419.29999999702,
-      "captureStart": 8427.09999999404,
-      "renderUpperBound": 8471.199999988079,
-      "latencyUpperBound": 51.8999999910593
+      "event": 8346.900000000373,
+      "captureStart": 8352.900000000373,
+      "renderUpperBound": 8400.200000000186,
+      "latencyUpperBound": 53.299999999813735
     },
     {
       "viewport": {
@@ -955,10 +955,10 @@
       "frame": "frames/1366-41.png",
       "acknowledgement": "Last accepted turn: Left · input 42",
       "source": "wasd",
-      "event": 8618.79999999702,
-      "captureStart": 8627.29999999702,
-      "renderUpperBound": 8672.29999999702,
-      "latencyUpperBound": 53.5
+      "event": 8548.5,
+      "captureStart": 8557.299999999814,
+      "renderUpperBound": 8599,
+      "latencyUpperBound": 50.5
     },
     {
       "viewport": {
@@ -969,10 +969,10 @@
       "frame": "frames/1366-42.png",
       "acknowledgement": "Last accepted turn: Up · input 43",
       "source": "wasd",
-      "event": 8819.09999999404,
-      "captureStart": 8830,
-      "renderUpperBound": 8872.199999988079,
-      "latencyUpperBound": 53.099999994039536
+      "event": 8763.900000000373,
+      "captureStart": 8772.700000000186,
+      "renderUpperBound": 8815.600000000559,
+      "latencyUpperBound": 51.700000000186265
     },
     {
       "viewport": {
@@ -983,10 +983,10 @@
       "frame": "frames/1366-43.png",
       "acknowledgement": "Last accepted turn: Right · input 44",
       "source": "wasd",
-      "event": 9019.29999999702,
-      "captureStart": 9026.199999988079,
-      "renderUpperBound": 9072.199999988079,
-      "latencyUpperBound": 52.8999999910593
+      "event": 8964.299999999814,
+      "captureStart": 8970.5,
+      "renderUpperBound": 9018.299999999814,
+      "latencyUpperBound": 54
     },
     {
       "viewport": {
@@ -997,10 +997,10 @@
       "frame": "frames/1366-44.png",
       "acknowledgement": "Last accepted turn: Down · input 45",
       "source": "wasd",
-      "event": 9217.79999999702,
-      "captureStart": 9225.699999988079,
-      "renderUpperBound": 9272.09999999404,
-      "latencyUpperBound": 54.29999999701977
+      "event": 9163.600000000559,
+      "captureStart": 9173,
+      "renderUpperBound": 9217.100000000559,
+      "latencyUpperBound": 53.5
     },
     {
       "viewport": {
@@ -1011,10 +1011,10 @@
       "frame": "frames/1366-45.png",
       "acknowledgement": "Last accepted turn: Left · input 46",
       "source": "wasd",
-      "event": 9418.59999999404,
-      "captureStart": 9428.199999988079,
-      "renderUpperBound": 9472.699999988079,
-      "latencyUpperBound": 54.099999994039536
+      "event": 9363.400000000373,
+      "captureStart": 9368.299999999814,
+      "renderUpperBound": 9401.600000000559,
+      "latencyUpperBound": 38.200000000186265
     },
     {
       "viewport": {
@@ -1025,10 +1025,10 @@
       "frame": "frames/1366-46.png",
       "acknowledgement": "Last accepted turn: Up · input 47",
       "source": "wasd",
-      "event": 9620.89999999106,
-      "captureStart": 9630.29999999702,
-      "renderUpperBound": 9671.39999999106,
-      "latencyUpperBound": 50.5
+      "event": 9565.400000000373,
+      "captureStart": 9573.900000000373,
+      "renderUpperBound": 9616.299999999814,
+      "latencyUpperBound": 50.89999999944121
     },
     {
       "viewport": {
@@ -1039,10 +1039,10 @@
       "frame": "frames/1366-47.png",
       "acknowledgement": "Last accepted turn: Right · input 48",
       "source": "wasd",
-      "event": 9834.5,
-      "captureStart": 9842.89999999106,
-      "renderUpperBound": 9887.5,
-      "latencyUpperBound": 53
+      "event": 9764.200000000186,
+      "captureStart": 9770.799999999814,
+      "renderUpperBound": 9815,
+      "latencyUpperBound": 50.799999999813735
     },
     {
       "viewport": {
@@ -1053,10 +1053,10 @@
       "frame": "frames/1366-48.png",
       "acknowledgement": "Last accepted turn: Down · input 49",
       "source": "wasd",
-      "event": 10034.79999999702,
-      "captureStart": 10042.5,
-      "renderUpperBound": 10086.59999999404,
-      "latencyUpperBound": 51.79999999701977
+      "event": 9964,
+      "captureStart": 9969.900000000373,
+      "renderUpperBound": 10023.299999999814,
+      "latencyUpperBound": 59.299999999813735
     },
     {
       "viewport": {
@@ -1067,10 +1067,10 @@
       "frame": "frames/1366-49.png",
       "acknowledgement": "Last accepted turn: Left · input 50",
       "source": "wasd",
-      "event": 10236,
-      "captureStart": 10243.39999999106,
-      "renderUpperBound": 10286.699999988079,
-      "latencyUpperBound": 50.69999998807907
+      "event": 10162.299999999814,
+      "captureStart": 10167.600000000559,
+      "renderUpperBound": 10206.400000000373,
+      "latencyUpperBound": 44.10000000055879
     },
     {
       "viewport": {
@@ -1081,10 +1081,10 @@
       "frame": "frames/1366-50.png",
       "acknowledgement": "Last accepted turn: Up · input 51",
       "source": "pointer",
-      "event": 10471.39999999106,
-      "captureStart": 10482.89999999106,
-      "renderUpperBound": 10523.199999988079,
-      "latencyUpperBound": 51.79999999701977
+      "event": 10402.200000000186,
+      "captureStart": 10410.299999999814,
+      "renderUpperBound": 10450.100000000559,
+      "latencyUpperBound": 47.90000000037253
     },
     {
       "viewport": {
@@ -1095,10 +1095,10 @@
       "frame": "frames/1366-51.png",
       "acknowledgement": "Last accepted turn: Right · input 52",
       "source": "pointer",
-      "event": 10671.199999988079,
-      "captureStart": 10682.59999999404,
-      "renderUpperBound": 10722.199999988079,
-      "latencyUpperBound": 51
+      "event": 10598,
+      "captureStart": 10604.299999999814,
+      "renderUpperBound": 10652.299999999814,
+      "latencyUpperBound": 54.299999999813735
     },
     {
       "viewport": {
@@ -1109,10 +1109,10 @@
       "frame": "frames/1366-52.png",
       "acknowledgement": "Last accepted turn: Down · input 53",
       "source": "pointer",
-      "event": 10869.39999999106,
-      "captureStart": 10877.09999999404,
-      "renderUpperBound": 10922,
-      "latencyUpperBound": 52.6000000089407
+      "event": 10798.600000000559,
+      "captureStart": 10805,
+      "renderUpperBound": 10853.200000000186,
+      "latencyUpperBound": 54.59999999962747
     },
     {
       "viewport": {
@@ -1123,10 +1123,10 @@
       "frame": "frames/1366-53.png",
       "acknowledgement": "Last accepted turn: Left · input 54",
       "source": "pointer",
-      "event": 11069,
-      "captureStart": 11077.59999999404,
-      "renderUpperBound": 11122.79999999702,
-      "latencyUpperBound": 53.79999999701977
+      "event": 10999.400000000373,
+      "captureStart": 11005.299999999814,
+      "renderUpperBound": 11050.299999999814,
+      "latencyUpperBound": 50.89999999944121
     },
     {
       "viewport": {
@@ -1137,10 +1137,10 @@
       "frame": "frames/1366-54.png",
       "acknowledgement": "Last accepted turn: Up · input 55",
       "source": "pointer",
-      "event": 11268.59999999404,
-      "captureStart": 11277,
-      "renderUpperBound": 11322,
-      "latencyUpperBound": 53.400000005960464
+      "event": 11198.299999999814,
+      "captureStart": 11203.5,
+      "renderUpperBound": 11249.700000000186,
+      "latencyUpperBound": 51.40000000037253
     },
     {
       "viewport": {
@@ -1151,10 +1151,10 @@
       "frame": "frames/1366-55.png",
       "acknowledgement": "Last accepted turn: Right · input 56",
       "source": "pointer",
-      "event": 11469.09999999404,
-      "captureStart": 11479.5,
-      "renderUpperBound": 11519.89999999106,
-      "latencyUpperBound": 50.79999999701977
+      "event": 11416.900000000373,
+      "captureStart": 11425.299999999814,
+      "renderUpperBound": 11468.700000000186,
+      "latencyUpperBound": 51.799999999813735
     },
     {
       "viewport": {
@@ -1165,10 +1165,10 @@
       "frame": "frames/1366-56.png",
       "acknowledgement": "Last accepted turn: Down · input 57",
       "source": "pointer",
-      "event": 11669.199999988079,
-      "captureStart": 11677.09999999404,
-      "renderUpperBound": 11722.199999988079,
-      "latencyUpperBound": 53
+      "event": 11614.400000000373,
+      "captureStart": 11620.299999999814,
+      "renderUpperBound": 11666.700000000186,
+      "latencyUpperBound": 52.299999999813735
     },
     {
       "viewport": {
@@ -1179,10 +1179,10 @@
       "frame": "frames/1366-57.png",
       "acknowledgement": "Last accepted turn: Left · input 58",
       "source": "pointer",
-      "event": 11869.199999988079,
-      "captureStart": 11880.29999999702,
-      "renderUpperBound": 11936.199999988079,
-      "latencyUpperBound": 67
+      "event": 11815.799999999814,
+      "captureStart": 11821.600000000559,
+      "renderUpperBound": 11869.400000000373,
+      "latencyUpperBound": 53.60000000055879
     },
     {
       "viewport": {
@@ -1193,10 +1193,10 @@
       "frame": "frames/1366-58.png",
       "acknowledgement": "Last accepted turn: Up · input 59",
       "source": "pointer",
-      "event": 12069.89999999106,
-      "captureStart": 12079.89999999106,
-      "renderUpperBound": 12121.199999988079,
-      "latencyUpperBound": 51.29999999701977
+      "event": 12015.400000000373,
+      "captureStart": 12022.600000000559,
+      "renderUpperBound": 12063.100000000559,
+      "latencyUpperBound": 47.700000000186265
     },
     {
       "viewport": {
@@ -1207,10 +1207,10 @@
       "frame": "frames/1366-59.png",
       "acknowledgement": "Last accepted turn: Right · input 60",
       "source": "pointer",
-      "event": 12269.79999999702,
-      "captureStart": 12279.89999999106,
-      "renderUpperBound": 12322.09999999404,
-      "latencyUpperBound": 52.29999999701977
+      "event": 12213.600000000559,
+      "captureStart": 12220.200000000186,
+      "renderUpperBound": 12265.400000000373,
+      "latencyUpperBound": 51.799999999813735
     },
     {
       "viewport": {
@@ -1221,10 +1221,10 @@
       "frame": "frames/1366-60.png",
       "acknowledgement": "Last accepted turn: Down · input 61",
       "source": "pointer",
-      "event": 12486.79999999702,
-      "captureStart": 12496.59999999404,
-      "renderUpperBound": 12536.09999999404,
-      "latencyUpperBound": 49.29999999701977
+      "event": 12413.100000000559,
+      "captureStart": 12416.900000000373,
+      "renderUpperBound": 12448.200000000186,
+      "latencyUpperBound": 35.09999999962747
     },
     {
       "viewport": {
@@ -1235,10 +1235,10 @@
       "frame": "frames/1366-61.png",
       "acknowledgement": "Last accepted turn: Left · input 62",
       "source": "pointer",
-      "event": 12687.89999999106,
-      "captureStart": 12696.59999999404,
-      "renderUpperBound": 12737.39999999106,
-      "latencyUpperBound": 49.5
+      "event": 12613.400000000373,
+      "captureStart": 12618.600000000559,
+      "renderUpperBound": 12664.700000000186,
+      "latencyUpperBound": 51.299999999813735
     },
     {
       "viewport": {
@@ -1249,10 +1249,10 @@
       "frame": "frames/1366-62.png",
       "acknowledgement": "Last accepted turn: Up · input 63",
       "source": "pointer",
-      "event": 12886.89999999106,
-      "captureStart": 12897.5,
-      "renderUpperBound": 12954.5,
-      "latencyUpperBound": 67.6000000089407
+      "event": 12813.5,
+      "captureStart": 12818.700000000186,
+      "renderUpperBound": 12848.299999999814,
+      "latencyUpperBound": 34.799999999813735
     },
     {
       "viewport": {
@@ -1263,10 +1263,10 @@
       "frame": "frames/1366-63.png",
       "acknowledgement": "Last accepted turn: Right · input 64",
       "source": "pointer",
-      "event": 13088.09999999404,
-      "captureStart": 13097.09999999404,
-      "renderUpperBound": 13138.199999988079,
-      "latencyUpperBound": 50.099999994039536
+      "event": 13015.5,
+      "captureStart": 13022,
+      "renderUpperBound": 13064.600000000559,
+      "latencyUpperBound": 49.10000000055879
     },
     {
       "viewport": {
@@ -1277,10 +1277,10 @@
       "frame": "frames/1366-64.png",
       "acknowledgement": "Last accepted turn: Down · input 65",
       "source": "pointer",
-      "event": 13288.09999999404,
-      "captureStart": 13296.5,
-      "renderUpperBound": 13337.699999988079,
-      "latencyUpperBound": 49.599999994039536
+      "event": 13216.100000000559,
+      "captureStart": 13222,
+      "renderUpperBound": 13266,
+      "latencyUpperBound": 49.89999999944121
     },
     {
       "viewport": {
@@ -1291,10 +1291,10 @@
       "frame": "frames/1366-65.png",
       "acknowledgement": "Last accepted turn: Left · input 66",
       "source": "pointer",
-      "event": 13486.5,
-      "captureStart": 13494.39999999106,
-      "renderUpperBound": 13539,
-      "latencyUpperBound": 52.5
+      "event": 13414.799999999814,
+      "captureStart": 13420.799999999814,
+      "renderUpperBound": 13467.5,
+      "latencyUpperBound": 52.700000000186265
     },
     {
       "viewport": {
@@ -1305,10 +1305,10 @@
       "frame": "frames/1366-66.png",
       "acknowledgement": "Last accepted turn: Up · input 67",
       "source": "pointer",
-      "event": 13686.39999999106,
-      "captureStart": 13694.199999988079,
-      "renderUpperBound": 13738.5,
-      "latencyUpperBound": 52.1000000089407
+      "event": 13614.5,
+      "captureStart": 13620.299999999814,
+      "renderUpperBound": 13669.299999999814,
+      "latencyUpperBound": 54.799999999813735
     },
     {
       "viewport": {
@@ -1319,10 +1319,10 @@
       "frame": "frames/1366-67.png",
       "acknowledgement": "Last accepted turn: Right · input 68",
       "source": "pointer",
-      "event": 13886.59999999404,
-      "captureStart": 13896.5,
-      "renderUpperBound": 13955,
-      "latencyUpperBound": 68.40000000596046
+      "event": 13812.700000000186,
+      "captureStart": 13816.400000000373,
+      "renderUpperBound": 13848.299999999814,
+      "latencyUpperBound": 35.59999999962747
     },
     {
       "viewport": {
@@ -1333,10 +1333,10 @@
       "frame": "frames/1366-68.png",
       "acknowledgement": "Last accepted turn: Down · input 69",
       "source": "pointer",
-      "event": 14087.59999999404,
-      "captureStart": 14098.39999999106,
-      "renderUpperBound": 14138.59999999404,
-      "latencyUpperBound": 51
+      "event": 14018.5,
+      "captureStart": 14025.600000000559,
+      "renderUpperBound": 14066.600000000559,
+      "latencyUpperBound": 48.10000000055879
     },
     {
       "viewport": {
@@ -1347,10 +1347,10 @@
       "frame": "frames/1366-69.png",
       "acknowledgement": "Last accepted turn: Left · input 70",
       "source": "pointer",
-      "event": 14285,
-      "captureStart": 14294.5,
-      "renderUpperBound": 14336.199999988079,
-      "latencyUpperBound": 51.19999998807907
+      "event": 14214.700000000186,
+      "captureStart": 14220.200000000186,
+      "renderUpperBound": 14263.900000000373,
+      "latencyUpperBound": 49.200000000186265
     },
     {
       "viewport": {
@@ -1361,10 +1361,10 @@
       "frame": "frames/1366-70.png",
       "acknowledgement": "Last accepted turn: Up · input 71",
       "source": "pointer",
-      "event": 14487.59999999404,
-      "captureStart": 14499.199999988079,
-      "renderUpperBound": 14554.39999999106,
-      "latencyUpperBound": 66.79999999701977
+      "event": 14412.700000000186,
+      "captureStart": 14417.200000000186,
+      "renderUpperBound": 14447.700000000186,
+      "latencyUpperBound": 35
     },
     {
       "viewport": {
@@ -1375,10 +1375,10 @@
       "frame": "frames/1366-71.png",
       "acknowledgement": "Last accepted turn: Right · input 72",
       "source": "pointer",
-      "event": 14702.199999988079,
-      "captureStart": 14713,
-      "renderUpperBound": 14770.59999999404,
-      "latencyUpperBound": 68.40000000596046
+      "event": 14632.299999999814,
+      "captureStart": 14640.400000000373,
+      "renderUpperBound": 14683.100000000559,
+      "latencyUpperBound": 50.80000000074506
     },
     {
       "viewport": {
@@ -1389,10 +1389,10 @@
       "frame": "frames/1366-72.png",
       "acknowledgement": "Last accepted turn: Down · input 73",
       "source": "pointer",
-      "event": 14903.5,
-      "captureStart": 14913.09999999404,
-      "renderUpperBound": 14970.699999988079,
-      "latencyUpperBound": 67.19999998807907
+      "event": 14832,
+      "captureStart": 14841.299999999814,
+      "renderUpperBound": 14881.400000000373,
+      "latencyUpperBound": 49.40000000037253
     },
     {
       "viewport": {
@@ -1403,10 +1403,10 @@
       "frame": "frames/1366-73.png",
       "acknowledgement": "Last accepted turn: Left · input 74",
       "source": "pointer",
-      "event": 15103.199999988079,
-      "captureStart": 15112.89999999106,
-      "renderUpperBound": 15171.5,
-      "latencyUpperBound": 68.30000001192093
+      "event": 15034,
+      "captureStart": 15040,
+      "renderUpperBound": 15084.299999999814,
+      "latencyUpperBound": 50.299999999813735
     },
     {
       "viewport": {
@@ -1417,10 +1417,10 @@
       "frame": "frames/1366-74.png",
       "acknowledgement": "Last accepted turn: Up · input 75",
       "source": "pointer",
-      "event": 15304.59999999404,
-      "captureStart": 15314.89999999106,
-      "renderUpperBound": 15370.59999999404,
-      "latencyUpperBound": 66
+      "event": 15232.299999999814,
+      "captureStart": 15240.5,
+      "renderUpperBound": 15282.799999999814,
+      "latencyUpperBound": 50.5
     },
     {
       "viewport": {
@@ -1431,10 +1431,10 @@
       "frame": "frames/1366-75.png",
       "acknowledgement": "Last accepted turn: Right · input 76",
       "source": "pointer",
-      "event": 15503.699999988079,
-      "captureStart": 15513.59999999404,
-      "renderUpperBound": 15552.699999988079,
-      "latencyUpperBound": 49
+      "event": 15429.600000000559,
+      "captureStart": 15434.400000000373,
+      "renderUpperBound": 15464.400000000373,
+      "latencyUpperBound": 34.799999999813735
     },
     {
       "viewport": {
@@ -1445,10 +1445,10 @@
       "frame": "frames/1366-76.png",
       "acknowledgement": "Last accepted turn: Down · input 77",
       "source": "pointer",
-      "event": 15703.29999999702,
-      "captureStart": 15713.39999999106,
-      "renderUpperBound": 15771,
-      "latencyUpperBound": 67.70000000298023
+      "event": 15631.700000000186,
+      "captureStart": 15637.900000000373,
+      "renderUpperBound": 15686.799999999814,
+      "latencyUpperBound": 55.09999999962747
     },
     {
       "viewport": {
@@ -1459,10 +1459,10 @@
       "frame": "frames/1366-77.png",
       "acknowledgement": "Last accepted turn: Left · input 78",
       "source": "pointer",
-      "event": 15902.5,
-      "captureStart": 15911.5,
-      "renderUpperBound": 15953.199999988079,
-      "latencyUpperBound": 50.69999998807907
+      "event": 15830.600000000559,
+      "captureStart": 15835,
+      "renderUpperBound": 15864.5,
+      "latencyUpperBound": 33.89999999944121
     },
     {
       "viewport": {
@@ -1473,10 +1473,10 @@
       "frame": "frames/1366-78.png",
       "acknowledgement": "Last accepted turn: Up · input 79",
       "source": "pointer",
-      "event": 16103.29999999702,
-      "captureStart": 16113.79999999702,
-      "renderUpperBound": 16153.09999999404,
-      "latencyUpperBound": 49.79999999701977
+      "event": 16030.400000000373,
+      "captureStart": 16035.700000000186,
+      "renderUpperBound": 16085.600000000559,
+      "latencyUpperBound": 55.200000000186265
     },
     {
       "viewport": {
@@ -1487,10 +1487,10 @@
       "frame": "frames/1366-79.png",
       "acknowledgement": "Last accepted turn: Right · input 80",
       "source": "pointer",
-      "event": 16302.5,
-      "captureStart": 16311,
-      "renderUpperBound": 16354.699999988079,
-      "latencyUpperBound": 52.19999998807907
+      "event": 16232.700000000186,
+      "captureStart": 16237.700000000186,
+      "renderUpperBound": 16281,
+      "latencyUpperBound": 48.299999999813735
     },
     {
       "viewport": {
@@ -1501,10 +1501,10 @@
       "frame": "frames/1366-80.png",
       "acknowledgement": "Last accepted turn: Down · input 81",
       "source": "pointer",
-      "event": 16503.89999999106,
-      "captureStart": 16513.29999999702,
-      "renderUpperBound": 16554.59999999404,
-      "latencyUpperBound": 50.70000000298023
+      "event": 16433,
+      "captureStart": 16438.5,
+      "renderUpperBound": 16483.299999999814,
+      "latencyUpperBound": 50.299999999813735
     },
     {
       "viewport": {
@@ -1515,10 +1515,10 @@
       "frame": "frames/1366-81.png",
       "acknowledgement": "Last accepted turn: Left · input 82",
       "source": "pointer",
-      "event": 16721,
-      "captureStart": 16732.89999999106,
-      "renderUpperBound": 16769.79999999702,
-      "latencyUpperBound": 48.79999999701977
+      "event": 16632.200000000186,
+      "captureStart": 16638.200000000186,
+      "renderUpperBound": 16685,
+      "latencyUpperBound": 52.799999999813735
     },
     {
       "viewport": {
@@ -1529,10 +1529,10 @@
       "frame": "frames/1366-82.png",
       "acknowledgement": "Last accepted turn: Up · input 83",
       "source": "pointer",
-      "event": 16918.19999998808,
-      "captureStart": 16928,
-      "renderUpperBound": 16970.09999999404,
-      "latencyUpperBound": 51.900000005960464
+      "event": 16832.400000000373,
+      "captureStart": 16838.700000000186,
+      "renderUpperBound": 16882,
+      "latencyUpperBound": 49.59999999962747
     },
     {
       "viewport": {
@@ -1543,10 +1543,10 @@
       "frame": "frames/1366-83.png",
       "acknowledgement": "Last accepted turn: Right · input 84",
       "source": "pointer",
-      "event": 17119.09999999404,
-      "captureStart": 17129.89999999106,
-      "renderUpperBound": 17171.69999998808,
-      "latencyUpperBound": 52.599999994039536
+      "event": 17030.900000000373,
+      "captureStart": 17036.60000000056,
+      "renderUpperBound": 17083.299999999814,
+      "latencyUpperBound": 52.39999999944121
     },
     {
       "viewport": {
@@ -1557,10 +1557,10 @@
       "frame": "frames/1366-84.png",
       "acknowledgement": "Last accepted turn: Down · input 85",
       "source": "pointer",
-      "event": 17319.69999998808,
-      "captureStart": 17330.29999999702,
-      "renderUpperBound": 17386.5,
-      "latencyUpperBound": 66.80000001192093
+      "event": 17234.60000000056,
+      "captureStart": 17241.200000000186,
+      "renderUpperBound": 17281.10000000056,
+      "latencyUpperBound": 46.5
     },
     {
       "viewport": {
@@ -1571,10 +1571,10 @@
       "frame": "frames/1366-85.png",
       "acknowledgement": "Last accepted turn: Left · input 86",
       "source": "pointer",
-      "event": 17518.5,
-      "captureStart": 17527.79999999702,
-      "renderUpperBound": 17570.79999999702,
-      "latencyUpperBound": 52.29999999701977
+      "event": 17430.799999999814,
+      "captureStart": 17437,
+      "renderUpperBound": 17481.200000000186,
+      "latencyUpperBound": 50.40000000037253
     },
     {
       "viewport": {
@@ -1585,10 +1585,10 @@
       "frame": "frames/1366-86.png",
       "acknowledgement": "Last accepted turn: Up · input 87",
       "source": "pointer",
-      "event": 17720.29999999702,
-      "captureStart": 17729.59999999404,
-      "renderUpperBound": 17769.19999998808,
-      "latencyUpperBound": 48.8999999910593
+      "event": 17631.900000000373,
+      "captureStart": 17637.799999999814,
+      "renderUpperBound": 17681.60000000056,
+      "latencyUpperBound": 49.700000000186265
     },
     {
       "viewport": {
@@ -1599,10 +1599,10 @@
       "frame": "frames/1366-87.png",
       "acknowledgement": "Last accepted turn: Right · input 88",
       "source": "pointer",
-      "event": 17920,
-      "captureStart": 17927.5,
-      "renderUpperBound": 17970.09999999404,
-      "latencyUpperBound": 50.099999994039536
+      "event": 17847.700000000186,
+      "captureStart": 17852.700000000186,
+      "renderUpperBound": 17900.900000000373,
+      "latencyUpperBound": 53.200000000186265
     },
     {
       "viewport": {
@@ -1613,10 +1613,10 @@
       "frame": "frames/1366-88.png",
       "acknowledgement": "Last accepted turn: Down · input 89",
       "source": "pointer",
-      "event": 18121.09999999404,
-      "captureStart": 18131.89999999106,
-      "renderUpperBound": 18168.69999998808,
-      "latencyUpperBound": 47.599999994039536
+      "event": 18047.900000000373,
+      "captureStart": 18052.799999999814,
+      "renderUpperBound": 18100,
+      "latencyUpperBound": 52.09999999962747
     },
     {
       "viewport": {
@@ -1627,10 +1627,10 @@
       "frame": "frames/1366-89.png",
       "acknowledgement": "Last accepted turn: Left · input 90",
       "source": "pointer",
-      "event": 18321,
-      "captureStart": 18332.39999999106,
-      "renderUpperBound": 18388.5,
-      "latencyUpperBound": 67.5
+      "event": 18251,
+      "captureStart": 18257.799999999814,
+      "renderUpperBound": 18299.299999999814,
+      "latencyUpperBound": 48.299999999813735
     },
     {
       "viewport": {
@@ -1641,10 +1641,10 @@
       "frame": "frames/1366-90.png",
       "acknowledgement": "Last accepted turn: Up · input 91",
       "source": "pointer",
-      "event": 18520.5,
-      "captureStart": 18528.19999998808,
-      "renderUpperBound": 18571.89999999106,
-      "latencyUpperBound": 51.3999999910593
+      "event": 18448.10000000056,
+      "captureStart": 18453.60000000056,
+      "renderUpperBound": 18499.299999999814,
+      "latencyUpperBound": 51.19999999925494
     },
     {
       "viewport": {
@@ -1655,10 +1655,10 @@
       "frame": "frames/1366-91.png",
       "acknowledgement": "Last accepted turn: Right · input 92",
       "source": "pointer",
-      "event": 18720.39999999106,
-      "captureStart": 18731.79999999702,
-      "renderUpperBound": 18790.5,
-      "latencyUpperBound": 70.1000000089407
+      "event": 18649.700000000186,
+      "captureStart": 18655.5,
+      "renderUpperBound": 18699.60000000056,
+      "latencyUpperBound": 49.90000000037253
     },
     {
       "viewport": {
@@ -1669,10 +1669,10 @@
       "frame": "frames/1366-92.png",
       "acknowledgement": "Last accepted turn: Down · input 93",
       "source": "pointer",
-      "event": 18920.79999999702,
-      "captureStart": 18931.39999999106,
-      "renderUpperBound": 18988,
-      "latencyUpperBound": 67.20000000298023
+      "event": 18850.299999999814,
+      "captureStart": 18857.200000000186,
+      "renderUpperBound": 18902.700000000186,
+      "latencyUpperBound": 52.40000000037253
     },
     {
       "viewport": {
@@ -1683,10 +1683,10 @@
       "frame": "frames/1366-93.png",
       "acknowledgement": "Last accepted turn: Left · input 94",
       "source": "pointer",
-      "event": 19120.89999999106,
-      "captureStart": 19131.19999998808,
-      "renderUpperBound": 19172.19999998808,
-      "latencyUpperBound": 51.29999999701977
+      "event": 19048.5,
+      "captureStart": 19057,
+      "renderUpperBound": 19100.200000000186,
+      "latencyUpperBound": 51.700000000186265
     },
     {
       "viewport": {
@@ -1697,10 +1697,10 @@
       "frame": "frames/1366-94.png",
       "acknowledgement": "Last accepted turn: Up · input 95",
       "source": "pointer",
-      "event": 19334.69999998808,
-      "captureStart": 19343.69999998808,
-      "renderUpperBound": 19388.69999998808,
-      "latencyUpperBound": 54
+      "event": 19247.700000000186,
+      "captureStart": 19254.5,
+      "renderUpperBound": 19298.5,
+      "latencyUpperBound": 50.799999999813735
     },
     {
       "viewport": {
@@ -1711,10 +1711,10 @@
       "frame": "frames/1366-95.png",
       "acknowledgement": "Last accepted turn: Right · input 96",
       "source": "pointer",
-      "event": 19535.69999998808,
-      "captureStart": 19544.19999998808,
-      "renderUpperBound": 19587.09999999404,
-      "latencyUpperBound": 51.400000005960464
+      "event": 19449.400000000373,
+      "captureStart": 19456.200000000186,
+      "renderUpperBound": 19497.799999999814,
+      "latencyUpperBound": 48.39999999944121
     },
     {
       "viewport": {
@@ -1725,10 +1725,10 @@
       "frame": "frames/1366-96.png",
       "acknowledgement": "Last accepted turn: Down · input 97",
       "source": "pointer",
-      "event": 19735.79999999702,
-      "captureStart": 19746.29999999702,
-      "renderUpperBound": 19803.89999999106,
-      "latencyUpperBound": 68.09999999403954
+      "event": 19647.799999999814,
+      "captureStart": 19653.900000000373,
+      "renderUpperBound": 19702.10000000056,
+      "latencyUpperBound": 54.30000000074506
     },
     {
       "viewport": {
@@ -1739,10 +1739,10 @@
       "frame": "frames/1366-97.png",
       "acknowledgement": "Last accepted turn: Left · input 98",
       "source": "pointer",
-      "event": 19936.69999998808,
-      "captureStart": 19946.19999998808,
-      "renderUpperBound": 20005,
-      "latencyUpperBound": 68.30000001192093
+      "event": 19848.10000000056,
+      "captureStart": 19853.700000000186,
+      "renderUpperBound": 19898.700000000186,
+      "latencyUpperBound": 50.59999999962747
     },
     {
       "viewport": {
@@ -1753,10 +1753,10 @@
       "frame": "frames/1366-98.png",
       "acknowledgement": "Last accepted turn: Up · input 99",
       "source": "pointer",
-      "event": 20138.09999999404,
-      "captureStart": 20146.19999998808,
-      "renderUpperBound": 20185.89999999106,
-      "latencyUpperBound": 47.79999999701977
+      "event": 20046,
+      "captureStart": 20049.60000000056,
+      "renderUpperBound": 20084.900000000373,
+      "latencyUpperBound": 38.90000000037253
     },
     {
       "viewport": {
@@ -1767,10 +1767,10 @@
       "frame": "frames/1366-99.png",
       "acknowledgement": "Last accepted turn: Right · input 100",
       "source": "pointer",
-      "event": 20336.59999999404,
-      "captureStart": 20346.39999999106,
-      "renderUpperBound": 20386.59999999404,
-      "latencyUpperBound": 50
+      "event": 20245.900000000373,
+      "captureStart": 20252.799999999814,
+      "renderUpperBound": 20296.400000000373,
+      "latencyUpperBound": 50.5
     },
     {
       "viewport": {
@@ -1781,10 +1781,10 @@
       "frame": "frames/360-0.png",
       "acknowledgement": "Last accepted turn: Down · input 1",
       "source": "arrows",
-      "event": 334,
-      "captureStart": 343.5,
-      "renderUpperBound": 389.5,
-      "latencyUpperBound": 55.5
+      "event": 306.79999999981374,
+      "captureStart": 312.29999999981374,
+      "renderUpperBound": 361,
+      "latencyUpperBound": 54.200000000186265
     },
     {
       "viewport": {
@@ -1795,10 +1795,10 @@
       "frame": "frames/360-1.png",
       "acknowledgement": "Last accepted turn: Left · input 2",
       "source": "arrows",
-      "event": 534.2999999970198,
-      "captureStart": 543.2000000029802,
-      "renderUpperBound": 588.8999999910593,
-      "latencyUpperBound": 54.599999994039536
+      "event": 507.90000000037253,
+      "captureStart": 515.1000000005588,
+      "renderUpperBound": 564.2999999998137,
+      "latencyUpperBound": 56.39999999944121
     },
     {
       "viewport": {
@@ -1809,10 +1809,10 @@
       "frame": "frames/360-2.png",
       "acknowledgement": "Last accepted turn: Up · input 3",
       "source": "arrows",
-      "event": 733.7999999970198,
-      "captureStart": 741.3999999910593,
-      "renderUpperBound": 788.0999999940395,
-      "latencyUpperBound": 54.29999999701977
+      "event": 723.6000000005588,
+      "captureStart": 730.5,
+      "renderUpperBound": 775.1000000005588,
+      "latencyUpperBound": 51.5
     },
     {
       "viewport": {
@@ -1823,10 +1823,10 @@
       "frame": "frames/360-3.png",
       "acknowledgement": "Last accepted turn: Right · input 4",
       "source": "arrows",
-      "event": 935.0999999940395,
-      "captureStart": 942.7000000029802,
-      "renderUpperBound": 990.3999999910593,
-      "latencyUpperBound": 55.29999999701977
+      "event": 923.7999999998137,
+      "captureStart": 930,
+      "renderUpperBound": 976.2000000001863,
+      "latencyUpperBound": 52.40000000037253
     },
     {
       "viewport": {
@@ -1837,10 +1837,10 @@
       "frame": "frames/360-4.png",
       "acknowledgement": "Last accepted turn: Down · input 5",
       "source": "arrows",
-      "event": 1152,
-      "captureStart": 1160.2999999970198,
-      "renderUpperBound": 1204.2000000029802,
-      "latencyUpperBound": 52.20000000298023
+      "event": 1126.4000000003725,
+      "captureStart": 1133.2000000001863,
+      "renderUpperBound": 1179.4000000003725,
+      "latencyUpperBound": 53
     },
     {
       "viewport": {
@@ -1851,10 +1851,10 @@
       "frame": "frames/360-5.png",
       "acknowledgement": "Last accepted turn: Left · input 6",
       "source": "arrows",
-      "event": 1352.2999999970198,
-      "captureStart": 1359.7999999970198,
-      "renderUpperBound": 1405.3999999910593,
-      "latencyUpperBound": 53.099999994039536
+      "event": 1322.7000000001863,
+      "captureStart": 1326.2999999998137,
+      "renderUpperBound": 1358,
+      "latencyUpperBound": 35.299999999813735
     },
     {
       "viewport": {
@@ -1865,10 +1865,10 @@
       "frame": "frames/360-6.png",
       "acknowledgement": "Last accepted turn: Up · input 7",
       "source": "arrows",
-      "event": 1552.2999999970198,
-      "captureStart": 1560.0999999940395,
-      "renderUpperBound": 1605.7999999970198,
-      "latencyUpperBound": 53.5
+      "event": 1523.6000000005588,
+      "captureStart": 1529,
+      "renderUpperBound": 1576.6000000005588,
+      "latencyUpperBound": 53
     },
     {
       "viewport": {
@@ -1879,10 +1879,10 @@
       "frame": "frames/360-7.png",
       "acknowledgement": "Last accepted turn: Right · input 8",
       "source": "arrows",
-      "event": 1752.2000000029802,
-      "captureStart": 1759.2000000029802,
-      "renderUpperBound": 1805.5,
-      "latencyUpperBound": 53.29999999701977
+      "event": 1724.4000000003725,
+      "captureStart": 1731,
+      "renderUpperBound": 1778.2999999998137,
+      "latencyUpperBound": 53.89999999944121
     },
     {
       "viewport": {
@@ -1893,10 +1893,10 @@
       "frame": "frames/360-8.png",
       "acknowledgement": "Last accepted turn: Down · input 9",
       "source": "arrows",
-      "event": 1951,
-      "captureStart": 1958.7000000029802,
-      "renderUpperBound": 2005.5999999940395,
-      "latencyUpperBound": 54.599999994039536
+      "event": 1925.1000000005588,
+      "captureStart": 1932.2999999998137,
+      "renderUpperBound": 1975.4000000003725,
+      "latencyUpperBound": 50.299999999813735
     },
     {
       "viewport": {
@@ -1907,10 +1907,10 @@
       "frame": "frames/360-9.png",
       "acknowledgement": "Last accepted turn: Left · input 10",
       "source": "arrows",
-      "event": 2152.3999999910593,
-      "captureStart": 2160,
-      "renderUpperBound": 2205.0999999940395,
-      "latencyUpperBound": 52.70000000298023
+      "event": 2125.600000000559,
+      "captureStart": 2131.100000000559,
+      "renderUpperBound": 2178.7000000001863,
+      "latencyUpperBound": 53.09999999962747
     },
     {
       "viewport": {
@@ -1921,10 +1921,10 @@
       "frame": "frames/360-10.png",
       "acknowledgement": "Last accepted turn: Up · input 11",
       "source": "arrows",
-      "event": 2352,
-      "captureStart": 2360.7999999970198,
-      "renderUpperBound": 2404.7999999970198,
-      "latencyUpperBound": 52.79999999701977
+      "event": 2323.600000000559,
+      "captureStart": 2330.100000000559,
+      "renderUpperBound": 2375,
+      "latencyUpperBound": 51.39999999944121
     },
     {
       "viewport": {
@@ -1935,10 +1935,10 @@
       "frame": "frames/360-11.png",
       "acknowledgement": "Last accepted turn: Right · input 12",
       "source": "arrows",
-      "event": 2551.2000000029802,
-      "captureStart": 2559.2999999970198,
-      "renderUpperBound": 2605.2999999970198,
-      "latencyUpperBound": 54.099999994039536
+      "event": 2522.2999999998137,
+      "captureStart": 2526,
+      "renderUpperBound": 2556.9000000003725,
+      "latencyUpperBound": 34.60000000055879
     },
     {
       "viewport": {
@@ -1949,10 +1949,10 @@
       "frame": "frames/360-12.png",
       "acknowledgement": "Last accepted turn: Down · input 13",
       "source": "arrows",
-      "event": 2752.2000000029802,
-      "captureStart": 2760.3999999910593,
-      "renderUpperBound": 2805,
-      "latencyUpperBound": 52.79999999701977
+      "event": 2722.7999999998137,
+      "captureStart": 2726.5,
+      "renderUpperBound": 2757.100000000559,
+      "latencyUpperBound": 34.30000000074506
     },
     {
       "viewport": {
@@ -1963,10 +1963,10 @@
       "frame": "frames/360-13.png",
       "acknowledgement": "Last accepted turn: Left · input 14",
       "source": "arrows",
-      "event": 2951.7000000029802,
-      "captureStart": 2959.5999999940395,
-      "renderUpperBound": 3005,
-      "latencyUpperBound": 53.29999999701977
+      "event": 2922.2000000001863,
+      "captureStart": 2926.600000000559,
+      "renderUpperBound": 2957.7000000001863,
+      "latencyUpperBound": 35.5
     },
     {
       "viewport": {
@@ -1977,10 +1977,10 @@
       "frame": "frames/360-14.png",
       "acknowledgement": "Last accepted turn: Up · input 15",
       "source": "arrows",
-      "event": 3152.0999999940395,
-      "captureStart": 3160,
-      "renderUpperBound": 3204.5,
-      "latencyUpperBound": 52.400000005960464
+      "event": 3124.4000000003725,
+      "captureStart": 3130.5,
+      "renderUpperBound": 3174.2000000001863,
+      "latencyUpperBound": 49.799999999813735
     },
     {
       "viewport": {
@@ -1991,10 +1991,10 @@
       "frame": "frames/360-15.png",
       "acknowledgement": "Last accepted turn: Right · input 16",
       "source": "arrows",
-      "event": 3368.5999999940395,
-      "captureStart": 3376.2000000029802,
-      "renderUpperBound": 3420.5999999940395,
-      "latencyUpperBound": 52
+      "event": 3322.600000000559,
+      "captureStart": 3326.2000000001863,
+      "renderUpperBound": 3356.7000000001863,
+      "latencyUpperBound": 34.09999999962747
     },
     {
       "viewport": {
@@ -2005,10 +2005,10 @@
       "frame": "frames/360-16.png",
       "acknowledgement": "Last accepted turn: Down · input 17",
       "source": "arrows",
-      "event": 3568.5,
-      "captureStart": 3576.5999999940395,
-      "renderUpperBound": 3620.0999999940395,
-      "latencyUpperBound": 51.599999994039536
+      "event": 3523.4000000003725,
+      "captureStart": 3527.7999999998137,
+      "renderUpperBound": 3557.4000000003725,
+      "latencyUpperBound": 34
     },
     {
       "viewport": {
@@ -2019,10 +2019,10 @@
       "frame": "frames/360-17.png",
       "acknowledgement": "Last accepted turn: Left · input 18",
       "source": "arrows",
-      "event": 3768.7000000029802,
-      "captureStart": 3776.3999999910593,
-      "renderUpperBound": 3821.0999999940395,
-      "latencyUpperBound": 52.3999999910593
+      "event": 3722.9000000003725,
+      "captureStart": 3727.2000000001863,
+      "renderUpperBound": 3757.4000000003725,
+      "latencyUpperBound": 34.5
     },
     {
       "viewport": {
@@ -2033,10 +2033,10 @@
       "frame": "frames/360-18.png",
       "acknowledgement": "Last accepted turn: Up · input 19",
       "source": "arrows",
-      "event": 3968.8999999910593,
-      "captureStart": 3977.5,
-      "renderUpperBound": 4022.2999999970198,
-      "latencyUpperBound": 53.400000005960464
+      "event": 3941.7999999998137,
+      "captureStart": 3949.2000000001863,
+      "renderUpperBound": 3990.100000000559,
+      "latencyUpperBound": 48.30000000074506
     },
     {
       "viewport": {
@@ -2047,10 +2047,10 @@
       "frame": "frames/360-19.png",
       "acknowledgement": "Last accepted turn: Right · input 20",
       "source": "arrows",
-      "event": 4168.399999991059,
-      "captureStart": 4175.29999999702,
-      "renderUpperBound": 4222.20000000298,
-      "latencyUpperBound": 53.80000001192093
+      "event": 4138.799999999814,
+      "captureStart": 4143,
+      "renderUpperBound": 4173.799999999814,
+      "latencyUpperBound": 35
     },
     {
       "viewport": {
@@ -2061,10 +2061,10 @@
       "frame": "frames/360-20.png",
       "acknowledgement": "Last accepted turn: Down · input 21",
       "source": "arrows",
-      "event": 4367.5,
-      "captureStart": 4374.899999991059,
-      "renderUpperBound": 4420.79999999702,
-      "latencyUpperBound": 53.29999999701977
+      "event": 4339.100000000559,
+      "captureStart": 4342.799999999814,
+      "renderUpperBound": 4373.600000000559,
+      "latencyUpperBound": 34.5
     },
     {
       "viewport": {
@@ -2075,10 +2075,10 @@
       "frame": "frames/360-21.png",
       "acknowledgement": "Last accepted turn: Left · input 22",
       "source": "arrows",
-      "event": 4568,
-      "captureStart": 4574.899999991059,
-      "renderUpperBound": 4621.5999999940395,
-      "latencyUpperBound": 53.599999994039536
+      "event": 4539.299999999814,
+      "captureStart": 4543.299999999814,
+      "renderUpperBound": 4574.200000000186,
+      "latencyUpperBound": 34.90000000037253
     },
     {
       "viewport": {
@@ -2089,10 +2089,10 @@
       "frame": "frames/360-22.png",
       "acknowledgement": "Last accepted turn: Up · input 23",
       "source": "arrows",
-      "event": 4768,
-      "captureStart": 4776.5,
-      "renderUpperBound": 4821.70000000298,
-      "latencyUpperBound": 53.70000000298023
+      "event": 4739.5,
+      "captureStart": 4743.200000000186,
+      "renderUpperBound": 4773.299999999814,
+      "latencyUpperBound": 33.799999999813735
     },
     {
       "viewport": {
@@ -2103,10 +2103,10 @@
       "frame": "frames/360-23.png",
       "acknowledgement": "Last accepted turn: Right · input 24",
       "source": "arrows",
-      "event": 4967.20000000298,
-      "captureStart": 4975.70000000298,
-      "renderUpperBound": 5021.79999999702,
-      "latencyUpperBound": 54.599999994039536
+      "event": 4939.100000000559,
+      "captureStart": 4943.100000000559,
+      "renderUpperBound": 4974.5,
+      "latencyUpperBound": 35.39999999944121
     },
     {
       "viewport": {
@@ -2117,10 +2117,10 @@
       "frame": "frames/360-24.png",
       "acknowledgement": "Last accepted turn: Down · input 25",
       "source": "arrows",
-      "event": 5166.79999999702,
-      "captureStart": 5173.29999999702,
-      "renderUpperBound": 5221.399999991059,
-      "latencyUpperBound": 54.599999994039536
+      "event": 5139,
+      "captureStart": 5143.200000000186,
+      "renderUpperBound": 5173.4000000003725,
+      "latencyUpperBound": 34.40000000037253
     },
     {
       "viewport": {
@@ -2131,10 +2131,10 @@
       "frame": "frames/360-25.png",
       "acknowledgement": "Last accepted turn: Left · input 26",
       "source": "wasd",
-      "event": 5366.79999999702,
-      "captureStart": 5374.79999999702,
-      "renderUpperBound": 5419.5999999940395,
-      "latencyUpperBound": 52.79999999701977
+      "event": 5339,
+      "captureStart": 5342.5,
+      "renderUpperBound": 5373.9000000003725,
+      "latencyUpperBound": 34.90000000037253
     },
     {
       "viewport": {
@@ -2145,10 +2145,10 @@
       "frame": "frames/360-26.png",
       "acknowledgement": "Last accepted turn: Up · input 27",
       "source": "wasd",
-      "event": 5567.399999991059,
-      "captureStart": 5575.29999999702,
-      "renderUpperBound": 5620.70000000298,
-      "latencyUpperBound": 53.30000001192093
+      "event": 5539.799999999814,
+      "captureStart": 5546,
+      "renderUpperBound": 5595.100000000559,
+      "latencyUpperBound": 55.30000000074506
     },
     {
       "viewport": {
@@ -2159,10 +2159,10 @@
       "frame": "frames/360-27.png",
       "acknowledgement": "Last accepted turn: Right · input 28",
       "source": "wasd",
-      "event": 5766.79999999702,
-      "captureStart": 5772.0999999940395,
-      "renderUpperBound": 5819.5,
-      "latencyUpperBound": 52.70000000298023
+      "event": 5739.5,
+      "captureStart": 5744,
+      "renderUpperBound": 5774.200000000186,
+      "latencyUpperBound": 34.700000000186265
     },
     {
       "viewport": {
@@ -2173,10 +2173,10 @@
       "frame": "frames/360-28.png",
       "acknowledgement": "Last accepted turn: Down · input 29",
       "source": "wasd",
-      "event": 5984.20000000298,
-      "captureStart": 5992.0999999940395,
-      "renderUpperBound": 6037.399999991059,
-      "latencyUpperBound": 53.19999998807907
+      "event": 5939,
+      "captureStart": 5943.600000000559,
+      "renderUpperBound": 5990.600000000559,
+      "latencyUpperBound": 51.60000000055879
     },
     {
       "viewport": {
@@ -2187,10 +2187,10 @@
       "frame": "frames/360-29.png",
       "acknowledgement": "Last accepted turn: Left · input 30",
       "source": "wasd",
-      "event": 6183.70000000298,
-      "captureStart": 6191.29999999702,
-      "renderUpperBound": 6237.0999999940395,
-      "latencyUpperBound": 53.3999999910593
+      "event": 6141.100000000559,
+      "captureStart": 6148.100000000559,
+      "renderUpperBound": 6194,
+      "latencyUpperBound": 52.89999999944121
     },
     {
       "viewport": {
@@ -2201,10 +2201,10 @@
       "frame": "frames/360-30.png",
       "acknowledgement": "Last accepted turn: Up · input 31",
       "source": "wasd",
-      "event": 6383.899999991059,
-      "captureStart": 6391.5,
-      "renderUpperBound": 6437,
-      "latencyUpperBound": 53.1000000089407
+      "event": 6340.200000000186,
+      "captureStart": 6346.799999999814,
+      "renderUpperBound": 6394.9000000003725,
+      "latencyUpperBound": 54.700000000186265
     },
     {
       "viewport": {
@@ -2215,10 +2215,10 @@
       "frame": "frames/360-31.png",
       "acknowledgement": "Last accepted turn: Right · input 32",
       "source": "wasd",
-      "event": 6584.5999999940395,
-      "captureStart": 6593,
-      "renderUpperBound": 6636.79999999702,
-      "latencyUpperBound": 52.20000000298023
+      "event": 6540.100000000559,
+      "captureStart": 6545.9000000003725,
+      "renderUpperBound": 6596.100000000559,
+      "latencyUpperBound": 56
     },
     {
       "viewport": {
@@ -2229,10 +2229,10 @@
       "frame": "frames/360-32.png",
       "acknowledgement": "Last accepted turn: Down · input 33",
       "source": "wasd",
-      "event": 6783.899999991059,
-      "captureStart": 6792.399999991059,
-      "renderUpperBound": 6837.20000000298,
-      "latencyUpperBound": 53.30000001192093
+      "event": 6741.200000000186,
+      "captureStart": 6746.799999999814,
+      "renderUpperBound": 6793.299999999814,
+      "latencyUpperBound": 52.09999999962747
     },
     {
       "viewport": {
@@ -2243,10 +2243,10 @@
       "frame": "frames/360-33.png",
       "acknowledgement": "Last accepted turn: Left · input 34",
       "source": "wasd",
-      "event": 6983.5999999940395,
-      "captureStart": 6989.899999991059,
-      "renderUpperBound": 7036.79999999702,
-      "latencyUpperBound": 53.20000000298023
+      "event": 6939.799999999814,
+      "captureStart": 6944.799999999814,
+      "renderUpperBound": 6975.700000000186,
+      "latencyUpperBound": 35.90000000037253
     },
     {
       "viewport": {
@@ -2257,10 +2257,10 @@
       "frame": "frames/360-34.png",
       "acknowledgement": "Last accepted turn: Up · input 35",
       "source": "wasd",
-      "event": 7184.20000000298,
-      "captureStart": 7191.5,
-      "renderUpperBound": 7236.20000000298,
-      "latencyUpperBound": 52
+      "event": 7140.299999999814,
+      "captureStart": 7147.4000000003725,
+      "renderUpperBound": 7199.9000000003725,
+      "latencyUpperBound": 59.60000000055879
     },
     {
       "viewport": {
@@ -2271,10 +2271,10 @@
       "frame": "frames/360-35.png",
       "acknowledgement": "Last accepted turn: Right · input 36",
       "source": "wasd",
-      "event": 7384.20000000298,
-      "captureStart": 7391,
-      "renderUpperBound": 7435.79999999702,
-      "latencyUpperBound": 51.599999994039536
+      "event": 7338.700000000186,
+      "captureStart": 7342.200000000186,
+      "renderUpperBound": 7374.799999999814,
+      "latencyUpperBound": 36.09999999962747
     },
     {
       "viewport": {
@@ -2285,10 +2285,10 @@
       "frame": "frames/360-36.png",
       "acknowledgement": "Last accepted turn: Down · input 37",
       "source": "wasd",
-      "event": 7585.0999999940395,
-      "captureStart": 7592.5,
-      "renderUpperBound": 7635.399999991059,
-      "latencyUpperBound": 50.29999999701977
+      "event": 7545.100000000559,
+      "captureStart": 7551.9000000003725,
+      "renderUpperBound": 7593.600000000559,
+      "latencyUpperBound": 48.5
     },
     {
       "viewport": {
@@ -2299,10 +2299,10 @@
       "frame": "frames/360-37.png",
       "acknowledgement": "Last accepted turn: Left · input 38",
       "source": "wasd",
-      "event": 7783.899999991059,
-      "captureStart": 7791.5999999940395,
-      "renderUpperBound": 7835.5999999940395,
-      "latencyUpperBound": 51.70000000298023
+      "event": 7757.799999999814,
+      "captureStart": 7762.600000000559,
+      "renderUpperBound": 7794.4000000003725,
+      "latencyUpperBound": 36.60000000055879
     },
     {
       "viewport": {
@@ -2313,10 +2313,10 @@
       "frame": "frames/360-38.png",
       "acknowledgement": "Last accepted turn: Up · input 39",
       "source": "wasd",
-      "event": 7983.899999991059,
-      "captureStart": 7991.899999991059,
-      "renderUpperBound": 8037,
-      "latencyUpperBound": 53.1000000089407
+      "event": 7955.700000000186,
+      "captureStart": 7959.4000000003725,
+      "renderUpperBound": 7990.9000000003725,
+      "latencyUpperBound": 35.200000000186265
     },
     {
       "viewport": {
@@ -2327,10 +2327,10 @@
       "frame": "frames/360-39.png",
       "acknowledgement": "Last accepted turn: Right · input 40",
       "source": "wasd",
-      "event": 8183.5,
-      "captureStart": 8191.79999999702,
-      "renderUpperBound": 8237.59999999404,
-      "latencyUpperBound": 54.099999994039536
+      "event": 8156.200000000186,
+      "captureStart": 8160.9000000003725,
+      "renderUpperBound": 8190.700000000186,
+      "latencyUpperBound": 34.5
     },
     {
       "viewport": {
@@ -2341,10 +2341,10 @@
       "frame": "frames/360-40.png",
       "acknowledgement": "Last accepted turn: Down · input 41",
       "source": "wasd",
-      "event": 8383.59999999404,
-      "captureStart": 8391.39999999106,
-      "renderUpperBound": 8436.39999999106,
-      "latencyUpperBound": 52.79999999701977
+      "event": 8355.799999999814,
+      "captureStart": 8359.700000000186,
+      "renderUpperBound": 8389.700000000186,
+      "latencyUpperBound": 33.90000000037253
     },
     {
       "viewport": {
@@ -2355,10 +2355,10 @@
       "frame": "frames/360-41.png",
       "acknowledgement": "Last accepted turn: Left · input 42",
       "source": "wasd",
-      "event": 8583.89999999106,
-      "captureStart": 8591.89999999106,
-      "renderUpperBound": 8640,
-      "latencyUpperBound": 56.1000000089407
+      "event": 8555.900000000373,
+      "captureStart": 8559.799999999814,
+      "renderUpperBound": 8590.799999999814,
+      "latencyUpperBound": 34.89999999944121
     },
     {
       "viewport": {
@@ -2369,10 +2369,10 @@
       "frame": "frames/360-42.png",
       "acknowledgement": "Last accepted turn: Up · input 43",
       "source": "wasd",
-      "event": 8801.79999999702,
-      "captureStart": 8811.5,
-      "renderUpperBound": 8852.70000000298,
-      "latencyUpperBound": 50.900000005960464
+      "event": 8756.200000000186,
+      "captureStart": 8760.700000000186,
+      "renderUpperBound": 8791,
+      "latencyUpperBound": 34.799999999813735
     },
     {
       "viewport": {
@@ -2383,10 +2383,10 @@
       "frame": "frames/360-43.png",
       "acknowledgement": "Last accepted turn: Right · input 44",
       "source": "wasd",
-      "event": 9001.59999999404,
-      "captureStart": 9009.89999999106,
-      "renderUpperBound": 9054.09999999404,
-      "latencyUpperBound": 52.5
+      "event": 8955.700000000186,
+      "captureStart": 8959.100000000559,
+      "renderUpperBound": 8990.700000000186,
+      "latencyUpperBound": 35
     },
     {
       "viewport": {
@@ -2397,10 +2397,10 @@
       "frame": "frames/360-44.png",
       "acknowledgement": "Last accepted turn: Down · input 45",
       "source": "wasd",
-      "event": 9202.29999999702,
-      "captureStart": 9209.39999999106,
-      "renderUpperBound": 9254.59999999404,
-      "latencyUpperBound": 52.29999999701977
+      "event": 9155.900000000373,
+      "captureStart": 9160.100000000559,
+      "renderUpperBound": 9190.799999999814,
+      "latencyUpperBound": 34.89999999944121
     },
     {
       "viewport": {
@@ -2411,10 +2411,10 @@
       "frame": "frames/360-45.png",
       "acknowledgement": "Last accepted turn: Left · input 46",
       "source": "wasd",
-      "event": 9401.5,
-      "captureStart": 9409.20000000298,
-      "renderUpperBound": 9454.5,
-      "latencyUpperBound": 53
+      "event": 9355.5,
+      "captureStart": 9359.5,
+      "renderUpperBound": 9390.100000000559,
+      "latencyUpperBound": 34.60000000055879
     },
     {
       "viewport": {
@@ -2425,10 +2425,10 @@
       "frame": "frames/360-46.png",
       "acknowledgement": "Last accepted turn: Up · input 47",
       "source": "wasd",
-      "event": 9601.39999999106,
-      "captureStart": 9608.70000000298,
-      "renderUpperBound": 9655,
-      "latencyUpperBound": 53.6000000089407
+      "event": 9555.299999999814,
+      "captureStart": 9559.299999999814,
+      "renderUpperBound": 9591.100000000559,
+      "latencyUpperBound": 35.80000000074506
     },
     {
       "viewport": {
@@ -2439,10 +2439,10 @@
       "frame": "frames/360-47.png",
       "acknowledgement": "Last accepted turn: Right · input 48",
       "source": "wasd",
-      "event": 9800.29999999702,
-      "captureStart": 9807,
-      "renderUpperBound": 9854,
-      "latencyUpperBound": 53.70000000298023
+      "event": 9756.100000000559,
+      "captureStart": 9760.799999999814,
+      "renderUpperBound": 9790.600000000559,
+      "latencyUpperBound": 34.5
     },
     {
       "viewport": {
@@ -2453,10 +2453,10 @@
       "frame": "frames/360-48.png",
       "acknowledgement": "Last accepted turn: Down · input 49",
       "source": "wasd",
-      "event": 9999.89999999106,
-      "captureStart": 10007.29999999702,
-      "renderUpperBound": 10053.79999999702,
-      "latencyUpperBound": 53.900000005960464
+      "event": 9955.900000000373,
+      "captureStart": 9960.700000000186,
+      "renderUpperBound": 9990.299999999814,
+      "latencyUpperBound": 34.39999999944121
     },
     {
       "viewport": {
@@ -2467,10 +2467,10 @@
       "frame": "frames/360-49.png",
       "acknowledgement": "Last accepted turn: Left · input 50",
       "source": "wasd",
-      "event": 10199.89999999106,
-      "captureStart": 10207.89999999106,
-      "renderUpperBound": 10253.79999999702,
-      "latencyUpperBound": 53.900000005960464
+      "event": 10155.700000000186,
+      "captureStart": 10159.900000000373,
+      "renderUpperBound": 10191.400000000373,
+      "latencyUpperBound": 35.700000000186265
     },
     {
       "viewport": {
@@ -2481,10 +2481,10 @@
       "frame": "frames/360-50.png",
       "acknowledgement": "Last accepted turn: Up · input 51",
       "source": "tap",
-      "event": 10449.5,
-      "captureStart": 10457.29999999702,
-      "renderUpperBound": 10504.89999999106,
-      "latencyUpperBound": 55.3999999910593
+      "event": 10406,
+      "captureStart": 10410.200000000186,
+      "renderUpperBound": 10440.600000000559,
+      "latencyUpperBound": 34.60000000055879
     },
     {
       "viewport": {
@@ -2495,10 +2495,10 @@
       "frame": "frames/360-51.png",
       "acknowledgement": "Last accepted turn: Right · input 52",
       "source": "tap",
-      "event": 10649.39999999106,
-      "captureStart": 10657.39999999106,
-      "renderUpperBound": 10703.09999999404,
-      "latencyUpperBound": 53.70000000298023
+      "event": 10605.700000000186,
+      "captureStart": 10612.799999999814,
+      "renderUpperBound": 10659,
+      "latencyUpperBound": 53.299999999813735
     },
     {
       "viewport": {
@@ -2509,10 +2509,10 @@
       "frame": "frames/360-52.png",
       "acknowledgement": "Last accepted turn: Down · input 53",
       "source": "tap",
-      "event": 10849.59999999404,
-      "captureStart": 10856.5,
-      "renderUpperBound": 10902.29999999702,
-      "latencyUpperBound": 52.70000000298023
+      "event": 10806.5,
+      "captureStart": 10814.400000000373,
+      "renderUpperBound": 10860.5,
+      "latencyUpperBound": 54
     },
     {
       "viewport": {
@@ -2523,10 +2523,10 @@
       "frame": "frames/360-53.png",
       "acknowledgement": "Last accepted turn: Left · input 54",
       "source": "tap",
-      "event": 11050.5,
-      "captureStart": 11059.39999999106,
-      "renderUpperBound": 11102.59999999404,
-      "latencyUpperBound": 52.099999994039536
+      "event": 11006.200000000186,
+      "captureStart": 11013.299999999814,
+      "renderUpperBound": 11062.100000000559,
+      "latencyUpperBound": 55.90000000037253
     },
     {
       "viewport": {
@@ -2537,10 +2537,10 @@
       "frame": "frames/360-54.png",
       "acknowledgement": "Last accepted turn: Up · input 55",
       "source": "tap",
-      "event": 11250.09999999404,
-      "captureStart": 11257.70000000298,
-      "renderUpperBound": 11303.89999999106,
-      "latencyUpperBound": 53.79999999701977
+      "event": 11222.100000000559,
+      "captureStart": 11228.5,
+      "renderUpperBound": 11274.900000000373,
+      "latencyUpperBound": 52.799999999813735
     },
     {
       "viewport": {
@@ -2551,10 +2551,10 @@
       "frame": "frames/360-55.png",
       "acknowledgement": "Last accepted turn: Right · input 56",
       "source": "tap",
-      "event": 11465.79999999702,
-      "captureStart": 11473.29999999702,
-      "renderUpperBound": 11522.39999999106,
-      "latencyUpperBound": 56.599999994039536
+      "event": 11422,
+      "captureStart": 11428.100000000559,
+      "renderUpperBound": 11475.799999999814,
+      "latencyUpperBound": 53.799999999813735
     },
     {
       "viewport": {
@@ -2565,10 +2565,10 @@
       "frame": "frames/360-56.png",
       "acknowledgement": "Last accepted turn: Down · input 57",
       "source": "tap",
-      "event": 11665.09999999404,
-      "captureStart": 11673.20000000298,
-      "renderUpperBound": 11721.39999999106,
-      "latencyUpperBound": 56.29999999701977
+      "event": 11632.100000000559,
+      "captureStart": 11647.299999999814,
+      "renderUpperBound": 11692.799999999814,
+      "latencyUpperBound": 60.69999999925494
     },
     {
       "viewport": {
@@ -2579,10 +2579,10 @@
       "frame": "frames/360-57.png",
       "acknowledgement": "Last accepted turn: Left · input 58",
       "source": "tap",
-      "event": 11864.79999999702,
-      "captureStart": 11873.20000000298,
-      "renderUpperBound": 11922.39999999106,
-      "latencyUpperBound": 57.599999994039536
+      "event": 11821.799999999814,
+      "captureStart": 11827.400000000373,
+      "renderUpperBound": 11859.400000000373,
+      "latencyUpperBound": 37.60000000055879
     },
     {
       "viewport": {
@@ -2593,10 +2593,10 @@
       "frame": "frames/360-58.png",
       "acknowledgement": "Last accepted turn: Up · input 59",
       "source": "tap",
-      "event": 12065,
-      "captureStart": 12072.89999999106,
-      "renderUpperBound": 12120.5,
-      "latencyUpperBound": 55.5
+      "event": 12023.299999999814,
+      "captureStart": 12030.700000000186,
+      "renderUpperBound": 12073.400000000373,
+      "latencyUpperBound": 50.10000000055879
     },
     {
       "viewport": {
@@ -2607,10 +2607,10 @@
       "frame": "frames/360-59.png",
       "acknowledgement": "Last accepted turn: Right · input 60",
       "source": "tap",
-      "event": 12266.5,
-      "captureStart": 12276.5,
-      "renderUpperBound": 12319.5,
-      "latencyUpperBound": 53
+      "event": 12221.200000000186,
+      "captureStart": 12226.200000000186,
+      "renderUpperBound": 12256.799999999814,
+      "latencyUpperBound": 35.59999999962747
     },
     {
       "viewport": {
@@ -2621,10 +2621,10 @@
       "frame": "frames/360-60.png",
       "acknowledgement": "Last accepted turn: Down · input 61",
       "source": "tap",
-      "event": 12465.5,
-      "captureStart": 12473.5,
-      "renderUpperBound": 12519.20000000298,
-      "latencyUpperBound": 53.70000000298023
+      "event": 12423.5,
+      "captureStart": 12431,
+      "renderUpperBound": 12475.5,
+      "latencyUpperBound": 52
     },
     {
       "viewport": {
@@ -2635,10 +2635,10 @@
       "frame": "frames/360-61.png",
       "acknowledgement": "Last accepted turn: Left · input 62",
       "source": "tap",
-      "event": 12665,
-      "captureStart": 12672.39999999106,
-      "renderUpperBound": 12721.70000000298,
-      "latencyUpperBound": 56.70000000298023
+      "event": 12621.900000000373,
+      "captureStart": 12628.299999999814,
+      "renderUpperBound": 12675,
+      "latencyUpperBound": 53.09999999962747
     },
     {
       "viewport": {
@@ -2649,10 +2649,10 @@
       "frame": "frames/360-62.png",
       "acknowledgement": "Last accepted turn: Up · input 63",
       "source": "tap",
-      "event": 12864.70000000298,
-      "captureStart": 12873.5,
-      "renderUpperBound": 12921.29999999702,
-      "latencyUpperBound": 56.599999994039536
+      "event": 12822.200000000186,
+      "captureStart": 12827.200000000186,
+      "renderUpperBound": 12861.200000000186,
+      "latencyUpperBound": 39
     },
     {
       "viewport": {
@@ -2663,10 +2663,10 @@
       "frame": "frames/360-63.png",
       "acknowledgement": "Last accepted turn: Right · input 64",
       "source": "tap",
-      "event": 13065,
-      "captureStart": 13072.79999999702,
-      "renderUpperBound": 13118.70000000298,
-      "latencyUpperBound": 53.70000000298023
+      "event": 13023,
+      "captureStart": 13032.200000000186,
+      "renderUpperBound": 13078.100000000559,
+      "latencyUpperBound": 55.10000000055879
     },
     {
       "viewport": {
@@ -2677,10 +2677,10 @@
       "frame": "frames/360-64.png",
       "acknowledgement": "Last accepted turn: Down · input 65",
       "source": "tap",
-      "event": 13266.20000000298,
-      "captureStart": 13273.70000000298,
-      "renderUpperBound": 13319.89999999106,
-      "latencyUpperBound": 53.69999998807907
+      "event": 13221.799999999814,
+      "captureStart": 13229.700000000186,
+      "renderUpperBound": 13278.5,
+      "latencyUpperBound": 56.700000000186265
     },
     {
       "viewport": {
@@ -2691,10 +2691,10 @@
       "frame": "frames/360-65.png",
       "acknowledgement": "Last accepted turn: Left · input 66",
       "source": "tap",
-      "event": 13466.09999999404,
-      "captureStart": 13474.39999999106,
-      "renderUpperBound": 13519.5,
-      "latencyUpperBound": 53.400000005960464
+      "event": 13422.200000000186,
+      "captureStart": 13430.900000000373,
+      "renderUpperBound": 13476.5,
+      "latencyUpperBound": 54.299999999813735
     },
     {
       "viewport": {
@@ -2705,10 +2705,10 @@
       "frame": "frames/360-66.png",
       "acknowledgement": "Last accepted turn: Up · input 67",
       "source": "tap",
-      "event": 13664.59999999404,
-      "captureStart": 13671.20000000298,
-      "renderUpperBound": 13721.70000000298,
-      "latencyUpperBound": 57.1000000089407
+      "event": 13621.600000000559,
+      "captureStart": 13627.799999999814,
+      "renderUpperBound": 13674.100000000559,
+      "latencyUpperBound": 52.5
     },
     {
       "viewport": {
@@ -2719,10 +2719,10 @@
       "frame": "frames/360-67.png",
       "acknowledgement": "Last accepted turn: Right · input 68",
       "source": "tap",
-      "event": 13883.70000000298,
-      "captureStart": 13891.59999999404,
-      "renderUpperBound": 13938.20000000298,
-      "latencyUpperBound": 54.5
+      "event": 13821.5,
+      "captureStart": 13828.100000000559,
+      "renderUpperBound": 13876.900000000373,
+      "latencyUpperBound": 55.40000000037253
     },
     {
       "viewport": {
@@ -2733,10 +2733,10 @@
       "frame": "frames/360-68.png",
       "acknowledgement": "Last accepted turn: Down · input 69",
       "source": "tap",
-      "event": 14081.79999999702,
-      "captureStart": 14090.5,
-      "renderUpperBound": 14137.70000000298,
-      "latencyUpperBound": 55.900000005960464
+      "event": 14021.5,
+      "captureStart": 14027.400000000373,
+      "renderUpperBound": 14076.400000000373,
+      "latencyUpperBound": 54.90000000037253
     },
     {
       "viewport": {
@@ -2747,10 +2747,10 @@
       "frame": "frames/360-69.png",
       "acknowledgement": "Last accepted turn: Left · input 70",
       "source": "tap",
-      "event": 14282.79999999702,
-      "captureStart": 14290.29999999702,
-      "renderUpperBound": 14338.39999999106,
-      "latencyUpperBound": 55.599999994039536
+      "event": 14239.900000000373,
+      "captureStart": 14245.900000000373,
+      "renderUpperBound": 14292.900000000373,
+      "latencyUpperBound": 53
     },
     {
       "viewport": {
@@ -2761,10 +2761,10 @@
       "frame": "frames/360-70.png",
       "acknowledgement": "Last accepted turn: Up · input 71",
       "source": "tap",
-      "event": 14482.29999999702,
-      "captureStart": 14491.29999999702,
-      "renderUpperBound": 14536,
-      "latencyUpperBound": 53.70000000298023
+      "event": 14437.799999999814,
+      "captureStart": 14441.5,
+      "renderUpperBound": 14474.700000000186,
+      "latencyUpperBound": 36.90000000037253
     },
     {
       "viewport": {
@@ -2775,10 +2775,10 @@
       "frame": "frames/360-71.png",
       "acknowledgement": "Last accepted turn: Right · input 72",
       "source": "tap",
-      "event": 14682.70000000298,
-      "captureStart": 14690.29999999702,
-      "renderUpperBound": 14735.59999999404,
-      "latencyUpperBound": 52.8999999910593
+      "event": 14639.700000000186,
+      "captureStart": 14646.200000000186,
+      "renderUpperBound": 14695,
+      "latencyUpperBound": 55.299999999813735
     },
     {
       "viewport": {
@@ -2789,10 +2789,10 @@
       "frame": "frames/360-72.png",
       "acknowledgement": "Last accepted turn: Down · input 73",
       "source": "tap",
-      "event": 14883.79999999702,
-      "captureStart": 14893.39999999106,
-      "renderUpperBound": 14937.09999999404,
-      "latencyUpperBound": 53.29999999701977
+      "event": 14837.299999999814,
+      "captureStart": 14842.299999999814,
+      "renderUpperBound": 14875.100000000559,
+      "latencyUpperBound": 37.80000000074506
     },
     {
       "viewport": {
@@ -2803,10 +2803,10 @@
       "frame": "frames/360-73.png",
       "acknowledgement": "Last accepted turn: Left · input 74",
       "source": "tap",
-      "event": 15083.09999999404,
-      "captureStart": 15092.5,
-      "renderUpperBound": 15138.09999999404,
-      "latencyUpperBound": 55
+      "event": 15037.5,
+      "captureStart": 15042.600000000559,
+      "renderUpperBound": 15092.900000000373,
+      "latencyUpperBound": 55.40000000037253
     },
     {
       "viewport": {
@@ -2817,10 +2817,10 @@
       "frame": "frames/360-74.png",
       "acknowledgement": "Last accepted turn: Up · input 75",
       "source": "tap",
-      "event": 15283.59999999404,
-      "captureStart": 15291.39999999106,
-      "renderUpperBound": 15339.09999999404,
-      "latencyUpperBound": 55.5
+      "event": 15240.299999999814,
+      "captureStart": 15247,
+      "renderUpperBound": 15290.5,
+      "latencyUpperBound": 50.200000000186265
     },
     {
       "viewport": {
@@ -2831,10 +2831,10 @@
       "frame": "frames/360-75.png",
       "acknowledgement": "Last accepted turn: Right · input 76",
       "source": "tap",
-      "event": 15483.70000000298,
-      "captureStart": 15492.09999999404,
-      "renderUpperBound": 15538.39999999106,
-      "latencyUpperBound": 54.69999998807907
+      "event": 15439.700000000186,
+      "captureStart": 15446.400000000373,
+      "renderUpperBound": 15489.799999999814,
+      "latencyUpperBound": 50.09999999962747
     },
     {
       "viewport": {
@@ -2845,10 +2845,10 @@
       "frame": "frames/360-76.png",
       "acknowledgement": "Last accepted turn: Down · input 77",
       "source": "tap",
-      "event": 15683.59999999404,
-      "captureStart": 15692,
-      "renderUpperBound": 15738.89999999106,
-      "latencyUpperBound": 55.29999999701977
+      "event": 15638.700000000186,
+      "captureStart": 15644.900000000373,
+      "renderUpperBound": 15690.299999999814,
+      "latencyUpperBound": 51.59999999962747
     },
     {
       "viewport": {
@@ -2859,10 +2859,10 @@
       "frame": "frames/360-77.png",
       "acknowledgement": "Last accepted turn: Left · input 78",
       "source": "tap",
-      "event": 15883.59999999404,
-      "captureStart": 15893.59999999404,
-      "renderUpperBound": 15938.89999999106,
-      "latencyUpperBound": 55.29999999701977
+      "event": 15837.400000000373,
+      "captureStart": 15841.100000000559,
+      "renderUpperBound": 15874.100000000559,
+      "latencyUpperBound": 36.700000000186265
     },
     {
       "viewport": {
@@ -2873,10 +2873,10 @@
       "frame": "frames/360-78.png",
       "acknowledgement": "Last accepted turn: Up · input 79",
       "source": "tap",
-      "event": 16082,
-      "captureStart": 16089.39999999106,
-      "renderUpperBound": 16139.20000000298,
-      "latencyUpperBound": 57.20000000298023
+      "event": 16038.900000000373,
+      "captureStart": 16045.299999999814,
+      "renderUpperBound": 16094.5,
+      "latencyUpperBound": 55.59999999962747
     },
     {
       "viewport": {
@@ -2887,10 +2887,10 @@
       "frame": "frames/360-79.png",
       "acknowledgement": "Last accepted turn: Right · input 80",
       "source": "tap",
-      "event": 16300.09999999404,
-      "captureStart": 16308.5,
-      "renderUpperBound": 16352.39999999106,
-      "latencyUpperBound": 52.29999999701977
+      "event": 16238.600000000559,
+      "captureStart": 16245,
+      "renderUpperBound": 16293.100000000559,
+      "latencyUpperBound": 54.5
     },
     {
       "viewport": {
@@ -2901,10 +2901,10 @@
       "frame": "frames/360-80.png",
       "acknowledgement": "Last accepted turn: Down · input 81",
       "source": "tap",
-      "event": 16499.70000000298,
-      "captureStart": 16507.79999999702,
-      "renderUpperBound": 16553.20000000298,
-      "latencyUpperBound": 53.5
+      "event": 16439.900000000373,
+      "captureStart": 16446,
+      "renderUpperBound": 16492.5,
+      "latencyUpperBound": 52.59999999962747
     },
     {
       "viewport": {
@@ -2915,10 +2915,10 @@
       "frame": "frames/360-81.png",
       "acknowledgement": "Last accepted turn: Left · input 82",
       "source": "tap",
-      "event": 16700.5,
-      "captureStart": 16707.20000000298,
-      "renderUpperBound": 16754.89999999106,
-      "latencyUpperBound": 54.3999999910593
+      "event": 16637.799999999814,
+      "captureStart": 16642.400000000373,
+      "renderUpperBound": 16676.900000000373,
+      "latencyUpperBound": 39.10000000055879
     },
     {
       "viewport": {
@@ -2929,10 +2929,10 @@
       "frame": "frames/360-82.png",
       "acknowledgement": "Last accepted turn: Up · input 83",
       "source": "tap",
-      "event": 16900.20000000298,
-      "captureStart": 16910.5,
-      "renderUpperBound": 16954.70000000298,
-      "latencyUpperBound": 54.5
+      "event": 16840.299999999814,
+      "captureStart": 16847.299999999814,
+      "renderUpperBound": 16890.700000000186,
+      "latencyUpperBound": 50.40000000037253
     },
     {
       "viewport": {
@@ -2943,10 +2943,10 @@
       "frame": "frames/360-83.png",
       "acknowledgement": "Last accepted turn: Right · input 84",
       "source": "tap",
-      "event": 17098.20000000298,
-      "captureStart": 17104.89999999106,
-      "renderUpperBound": 17151.5,
-      "latencyUpperBound": 53.29999999701977
+      "event": 17039.400000000373,
+      "captureStart": 17045.10000000056,
+      "renderUpperBound": 17075.5,
+      "latencyUpperBound": 36.09999999962747
     },
     {
       "viewport": {
@@ -2957,10 +2957,10 @@
       "frame": "frames/360-84.png",
       "acknowledgement": "Last accepted turn: Down · input 85",
       "source": "tap",
-      "event": 17302.29999999702,
-      "captureStart": 17315.39999999106,
-      "renderUpperBound": 17372.39999999106,
-      "latencyUpperBound": 70.09999999403954
+      "event": 17239.299999999814,
+      "captureStart": 17246.700000000186,
+      "renderUpperBound": 17291.10000000056,
+      "latencyUpperBound": 51.80000000074506
     },
     {
       "viewport": {
@@ -2971,10 +2971,10 @@
       "frame": "frames/360-85.png",
       "acknowledgement": "Last accepted turn: Left · input 86",
       "source": "tap",
-      "event": 17498.59999999404,
-      "captureStart": 17507.20000000298,
-      "renderUpperBound": 17553.39999999106,
-      "latencyUpperBound": 54.79999999701977
+      "event": 17438,
+      "captureStart": 17444.10000000056,
+      "renderUpperBound": 17477.5,
+      "latencyUpperBound": 39.5
     },
     {
       "viewport": {
@@ -2985,10 +2985,10 @@
       "frame": "frames/360-86.png",
       "acknowledgement": "Last accepted turn: Up · input 87",
       "source": "tap",
-      "event": 17698.09999999404,
-      "captureStart": 17706.39999999106,
-      "renderUpperBound": 17755.29999999702,
-      "latencyUpperBound": 57.20000000298023
+      "event": 17654.200000000186,
+      "captureStart": 17659.200000000186,
+      "renderUpperBound": 17690.299999999814,
+      "latencyUpperBound": 36.09999999962747
     },
     {
       "viewport": {
@@ -2999,10 +2999,10 @@
       "frame": "frames/360-87.png",
       "acknowledgement": "Last accepted turn: Right · input 88",
       "source": "tap",
-      "event": 17898.09999999404,
-      "captureStart": 17910.89999999106,
-      "renderUpperBound": 17969.79999999702,
-      "latencyUpperBound": 71.70000000298023
+      "event": 17855.700000000186,
+      "captureStart": 17861.700000000186,
+      "renderUpperBound": 17909.10000000056,
+      "latencyUpperBound": 53.40000000037253
     },
     {
       "viewport": {
@@ -3013,10 +3013,10 @@
       "frame": "frames/360-88.png",
       "acknowledgement": "Last accepted turn: Down · input 89",
       "source": "tap",
-      "event": 18100,
-      "captureStart": 18109.39999999106,
-      "renderUpperBound": 18155.70000000298,
-      "latencyUpperBound": 55.70000000298023
+      "event": 18055,
+      "captureStart": 18061.10000000056,
+      "renderUpperBound": 18110.5,
+      "latencyUpperBound": 55.5
     },
     {
       "viewport": {
@@ -3027,10 +3027,10 @@
       "frame": "frames/360-89.png",
       "acknowledgement": "Last accepted turn: Left · input 90",
       "source": "tap",
-      "event": 18300.20000000298,
-      "captureStart": 18308,
-      "renderUpperBound": 18354.39999999106,
-      "latencyUpperBound": 54.19999998807907
+      "event": 18255.799999999814,
+      "captureStart": 18262.299999999814,
+      "renderUpperBound": 18310.299999999814,
+      "latencyUpperBound": 54.5
     },
     {
       "viewport": {
@@ -3041,10 +3041,10 @@
       "frame": "frames/360-90.png",
       "acknowledgement": "Last accepted turn: Up · input 91",
       "source": "tap",
-      "event": 18498.59999999404,
-      "captureStart": 18507.09999999404,
-      "renderUpperBound": 18552.09999999404,
-      "latencyUpperBound": 53.5
+      "event": 18454.799999999814,
+      "captureStart": 18459.799999999814,
+      "renderUpperBound": 18493.400000000373,
+      "latencyUpperBound": 38.60000000055879
     },
     {
       "viewport": {
@@ -3055,10 +3055,10 @@
       "frame": "frames/360-91.png",
       "acknowledgement": "Last accepted turn: Right · input 92",
       "source": "tap",
-      "event": 18699.09999999404,
-      "captureStart": 18709,
-      "renderUpperBound": 18756.5,
-      "latencyUpperBound": 57.400000005960464
+      "event": 18654.400000000373,
+      "captureStart": 18659.299999999814,
+      "renderUpperBound": 18690.799999999814,
+      "latencyUpperBound": 36.39999999944121
     },
     {
       "viewport": {
@@ -3069,10 +3069,10 @@
       "frame": "frames/360-92.png",
       "acknowledgement": "Last accepted turn: Down · input 93",
       "source": "tap",
-      "event": 18916.70000000298,
-      "captureStart": 18926,
-      "renderUpperBound": 18969.39999999106,
-      "latencyUpperBound": 52.69999998807907
+      "event": 18857.299999999814,
+      "captureStart": 18864.299999999814,
+      "renderUpperBound": 18911.299999999814,
+      "latencyUpperBound": 54
     },
     {
       "viewport": {
@@ -3083,10 +3083,10 @@
       "frame": "frames/360-93.png",
       "acknowledgement": "Last accepted turn: Left · input 94",
       "source": "tap",
-      "event": 19115.59999999404,
-      "captureStart": 19125.59999999404,
-      "renderUpperBound": 19169.59999999404,
-      "latencyUpperBound": 54
+      "event": 19054,
+      "captureStart": 19059.10000000056,
+      "renderUpperBound": 19094.700000000186,
+      "latencyUpperBound": 40.700000000186265
     },
     {
       "viewport": {
@@ -3097,10 +3097,10 @@
       "frame": "frames/360-94.png",
       "acknowledgement": "Last accepted turn: Up · input 95",
       "source": "tap",
-      "event": 19315,
-      "captureStart": 19323.59999999404,
-      "renderUpperBound": 19369.5,
-      "latencyUpperBound": 54.5
+      "event": 19256.400000000373,
+      "captureStart": 19263.5,
+      "renderUpperBound": 19308.60000000056,
+      "latencyUpperBound": 52.200000000186265
     },
     {
       "viewport": {
@@ -3111,10 +3111,10 @@
       "frame": "frames/360-95.png",
       "acknowledgement": "Last accepted turn: Right · input 96",
       "source": "tap",
-      "event": 19516.59999999404,
-      "captureStart": 19525.70000000298,
-      "renderUpperBound": 19569.89999999106,
-      "latencyUpperBound": 53.29999999701977
+      "event": 19455.5,
+      "captureStart": 19462.200000000186,
+      "renderUpperBound": 19510.60000000056,
+      "latencyUpperBound": 55.10000000055879
     },
     {
       "viewport": {
@@ -3125,10 +3125,10 @@
       "frame": "frames/360-96.png",
       "acknowledgement": "Last accepted turn: Down · input 97",
       "source": "tap",
-      "event": 19716.70000000298,
-      "captureStart": 19725.89999999106,
-      "renderUpperBound": 19771.5,
-      "latencyUpperBound": 54.79999999701977
+      "event": 19657.5,
+      "captureStart": 19665.900000000373,
+      "renderUpperBound": 19709,
+      "latencyUpperBound": 51.5
     },
     {
       "viewport": {
@@ -3139,10 +3139,10 @@
       "frame": "frames/360-97.png",
       "acknowledgement": "Last accepted turn: Left · input 98",
       "source": "tap",
-      "event": 19917.09999999404,
-      "captureStart": 19926.29999999702,
-      "renderUpperBound": 19972.59999999404,
-      "latencyUpperBound": 55.5
+      "event": 19855,
+      "captureStart": 19862.10000000056,
+      "renderUpperBound": 19911.799999999814,
+      "latencyUpperBound": 56.799999999813735
     },
     {
       "viewport": {
@@ -3153,10 +3153,10 @@
       "frame": "frames/360-98.png",
       "acknowledgement": "Last accepted turn: Up · input 99",
       "source": "tap",
-      "event": 20117.09999999404,
-      "captureStart": 20125.09999999404,
-      "renderUpperBound": 20172.5,
-      "latencyUpperBound": 55.400000005960464
+      "event": 20054.200000000186,
+      "captureStart": 20060.700000000186,
+      "renderUpperBound": 20111.200000000186,
+      "latencyUpperBound": 57
     },
     {
       "viewport": {
@@ -3167,10 +3167,10 @@
       "frame": "frames/360-99.png",
       "acknowledgement": "Last accepted turn: Right · input 100",
       "source": "tap",
-      "event": 20317.20000000298,
-      "captureStart": 20325.29999999702,
-      "renderUpperBound": 20370.79999999702,
-      "latencyUpperBound": 53.599999994039536
+      "event": 20256.400000000373,
+      "captureStart": 20263.900000000373,
+      "renderUpperBound": 20308.200000000186,
+      "latencyUpperBound": 51.799999999813735
     }
   ],
   "ticks": [
@@ -3181,517 +3181,522 @@
       },
       "records": [
         {
-          "t": 68.59999999403954,
+          "t": 53.299999999813735,
           "x": 258,
           "y": 258
         },
         {
-          "t": 86.3999999910593,
+          "t": 55.90000000037253,
           "x": 258,
           "y": 258
         },
         {
-          "t": 139,
+          "t": 56.90000000037253,
           "x": 258,
           "y": 258
         },
         {
-          "t": 341.19999998807907,
+          "t": 99.20000000018626,
+          "x": 258,
+          "y": 258
+        },
+        {
+          "t": 301.6000000005588,
           "x": 290,
           "y": 258
         },
         {
-          "t": 546.6999999880791,
+          "t": 503.29999999981374,
           "x": 290,
           "y": 290
         },
         {
-          "t": 748.5999999940395,
+          "t": 704.1000000005588,
           "x": 258,
           "y": 290
         },
         {
-          "t": 950.5,
-          "x": 258,
-          "y": 258
-        },
-        {
-          "t": 1152,
-          "x": 290,
-          "y": 258
-        },
-        {
-          "t": 1353.7999999970198,
-          "x": 290,
-          "y": 290
-        },
-        {
-          "t": 1554.8999999910593,
-          "x": 258,
-          "y": 290
-        },
-        {
-          "t": 1756.3999999910593,
+          "t": 904.9000000003725,
           "x": 258,
           "y": 258
         },
         {
-          "t": 1957.699999988079,
+          "t": 1105.9000000003725,
           "x": 290,
           "y": 258
         },
         {
-          "t": 2158.8999999910593,
+          "t": 1307.1000000005588,
           "x": 290,
           "y": 290
         },
         {
-          "t": 2360.2999999970198,
+          "t": 1508.5,
           "x": 258,
           "y": 290
         },
         {
-          "t": 2561.8999999910593,
-          "x": 258,
-          "y": 258
-        },
-        {
-          "t": 2763.699999988079,
-          "x": 290,
-          "y": 258
-        },
-        {
-          "t": 2964.8999999910593,
-          "x": 290,
-          "y": 290
-        },
-        {
-          "t": 3166.5999999940395,
-          "x": 258,
-          "y": 290
-        },
-        {
-          "t": 3368.0999999940395,
+          "t": 1709.7999999998137,
           "x": 258,
           "y": 258
         },
         {
-          "t": 3569.699999988079,
+          "t": 1910.7000000001863,
           "x": 290,
           "y": 258
         },
         {
-          "t": 3770.8999999910593,
+          "t": 2111.7000000001863,
           "x": 290,
           "y": 290
         },
         {
-          "t": 3972.0999999940395,
+          "t": 2313.100000000559,
           "x": 258,
           "y": 290
         },
         {
-          "t": 4173.29999999702,
-          "x": 258,
-          "y": 258
-        },
-        {
-          "t": 4378,
-          "x": 290,
-          "y": 258
-        },
-        {
-          "t": 4579.29999999702,
-          "x": 290,
-          "y": 290
-        },
-        {
-          "t": 4780.399999991059,
-          "x": 258,
-          "y": 290
-        },
-        {
-          "t": 4981.29999999702,
+          "t": 2514.2999999998137,
           "x": 258,
           "y": 258
         },
         {
-          "t": 5182.29999999702,
+          "t": 2715,
           "x": 290,
           "y": 258
         },
         {
-          "t": 5383.5,
+          "t": 2915.7999999998137,
           "x": 290,
           "y": 290
         },
         {
-          "t": 5584.399999991059,
+          "t": 3116.5,
           "x": 258,
           "y": 290
         },
         {
-          "t": 5785.399999991059,
-          "x": 258,
-          "y": 258
-        },
-        {
-          "t": 5987.0999999940395,
-          "x": 290,
-          "y": 258
-        },
-        {
-          "t": 6188.699999988079,
-          "x": 290,
-          "y": 290
-        },
-        {
-          "t": 6390,
-          "x": 258,
-          "y": 290
-        },
-        {
-          "t": 6591.79999999702,
+          "t": 3317.5,
           "x": 258,
           "y": 258
         },
         {
-          "t": 6792.79999999702,
+          "t": 3518.5,
           "x": 290,
           "y": 258
         },
         {
-          "t": 6995.0999999940395,
+          "t": 3719.2999999998137,
           "x": 290,
           "y": 290
         },
         {
-          "t": 7197.199999988079,
+          "t": 3920.100000000559,
           "x": 258,
           "y": 290
         },
         {
-          "t": 7398.199999988079,
-          "x": 258,
-          "y": 258
-        },
-        {
-          "t": 7599,
-          "x": 290,
-          "y": 258
-        },
-        {
-          "t": 7800,
-          "x": 290,
-          "y": 290
-        },
-        {
-          "t": 8000.899999991059,
-          "x": 258,
-          "y": 290
-        },
-        {
-          "t": 8202,
+          "t": 4120.9000000003725,
           "x": 258,
           "y": 258
         },
         {
-          "t": 8403.199999988079,
+          "t": 4321.9000000003725,
           "x": 290,
           "y": 258
         },
         {
-          "t": 8604.59999999404,
+          "t": 4522.600000000559,
           "x": 290,
           "y": 290
         },
         {
-          "t": 8805.5,
+          "t": 4723.700000000186,
           "x": 258,
           "y": 290
         },
         {
-          "t": 9007.199999988079,
-          "x": 258,
-          "y": 258
-        },
-        {
-          "t": 9209,
-          "x": 290,
-          "y": 258
-        },
-        {
-          "t": 9410.5,
-          "x": 290,
-          "y": 290
-        },
-        {
-          "t": 9612.29999999702,
-          "x": 258,
-          "y": 290
-        },
-        {
-          "t": 9813.39999999106,
+          "t": 4925.200000000186,
           "x": 258,
           "y": 258
         },
         {
-          "t": 10014.699999988079,
+          "t": 5126.5,
           "x": 290,
           "y": 258
         },
         {
-          "t": 10215.59999999404,
+          "t": 5327.5,
           "x": 290,
           "y": 290
         },
         {
-          "t": 10416.5,
+          "t": 5528.200000000186,
           "x": 258,
           "y": 290
         },
         {
-          "t": 10617.699999988079,
-          "x": 258,
-          "y": 258
-        },
-        {
-          "t": 10818.699999988079,
-          "x": 290,
-          "y": 258
-        },
-        {
-          "t": 11019.89999999106,
-          "x": 290,
-          "y": 290
-        },
-        {
-          "t": 11221.199999988079,
-          "x": 258,
-          "y": 290
-        },
-        {
-          "t": 11422.199999988079,
+          "t": 5728.799999999814,
           "x": 258,
           "y": 258
         },
         {
-          "t": 11623.89999999106,
+          "t": 5930.100000000559,
           "x": 290,
           "y": 258
         },
         {
-          "t": 11825.09999999404,
+          "t": 6130.799999999814,
           "x": 290,
           "y": 290
         },
         {
-          "t": 12027.39999999106,
+          "t": 6331.600000000559,
           "x": 258,
           "y": 290
         },
         {
-          "t": 12229.89999999106,
-          "x": 258,
-          "y": 258
-        },
-        {
-          "t": 12431.29999999702,
-          "x": 290,
-          "y": 258
-        },
-        {
-          "t": 12632.39999999106,
-          "x": 290,
-          "y": 290
-        },
-        {
-          "t": 12833.699999988079,
-          "x": 258,
-          "y": 290
-        },
-        {
-          "t": 13035.199999988079,
+          "t": 6533,
           "x": 258,
           "y": 258
         },
         {
-          "t": 13236.5,
+          "t": 6734.299999999814,
           "x": 290,
           "y": 258
         },
         {
-          "t": 13437.39999999106,
+          "t": 6935.600000000559,
           "x": 290,
           "y": 290
         },
         {
-          "t": 13638.59999999404,
+          "t": 7136.5,
           "x": 258,
           "y": 290
         },
         {
-          "t": 13840.39999999106,
-          "x": 258,
-          "y": 258
-        },
-        {
-          "t": 14042.39999999106,
-          "x": 290,
-          "y": 258
-        },
-        {
-          "t": 14243.59999999404,
-          "x": 290,
-          "y": 290
-        },
-        {
-          "t": 14444.79999999702,
-          "x": 258,
-          "y": 290
-        },
-        {
-          "t": 14647.29999999702,
+          "t": 7337.299999999814,
           "x": 258,
           "y": 258
         },
         {
-          "t": 14849,
+          "t": 7538.5,
           "x": 290,
           "y": 258
         },
         {
-          "t": 15050.29999999702,
+          "t": 7739.799999999814,
           "x": 290,
           "y": 290
         },
         {
-          "t": 15252.09999999404,
+          "t": 7940.700000000186,
           "x": 258,
           "y": 290
         },
         {
-          "t": 15453.59999999404,
-          "x": 258,
-          "y": 258
-        },
-        {
-          "t": 15655.5,
-          "x": 290,
-          "y": 258
-        },
-        {
-          "t": 15857.5,
-          "x": 290,
-          "y": 290
-        },
-        {
-          "t": 16059.5,
-          "x": 258,
-          "y": 290
-        },
-        {
-          "t": 16260.79999999702,
+          "t": 8141.5,
           "x": 258,
           "y": 258
         },
         {
-          "t": 16461.89999999106,
+          "t": 8342.200000000186,
           "x": 290,
           "y": 258
         },
         {
-          "t": 16663.19999998808,
+          "t": 8543.100000000559,
           "x": 290,
           "y": 290
         },
         {
-          "t": 16864.19999998808,
+          "t": 8744.700000000186,
           "x": 258,
           "y": 290
         },
         {
-          "t": 17065.5,
-          "x": 258,
-          "y": 258
-        },
-        {
-          "t": 17266.79999999702,
-          "x": 290,
-          "y": 258
-        },
-        {
-          "t": 17468.59999999404,
-          "x": 290,
-          "y": 290
-        },
-        {
-          "t": 17670.19999998808,
-          "x": 258,
-          "y": 290
-        },
-        {
-          "t": 17871.5,
+          "t": 8945.700000000186,
           "x": 258,
           "y": 258
         },
         {
-          "t": 18073.09999999404,
+          "t": 9146.600000000559,
           "x": 290,
           "y": 258
         },
         {
-          "t": 18274.69999998808,
+          "t": 9347.5,
           "x": 290,
           "y": 290
         },
         {
-          "t": 18476.09999999404,
+          "t": 9548.600000000559,
           "x": 258,
           "y": 290
         },
         {
-          "t": 18676.79999999702,
-          "x": 258,
-          "y": 258
-        },
-        {
-          "t": 18877.69999998808,
-          "x": 290,
-          "y": 258
-        },
-        {
-          "t": 19078.79999999702,
-          "x": 290,
-          "y": 290
-        },
-        {
-          "t": 19280.89999999106,
-          "x": 258,
-          "y": 290
-        },
-        {
-          "t": 19481.89999999106,
+          "t": 9752.700000000186,
           "x": 258,
           "y": 258
         },
         {
-          "t": 19683.39999999106,
+          "t": 9954,
           "x": 290,
           "y": 258
         },
         {
-          "t": 19885,
+          "t": 10155.100000000559,
           "x": 290,
           "y": 290
         },
         {
-          "t": 20086.39999999106,
+          "t": 10355.900000000373,
           "x": 258,
           "y": 290
         },
         {
-          "t": 20288.39999999106,
+          "t": 10556.700000000186,
+          "x": 258,
+          "y": 258
+        },
+        {
+          "t": 10757.700000000186,
+          "x": 290,
+          "y": 258
+        },
+        {
+          "t": 10958.600000000559,
+          "x": 290,
+          "y": 290
+        },
+        {
+          "t": 11159.600000000559,
+          "x": 258,
+          "y": 290
+        },
+        {
+          "t": 11360.299999999814,
+          "x": 258,
+          "y": 258
+        },
+        {
+          "t": 11561.100000000559,
+          "x": 290,
+          "y": 258
+        },
+        {
+          "t": 11762,
+          "x": 290,
+          "y": 290
+        },
+        {
+          "t": 11963.100000000559,
+          "x": 258,
+          "y": 290
+        },
+        {
+          "t": 12164.400000000373,
+          "x": 258,
+          "y": 258
+        },
+        {
+          "t": 12365.299999999814,
+          "x": 290,
+          "y": 258
+        },
+        {
+          "t": 12566,
+          "x": 290,
+          "y": 290
+        },
+        {
+          "t": 12766.900000000373,
+          "x": 258,
+          "y": 290
+        },
+        {
+          "t": 12968,
+          "x": 258,
+          "y": 258
+        },
+        {
+          "t": 13169.600000000559,
+          "x": 290,
+          "y": 258
+        },
+        {
+          "t": 13371,
+          "x": 290,
+          "y": 290
+        },
+        {
+          "t": 13571.799999999814,
+          "x": 258,
+          "y": 290
+        },
+        {
+          "t": 13772.799999999814,
+          "x": 258,
+          "y": 258
+        },
+        {
+          "t": 13973.700000000186,
+          "x": 290,
+          "y": 258
+        },
+        {
+          "t": 14174.799999999814,
+          "x": 290,
+          "y": 290
+        },
+        {
+          "t": 14375.600000000559,
+          "x": 258,
+          "y": 290
+        },
+        {
+          "t": 14576.799999999814,
+          "x": 258,
+          "y": 258
+        },
+        {
+          "t": 14777.5,
+          "x": 290,
+          "y": 258
+        },
+        {
+          "t": 14978.299999999814,
+          "x": 290,
+          "y": 290
+        },
+        {
+          "t": 15179.200000000186,
+          "x": 258,
+          "y": 290
+        },
+        {
+          "t": 15380.100000000559,
+          "x": 258,
+          "y": 258
+        },
+        {
+          "t": 15581.100000000559,
+          "x": 290,
+          "y": 258
+        },
+        {
+          "t": 15781.600000000559,
+          "x": 290,
+          "y": 290
+        },
+        {
+          "t": 15982.700000000186,
+          "x": 258,
+          "y": 290
+        },
+        {
+          "t": 16183.600000000559,
+          "x": 258,
+          "y": 258
+        },
+        {
+          "t": 16384.5,
+          "x": 290,
+          "y": 258
+        },
+        {
+          "t": 16585.299999999814,
+          "x": 290,
+          "y": 290
+        },
+        {
+          "t": 16786.60000000056,
+          "x": 258,
+          "y": 290
+        },
+        {
+          "t": 16988.299999999814,
+          "x": 258,
+          "y": 258
+        },
+        {
+          "t": 17190.10000000056,
+          "x": 290,
+          "y": 258
+        },
+        {
+          "t": 17391.400000000373,
+          "x": 290,
+          "y": 290
+        },
+        {
+          "t": 17592.5,
+          "x": 258,
+          "y": 290
+        },
+        {
+          "t": 17793.400000000373,
+          "x": 258,
+          "y": 258
+        },
+        {
+          "t": 17994.700000000186,
+          "x": 290,
+          "y": 258
+        },
+        {
+          "t": 18196.10000000056,
+          "x": 290,
+          "y": 290
+        },
+        {
+          "t": 18397.10000000056,
+          "x": 258,
+          "y": 290
+        },
+        {
+          "t": 18598.10000000056,
+          "x": 258,
+          "y": 258
+        },
+        {
+          "t": 18798.799999999814,
+          "x": 290,
+          "y": 258
+        },
+        {
+          "t": 18999.799999999814,
+          "x": 290,
+          "y": 290
+        },
+        {
+          "t": 19200.60000000056,
+          "x": 258,
+          "y": 290
+        },
+        {
+          "t": 19401.60000000056,
+          "x": 258,
+          "y": 258
+        },
+        {
+          "t": 19602.400000000373,
+          "x": 290,
+          "y": 258
+        },
+        {
+          "t": 19803.700000000186,
+          "x": 290,
+          "y": 290
+        },
+        {
+          "t": 20005.299999999814,
+          "x": 258,
+          "y": 290
+        },
+        {
+          "t": 20206.200000000186,
           "x": 258,
           "y": 258
         }
@@ -3704,517 +3709,522 @@
       },
       "records": [
         {
-          "t": 61.70000000298023,
+          "t": 41.10000000055879,
           "x": 166,
           "y": 166
         },
         {
-          "t": 78.79999999701977,
+          "t": 42.700000000186265,
           "x": 166,
           "y": 166
         },
         {
-          "t": 124.59999999403954,
+          "t": 43.200000000186265,
           "x": 166,
           "y": 166
         },
         {
-          "t": 326.29999999701977,
+          "t": 98.1000000005588,
+          "x": 166,
+          "y": 166
+        },
+        {
+          "t": 299.20000000018626,
           "x": 186.5,
           "y": 166
         },
         {
-          "t": 527.2999999970198,
+          "t": 500.70000000018626,
           "x": 186.5,
           "y": 186.5
         },
         {
-          "t": 728.5,
+          "t": 705.1000000005588,
           "x": 166,
           "y": 186.5
         },
         {
-          "t": 929.8999999910593,
-          "x": 166,
-          "y": 166
-        },
-        {
-          "t": 1130.8999999910593,
-          "x": 186.5,
-          "y": 166
-        },
-        {
-          "t": 1332,
-          "x": 186.5,
-          "y": 186.5
-        },
-        {
-          "t": 1533.5,
-          "x": 166,
-          "y": 186.5
-        },
-        {
-          "t": 1735.0999999940395,
+          "t": 906,
           "x": 166,
           "y": 166
         },
         {
-          "t": 1936.2999999970198,
+          "t": 1107.4000000003725,
           "x": 186.5,
           "y": 166
         },
         {
-          "t": 2137.5999999940395,
+          "t": 1308.6000000005588,
           "x": 186.5,
           "y": 186.5
         },
         {
-          "t": 2339.3999999910593,
+          "t": 1509.7999999998137,
           "x": 166,
           "y": 186.5
         },
         {
-          "t": 2541.2000000029802,
-          "x": 166,
-          "y": 166
-        },
-        {
-          "t": 2743.2999999970198,
-          "x": 186.5,
-          "y": 166
-        },
-        {
-          "t": 2945.0999999940395,
-          "x": 186.5,
-          "y": 186.5
-        },
-        {
-          "t": 3146.5999999940395,
-          "x": 166,
-          "y": 186.5
-        },
-        {
-          "t": 3347.5999999940395,
+          "t": 1710.7000000001863,
           "x": 166,
           "y": 166
         },
         {
-          "t": 3548.3999999910593,
+          "t": 1911.4000000003725,
           "x": 186.5,
           "y": 166
         },
         {
-          "t": 3749.3999999910593,
+          "t": 2113.100000000559,
           "x": 186.5,
           "y": 186.5
         },
         {
-          "t": 3950.2000000029802,
+          "t": 2313.9000000003725,
           "x": 166,
           "y": 186.5
         },
         {
-          "t": 4151.79999999702,
-          "x": 166,
-          "y": 166
-        },
-        {
-          "t": 4353.0999999940395,
-          "x": 186.5,
-          "y": 166
-        },
-        {
-          "t": 4554.0999999940395,
-          "x": 186.5,
-          "y": 186.5
-        },
-        {
-          "t": 4755.70000000298,
-          "x": 166,
-          "y": 186.5
-        },
-        {
-          "t": 4957.20000000298,
+          "t": 2514.7999999998137,
           "x": 166,
           "y": 166
         },
         {
-          "t": 5158.70000000298,
+          "t": 2715.5,
           "x": 186.5,
           "y": 166
         },
         {
-          "t": 5359.79999999702,
+          "t": 2916.2000000001863,
           "x": 186.5,
           "y": 186.5
         },
         {
-          "t": 5561,
+          "t": 3117.4000000003725,
           "x": 166,
           "y": 186.5
         },
         {
-          "t": 5762,
-          "x": 166,
-          "y": 166
-        },
-        {
-          "t": 5963.5999999940395,
-          "x": 186.5,
-          "y": 166
-        },
-        {
-          "t": 6164.79999999702,
-          "x": 186.5,
-          "y": 186.5
-        },
-        {
-          "t": 6366,
-          "x": 166,
-          "y": 186.5
-        },
-        {
-          "t": 6567,
+          "t": 3318.100000000559,
           "x": 166,
           "y": 166
         },
         {
-          "t": 6768.70000000298,
+          "t": 3518.7999999998137,
           "x": 186.5,
           "y": 166
         },
         {
-          "t": 6969.79999999702,
+          "t": 3719.600000000559,
           "x": 186.5,
           "y": 186.5
         },
         {
-          "t": 7171.0999999940395,
+          "t": 3920.2999999998137,
           "x": 166,
           "y": 186.5
         },
         {
-          "t": 7372.0999999940395,
-          "x": 166,
-          "y": 166
-        },
-        {
-          "t": 7573.5999999940395,
-          "x": 186.5,
-          "y": 166
-        },
-        {
-          "t": 7774.70000000298,
-          "x": 186.5,
-          "y": 186.5
-        },
-        {
-          "t": 7975.79999999702,
-          "x": 166,
-          "y": 186.5
-        },
-        {
-          "t": 8177.0999999940395,
+          "t": 4121.100000000559,
           "x": 166,
           "y": 166
         },
         {
-          "t": 8378.29999999702,
+          "t": 4321.700000000186,
           "x": 186.5,
           "y": 166
         },
         {
-          "t": 8579.39999999106,
+          "t": 4522.5,
           "x": 186.5,
           "y": 186.5
         },
         {
-          "t": 8780.29999999702,
+          "t": 4723,
           "x": 166,
           "y": 186.5
         },
         {
-          "t": 8981.20000000298,
-          "x": 166,
-          "y": 166
-        },
-        {
-          "t": 9182.59999999404,
-          "x": 186.5,
-          "y": 166
-        },
-        {
-          "t": 9383.89999999106,
-          "x": 186.5,
-          "y": 186.5
-        },
-        {
-          "t": 9585,
-          "x": 166,
-          "y": 186.5
-        },
-        {
-          "t": 9786.59999999404,
+          "t": 4923.600000000559,
           "x": 166,
           "y": 166
         },
         {
-          "t": 9987.79999999702,
+          "t": 5124.100000000559,
           "x": 186.5,
           "y": 166
         },
         {
-          "t": 10189,
+          "t": 5324.9000000003725,
           "x": 186.5,
           "y": 186.5
         },
         {
-          "t": 10390.09999999404,
+          "t": 5526.4000000003725,
           "x": 166,
           "y": 186.5
         },
         {
-          "t": 10591.5,
-          "x": 166,
-          "y": 166
-        },
-        {
-          "t": 10792.79999999702,
-          "x": 186.5,
-          "y": 166
-        },
-        {
-          "t": 10994.29999999702,
-          "x": 186.5,
-          "y": 186.5
-        },
-        {
-          "t": 11196,
-          "x": 166,
-          "y": 186.5
-        },
-        {
-          "t": 11397.09999999404,
+          "t": 5727.200000000186,
           "x": 166,
           "y": 166
         },
         {
-          "t": 11598,
+          "t": 5927.9000000003725,
           "x": 186.5,
           "y": 166
         },
         {
-          "t": 11799,
+          "t": 6129.299999999814,
           "x": 186.5,
           "y": 186.5
         },
         {
-          "t": 12000.09999999404,
+          "t": 6330.9000000003725,
           "x": 166,
           "y": 186.5
         },
         {
-          "t": 12201,
-          "x": 166,
-          "y": 166
-        },
-        {
-          "t": 12402.09999999404,
-          "x": 186.5,
-          "y": 166
-        },
-        {
-          "t": 12603.09999999404,
-          "x": 186.5,
-          "y": 186.5
-        },
-        {
-          "t": 12804.39999999106,
-          "x": 166,
-          "y": 186.5
-        },
-        {
-          "t": 13005.70000000298,
+          "t": 6532,
           "x": 166,
           "y": 166
         },
         {
-          "t": 13206.79999999702,
+          "t": 6732.799999999814,
           "x": 186.5,
           "y": 166
         },
         {
-          "t": 13411.39999999106,
+          "t": 6933.799999999814,
           "x": 186.5,
           "y": 186.5
         },
         {
-          "t": 13612.39999999106,
+          "t": 7134.700000000186,
           "x": 166,
           "y": 186.5
         },
         {
-          "t": 13814.5,
-          "x": 166,
-          "y": 166
-        },
-        {
-          "t": 14015.39999999106,
-          "x": 186.5,
-          "y": 166
-        },
-        {
-          "t": 14216.29999999702,
-          "x": 186.5,
-          "y": 186.5
-        },
-        {
-          "t": 14417.70000000298,
-          "x": 166,
-          "y": 186.5
-        },
-        {
-          "t": 14619.29999999702,
+          "t": 7335.600000000559,
           "x": 166,
           "y": 166
         },
         {
-          "t": 14821,
+          "t": 7537.200000000186,
           "x": 186.5,
           "y": 166
         },
         {
-          "t": 15022.09999999404,
+          "t": 7738.799999999814,
           "x": 186.5,
           "y": 186.5
         },
         {
-          "t": 15223.5,
+          "t": 7939.600000000559,
           "x": 166,
           "y": 186.5
         },
         {
-          "t": 15425.39999999106,
-          "x": 166,
-          "y": 166
-        },
-        {
-          "t": 15626.59999999404,
-          "x": 186.5,
-          "y": 166
-        },
-        {
-          "t": 15827.59999999404,
-          "x": 186.5,
-          "y": 186.5
-        },
-        {
-          "t": 16028.89999999106,
-          "x": 166,
-          "y": 186.5
-        },
-        {
-          "t": 16230.79999999702,
+          "t": 8140.299999999814,
           "x": 166,
           "y": 166
         },
         {
-          "t": 16432.20000000298,
+          "t": 8341,
           "x": 186.5,
           "y": 166
         },
         {
-          "t": 16633.70000000298,
+          "t": 8541.799999999814,
           "x": 186.5,
           "y": 186.5
         },
         {
-          "t": 16835.20000000298,
+          "t": 8742.600000000559,
           "x": 166,
           "y": 186.5
         },
         {
-          "t": 17036.5,
-          "x": 166,
-          "y": 166
-        },
-        {
-          "t": 17237.70000000298,
-          "x": 186.5,
-          "y": 166
-        },
-        {
-          "t": 17438.89999999106,
-          "x": 186.5,
-          "y": 186.5
-        },
-        {
-          "t": 17640.20000000298,
-          "x": 166,
-          "y": 186.5
-        },
-        {
-          "t": 17841.39999999106,
+          "t": 8943.5,
           "x": 166,
           "y": 166
         },
         {
-          "t": 18043,
+          "t": 9144.299999999814,
           "x": 186.5,
           "y": 166
         },
         {
-          "t": 18244,
+          "t": 9344.900000000373,
           "x": 186.5,
           "y": 186.5
         },
         {
-          "t": 18445.29999999702,
+          "t": 9546,
           "x": 166,
           "y": 186.5
         },
         {
-          "t": 18646.79999999702,
-          "x": 166,
-          "y": 166
-        },
-        {
-          "t": 18848.09999999404,
-          "x": 186.5,
-          "y": 166
-        },
-        {
-          "t": 19049.59999999404,
-          "x": 186.5,
-          "y": 186.5
-        },
-        {
-          "t": 19250.59999999404,
-          "x": 166,
-          "y": 186.5
-        },
-        {
-          "t": 19451.39999999106,
+          "t": 9746.700000000186,
           "x": 166,
           "y": 166
         },
         {
-          "t": 19652.5,
+          "t": 9947.600000000559,
           "x": 186.5,
           "y": 166
         },
         {
-          "t": 19853.70000000298,
+          "t": 10148.5,
           "x": 186.5,
           "y": 186.5
         },
         {
-          "t": 20054.79999999702,
+          "t": 10349.5,
           "x": 166,
           "y": 186.5
         },
         {
-          "t": 20256.39999999106,
+          "t": 10550.200000000186,
+          "x": 166,
+          "y": 166
+        },
+        {
+          "t": 10751.200000000186,
+          "x": 186.5,
+          "y": 166
+        },
+        {
+          "t": 10953.100000000559,
+          "x": 186.5,
+          "y": 186.5
+        },
+        {
+          "t": 11154.299999999814,
+          "x": 166,
+          "y": 186.5
+        },
+        {
+          "t": 11355.200000000186,
+          "x": 166,
+          "y": 166
+        },
+        {
+          "t": 11555.900000000373,
+          "x": 186.5,
+          "y": 166
+        },
+        {
+          "t": 11756.900000000373,
+          "x": 186.5,
+          "y": 186.5
+        },
+        {
+          "t": 11958,
+          "x": 166,
+          "y": 186.5
+        },
+        {
+          "t": 12159.100000000559,
+          "x": 166,
+          "y": 166
+        },
+        {
+          "t": 12360.5,
+          "x": 186.5,
+          "y": 166
+        },
+        {
+          "t": 12561.799999999814,
+          "x": 186.5,
+          "y": 186.5
+        },
+        {
+          "t": 12762.700000000186,
+          "x": 166,
+          "y": 186.5
+        },
+        {
+          "t": 12963.600000000559,
+          "x": 166,
+          "y": 166
+        },
+        {
+          "t": 13164.5,
+          "x": 186.5,
+          "y": 166
+        },
+        {
+          "t": 13365.5,
+          "x": 186.5,
+          "y": 186.5
+        },
+        {
+          "t": 13566.400000000373,
+          "x": 166,
+          "y": 186.5
+        },
+        {
+          "t": 13767.700000000186,
+          "x": 166,
+          "y": 166
+        },
+        {
+          "t": 13968.700000000186,
+          "x": 186.5,
+          "y": 166
+        },
+        {
+          "t": 14169.900000000373,
+          "x": 186.5,
+          "y": 186.5
+        },
+        {
+          "t": 14371.400000000373,
+          "x": 166,
+          "y": 186.5
+        },
+        {
+          "t": 14572.299999999814,
+          "x": 166,
+          "y": 166
+        },
+        {
+          "t": 14773.100000000559,
+          "x": 186.5,
+          "y": 166
+        },
+        {
+          "t": 14974.200000000186,
+          "x": 186.5,
+          "y": 186.5
+        },
+        {
+          "t": 15175.100000000559,
+          "x": 166,
+          "y": 186.5
+        },
+        {
+          "t": 15376.299999999814,
+          "x": 166,
+          "y": 166
+        },
+        {
+          "t": 15577.200000000186,
+          "x": 186.5,
+          "y": 166
+        },
+        {
+          "t": 15778.200000000186,
+          "x": 186.5,
+          "y": 186.5
+        },
+        {
+          "t": 15979.100000000559,
+          "x": 166,
+          "y": 186.5
+        },
+        {
+          "t": 16179.799999999814,
+          "x": 166,
+          "y": 166
+        },
+        {
+          "t": 16381,
+          "x": 186.5,
+          "y": 166
+        },
+        {
+          "t": 16581.799999999814,
+          "x": 186.5,
+          "y": 186.5
+        },
+        {
+          "t": 16782.900000000373,
+          "x": 166,
+          "y": 186.5
+        },
+        {
+          "t": 16983.799999999814,
+          "x": 166,
+          "y": 166
+        },
+        {
+          "t": 17184.700000000186,
+          "x": 186.5,
+          "y": 166
+        },
+        {
+          "t": 17385.60000000056,
+          "x": 186.5,
+          "y": 186.5
+        },
+        {
+          "t": 17587.60000000056,
+          "x": 166,
+          "y": 186.5
+        },
+        {
+          "t": 17788.60000000056,
+          "x": 166,
+          "y": 166
+        },
+        {
+          "t": 17989.60000000056,
+          "x": 186.5,
+          "y": 166
+        },
+        {
+          "t": 18190.799999999814,
+          "x": 186.5,
+          "y": 186.5
+        },
+        {
+          "t": 18391.900000000373,
+          "x": 166,
+          "y": 186.5
+        },
+        {
+          "t": 18593.200000000186,
+          "x": 166,
+          "y": 166
+        },
+        {
+          "t": 18794,
+          "x": 186.5,
+          "y": 166
+        },
+        {
+          "t": 18994.799999999814,
+          "x": 186.5,
+          "y": 186.5
+        },
+        {
+          "t": 19196.400000000373,
+          "x": 166,
+          "y": 186.5
+        },
+        {
+          "t": 19397.700000000186,
+          "x": 166,
+          "y": 166
+        },
+        {
+          "t": 19599.400000000373,
+          "x": 186.5,
+          "y": 166
+        },
+        {
+          "t": 19800.5,
+          "x": 186.5,
+          "y": 186.5
+        },
+        {
+          "t": 20001.900000000373,
+          "x": 166,
+          "y": 186.5
+        },
+        {
+          "t": 20203.60000000056,
           "x": 166,
           "y": 166
         }

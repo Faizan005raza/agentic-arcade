@@ -1,6 +1,6 @@
 {
-  "capturedAt": "2026-12-16T02:39:19.372Z",
-  "sourceCommit": "616a82b971dd55c22e5c71f2ea39c6e39e901853",
+  "capturedAt": "2026-12-16T07:26:30.804Z",
+  "sourceCommit": "859dfd6da28cf304e6f259eaaab32660da3f8f75",
   "node": "v24.23.0",
   "source": [
     {
@@ -11,9 +11,9 @@
     },
     {
       "path": "src/games/snake/session.ts",
-      "bytes": 10116,
-      "gzipBytes": 3561,
-      "sha256": "a2592035832beec13c567cd99a6f03fa508813e40ad24a009f32c22acbcf2f2d"
+      "bytes": 10318,
+      "gzipBytes": 3696,
+      "sha256": "762f834b9898a366da8e2a143d345229af87c6e9832e06e6c2bbb267c1039525"
     },
     {
       "path": "src/main.ts",
@@ -36,8 +36,8 @@
     {
       "path": "src/platform/ticker.ts",
       "bytes": 1268,
-      "gzipBytes": 449,
-      "sha256": "3e060080dc4beda7ae4c95752eda2e41dd145858c6b6657716812a631f2e252a"
+      "gzipBytes": 451,
+      "sha256": "29bf280d9892a1981470ecb1a2253108b5a9288e411d93c92b71a127ea81ba88"
     },
     {
       "path": "src/ui/styles.css",
@@ -74,22 +74,22 @@
       "sha256": "a66ba398c9656331247de539cc81234e7bd4db738d9e6818b93849fe370d8c82"
     },
     {
-      "path": "dist/assets/index-Dgta8kp-.js",
+      "path": "dist/assets/index-D4PnTx14.js",
       "bytes": 7991,
       "gzipBytes": 3374,
-      "sha256": "3baa56e2a90f999382cc382489faecaae228b0274261bc59cba4b687dc36f6ae"
+      "sha256": "8b7a25ba736ccdc6c9192d7e69fc91a758b4c3e2d343f02c8b874e1561853bd8"
     },
     {
-      "path": "dist/assets/snake-d77d7ddf495c.js",
-      "bytes": 9953,
-      "gzipBytes": 3914,
-      "sha256": "d77d7ddf495c8599b20ca4eac0c57f8901e2fad05fc56cb21c651803c3b0b5d4"
+      "path": "dist/assets/snake-ef75a1b7dc94.js",
+      "bytes": 10009,
+      "gzipBytes": 3976,
+      "sha256": "ef75a1b7dc94c0e74e2d37bd14a54bb0b93ec6355b29278c0d592dd65b771396"
     },
     {
       "path": "dist/index.html",
       "bytes": 464,
-      "gzipBytes": 303,
-      "sha256": "7759cb62767afefc5de22182480206315a6ca50ae454edb9ba6966789954a00e"
+      "gzipBytes": 305,
+      "sha256": "4e22b795785594aa56a4c686c02f86557df8f5cf1b71c25c579b701509e0b736"
     }
   ]
 }
