@@ -257,3 +257,75 @@ test("controlled full-board browser win commits final score and locks steering",
   await expect(page.locator("#accepted")).toHaveText("Last accepted turn: —");
   await expect(page.locator("#primary")).toBeDisabled();
 });
+
+test("module evaluation alone has no session effects", async ({ page }) => {
+  await page.goto("./");
+  const before = await page.locator("main").innerHTML();
+  const result = await page.evaluate(async () => {
+    const files = await fetch("./").then(r => r.text());
+    const shellPath = files.match(/src="([^"]+\.js)"/)![1];
+    const shell = await fetch(shellPath).then(r => r.text());
+    const modulePath = shell.match(/assets\/snake-[a-f0-9]+\.js/)![0];
+    let listeners = 0, timers = 0, observers = 0;
+    const add = EventTarget.prototype.addEventListener;
+    const timeout = window.setTimeout;
+    const observer = window.ResizeObserver;
+    EventTarget.prototype.addEventListener = function(...args) {
+      listeners++; return add.apply(this, args);
+    };
+    window.setTimeout = ((...args: Parameters<typeof setTimeout>) => {
+      timers++; return timeout(...args);
+    }) as typeof window.setTimeout;
+    window.ResizeObserver = class extends observer {
+      constructor(callback: ResizeObserverCallback) { observers++; super(callback); }
+    };
+    const storage = JSON.stringify(localStorage);
+    try {
+      await import(new URL(modulePath, document.baseURI).href + "?evaluation-only");
+      return {listeners, timers, observers, storageUnchanged: storage === JSON.stringify(localStorage)};
+    } finally {
+      EventTarget.prototype.addEventListener = add;
+      window.setTimeout = timeout;
+      window.ResizeObserver = observer;
+    }
+  });
+  expect(result).toEqual({listeners:0, timers:0, observers:0, storageUnchanged:true});
+  expect(await page.locator("main").innerHTML()).toBe(before);
+});
+
+test("keyboard exclusions and native direction-button activation share one acknowledgement", async ({ page }) => {
+  await page.goto("./#/games/snake");
+  await page.clock.install();
+  await page.locator("#primary").focus();
+  await page.keyboard.press("Enter");
+  const play = page.locator(".play");
+  const acknowledgement = page.locator("#accepted");
+  await page.keyboard.press("ArrowUp");
+  await expect(acknowledgement).toContainText("input 1");
+  // Repeat never becomes a second turn, even when that turn would be perpendicular.
+  await play.dispatchEvent("keydown", {key:"ArrowLeft", repeat:true});
+  await expect(acknowledgement).toContainText("input 1");
+  await page.keyboard.press("ArrowLeft");
+  await expect(acknowledgement).toContainText("input 2");
+  await page.keyboard.press("ArrowDown");
+  await expect(acknowledgement).toContainText("input 2");
+  await page.locator("#reset").focus();
+  await page.keyboard.press("ArrowDown");
+  await expect(acknowledgement).toContainText("input 2");
+  await page.evaluate(() => {
+    const input=document.createElement("input");
+    document.querySelector(".play")!.append(input);input.focus();
+  });
+  await page.keyboard.press("ArrowDown");
+  await expect(acknowledgement).toContainText("input 2");
+  await page.clock.runFor(400);
+  await page.locator('[data-dir="down"]').focus();
+  await page.keyboard.press("Enter");
+  await expect(acknowledgement).toHaveText("Last accepted turn: Down · input 3");
+  await page.clock.runFor(200);
+  await page.locator('[data-dir="right"]').focus();
+  await page.keyboard.press("Space");
+  await expect(acknowledgement).toHaveText("Last accepted turn: Right · input 4");
+  await expect(acknowledgement).not.toHaveAttribute("aria-live");
+  expect(await acknowledgement.evaluate(node=>!!node.closest('[aria-live], [role="status"]'))).toBe(false);
+});
