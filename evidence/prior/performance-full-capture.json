@@ -1,0 +1,3822 @@
+{
+  "metadata": {
+    "browser": "160.0.8195.19",
+    "os": "Linux 7.0.0-44-generic x64",
+    "cpu": "13th Gen Intel(R) Core(TM) i7-1355U",
+    "origin": "http://127.0.0.1:4173/agentic-arcade/",
+    "network": "10Mbps down, 1Mbps up, 100ms RTT via CDP; no CPU throttle",
+    "date": "2026-12-15T23:54:06.173Z"
+  },
+  "cold": [
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 0,
+      "dashboard": 327,
+      "ready": 232
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 1,
+      "dashboard": 304,
+      "ready": 240
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 2,
+      "dashboard": 289,
+      "ready": 214
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 3,
+      "dashboard": 291,
+      "ready": 227
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 4,
+      "dashboard": 293,
+      "ready": 232
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 5,
+      "dashboard": 286,
+      "ready": 233
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 6,
+      "dashboard": 287,
+      "ready": 222
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 7,
+      "dashboard": 288,
+      "ready": 220
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 8,
+      "dashboard": 289,
+      "ready": 222
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 9,
+      "dashboard": 290,
+      "ready": 214
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 10,
+      "dashboard": 293,
+      "ready": 222
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 11,
+      "dashboard": 299,
+      "ready": 246
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 12,
+      "dashboard": 292,
+      "ready": 217
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 13,
+      "dashboard": 293,
+      "ready": 214
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 14,
+      "dashboard": 329,
+      "ready": 219
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 15,
+      "dashboard": 285,
+      "ready": 223
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 16,
+      "dashboard": 301,
+      "ready": 221
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 17,
+      "dashboard": 295,
+      "ready": 230
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 18,
+      "dashboard": 288,
+      "ready": 229
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 19,
+      "dashboard": 302,
+      "ready": 220
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 0,
+      "dashboard": 297,
+      "ready": 220
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 1,
+      "dashboard": 285,
+      "ready": 213
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 2,
+      "dashboard": 294,
+      "ready": 225
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 3,
+      "dashboard": 291,
+      "ready": 224
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 4,
+      "dashboard": 285,
+      "ready": 223
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 5,
+      "dashboard": 283,
+      "ready": 217
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 6,
+      "dashboard": 278,
+      "ready": 229
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 7,
+      "dashboard": 290,
+      "ready": 220
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 8,
+      "dashboard": 283,
+      "ready": 221
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 9,
+      "dashboard": 293,
+      "ready": 217
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 10,
+      "dashboard": 307,
+      "ready": 207
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 11,
+      "dashboard": 294,
+      "ready": 211
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 12,
+      "dashboard": 285,
+      "ready": 226
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 13,
+      "dashboard": 292,
+      "ready": 222
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 14,
+      "dashboard": 297,
+      "ready": 213
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 15,
+      "dashboard": 287,
+      "ready": 211
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 16,
+      "dashboard": 288,
+      "ready": 212
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 17,
+      "dashboard": 286,
+      "ready": 230
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 18,
+      "dashboard": 282,
+      "ready": 224
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 19,
+      "dashboard": 288,
+      "ready": 225
+    }
+  ],
+  "inputs": [
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 0,
+      "source": "arrows",
+      "event": 399.8999999910593,
+      "captureStart": 413.5,
+      "renderUpperBound": 486.79999999701977,
+      "latencyUpperBound": 86.90000000596046
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 1,
+      "source": "arrows",
+      "event": 599.0999999940395,
+      "captureStart": 610.2999999970198,
+      "renderUpperBound": 685.6999999880791,
+      "latencyUpperBound": 86.59999999403954
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 2,
+      "source": "arrows",
+      "event": 812.5999999940395,
+      "captureStart": 821.0999999940395,
+      "renderUpperBound": 913.8999999910593,
+      "latencyUpperBound": 101.29999999701977
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 3,
+      "source": "arrows",
+      "event": 1014.5,
+      "captureStart": 1025.199999988079,
+      "renderUpperBound": 1109.5999999940395,
+      "latencyUpperBound": 95.09999999403954
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 4,
+      "source": "arrows",
+      "event": 1213.0999999940395,
+      "captureStart": 1225.199999988079,
+      "renderUpperBound": 1305,
+      "latencyUpperBound": 91.90000000596046
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 5,
+      "source": "arrows",
+      "event": 1413.3999999910593,
+      "captureStart": 1422.5999999940395,
+      "renderUpperBound": 1502.5,
+      "latencyUpperBound": 89.1000000089407
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 6,
+      "source": "arrows",
+      "event": 1611.8999999910593,
+      "captureStart": 1620.7999999970198,
+      "renderUpperBound": 1704.699999988079,
+      "latencyUpperBound": 92.79999999701977
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 7,
+      "source": "arrows",
+      "event": 1812.2999999970198,
+      "captureStart": 1821.7999999970198,
+      "renderUpperBound": 1909.8999999910593,
+      "latencyUpperBound": 97.59999999403954
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 8,
+      "source": "arrows",
+      "event": 2013.699999988079,
+      "captureStart": 2021.7999999970198,
+      "renderUpperBound": 2107.2999999970198,
+      "latencyUpperBound": 93.6000000089407
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 9,
+      "source": "arrows",
+      "event": 2212.2999999970198,
+      "captureStart": 2220.5,
+      "renderUpperBound": 2301.2999999970198,
+      "latencyUpperBound": 89
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 10,
+      "source": "arrows",
+      "event": 2412.2999999970198,
+      "captureStart": 2420.3999999910593,
+      "renderUpperBound": 2510.0999999940395,
+      "latencyUpperBound": 97.79999999701977
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 11,
+      "source": "arrows",
+      "event": 2612.3999999910593,
+      "captureStart": 2620.5,
+      "renderUpperBound": 2705.5,
+      "latencyUpperBound": 93.1000000089407
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 12,
+      "source": "arrows",
+      "event": 2813.5,
+      "captureStart": 2821.5999999940395,
+      "renderUpperBound": 2911.199999988079,
+      "latencyUpperBound": 97.69999998807907
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 13,
+      "source": "arrows",
+      "event": 3014.699999988079,
+      "captureStart": 3022.2999999970198,
+      "renderUpperBound": 3121.2999999970198,
+      "latencyUpperBound": 106.6000000089407
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 14,
+      "source": "arrows",
+      "event": 3230,
+      "captureStart": 3238.3999999910593,
+      "renderUpperBound": 3325,
+      "latencyUpperBound": 95
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 15,
+      "source": "arrows",
+      "event": 3429,
+      "captureStart": 3437.2999999970198,
+      "renderUpperBound": 3526.5999999940395,
+      "latencyUpperBound": 97.59999999403954
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 16,
+      "source": "arrows",
+      "event": 3629.8999999910593,
+      "captureStart": 3639.3999999910593,
+      "renderUpperBound": 3721.199999988079,
+      "latencyUpperBound": 91.29999999701977
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 17,
+      "source": "arrows",
+      "event": 3829.699999988079,
+      "captureStart": 3838.5,
+      "renderUpperBound": 3920.0999999940395,
+      "latencyUpperBound": 90.40000000596046
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 18,
+      "source": "arrows",
+      "event": 4027.8999999910593,
+      "captureStart": 4036.2999999970198,
+      "renderUpperBound": 4122.5,
+      "latencyUpperBound": 94.6000000089407
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 19,
+      "source": "arrows",
+      "event": 4228.29999999702,
+      "captureStart": 4236.5,
+      "renderUpperBound": 4321.5,
+      "latencyUpperBound": 93.20000000298023
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 20,
+      "source": "arrows",
+      "event": 4429,
+      "captureStart": 4435.79999999702,
+      "renderUpperBound": 4525.899999991059,
+      "latencyUpperBound": 96.8999999910593
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 21,
+      "source": "arrows",
+      "event": 4629,
+      "captureStart": 4637.5,
+      "renderUpperBound": 4727,
+      "latencyUpperBound": 98
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 22,
+      "source": "arrows",
+      "event": 4830.699999988079,
+      "captureStart": 4839.699999988079,
+      "renderUpperBound": 4927.199999988079,
+      "latencyUpperBound": 96.5
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 23,
+      "source": "arrows",
+      "event": 5029,
+      "captureStart": 5036.699999988079,
+      "renderUpperBound": 5149.29999999702,
+      "latencyUpperBound": 120.29999999701977
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 24,
+      "source": "arrows",
+      "event": 5228.5,
+      "captureStart": 5236.29999999702,
+      "renderUpperBound": 5320.79999999702,
+      "latencyUpperBound": 92.29999999701977
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 25,
+      "source": "wasd",
+      "event": 5429.5999999940395,
+      "captureStart": 5438.399999991059,
+      "renderUpperBound": 5532.699999988079,
+      "latencyUpperBound": 103.09999999403954
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 26,
+      "source": "wasd",
+      "event": 5630.79999999702,
+      "captureStart": 5639.5,
+      "renderUpperBound": 5716.899999991059,
+      "latencyUpperBound": 86.09999999403954
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 27,
+      "source": "wasd",
+      "event": 5845.79999999702,
+      "captureStart": 5853.399999991059,
+      "renderUpperBound": 5945.79999999702,
+      "latencyUpperBound": 100
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 28,
+      "source": "wasd",
+      "event": 6046.79999999702,
+      "captureStart": 6054.699999988079,
+      "renderUpperBound": 6136.0999999940395,
+      "latencyUpperBound": 89.29999999701977
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 29,
+      "source": "wasd",
+      "event": 6247,
+      "captureStart": 6254.899999991059,
+      "renderUpperBound": 6342.0999999940395,
+      "latencyUpperBound": 95.09999999403954
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 30,
+      "source": "wasd",
+      "event": 6446.0999999940395,
+      "captureStart": 6454.5,
+      "renderUpperBound": 6536.699999988079,
+      "latencyUpperBound": 90.59999999403954
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 31,
+      "source": "wasd",
+      "event": 6645.399999991059,
+      "captureStart": 6654.29999999702,
+      "renderUpperBound": 6734.5,
+      "latencyUpperBound": 89.1000000089407
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 32,
+      "source": "wasd",
+      "event": 6845.0999999940395,
+      "captureStart": 6854.399999991059,
+      "renderUpperBound": 6928.699999988079,
+      "latencyUpperBound": 83.59999999403954
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 33,
+      "source": "wasd",
+      "event": 7044.5999999940395,
+      "captureStart": 7051.699999988079,
+      "renderUpperBound": 7133.5999999940395,
+      "latencyUpperBound": 89
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 34,
+      "source": "wasd",
+      "event": 7245,
+      "captureStart": 7253,
+      "renderUpperBound": 7338,
+      "latencyUpperBound": 93
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 35,
+      "source": "wasd",
+      "event": 7462.79999999702,
+      "captureStart": 7470.399999991059,
+      "renderUpperBound": 7557.699999988079,
+      "latencyUpperBound": 94.8999999910593
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 36,
+      "source": "wasd",
+      "event": 7662.399999991059,
+      "captureStart": 7670.199999988079,
+      "renderUpperBound": 7757.5,
+      "latencyUpperBound": 95.1000000089407
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 37,
+      "source": "wasd",
+      "event": 7862.399999991059,
+      "captureStart": 7869.5,
+      "renderUpperBound": 7952.5,
+      "latencyUpperBound": 90.1000000089407
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 38,
+      "source": "wasd",
+      "event": 8063,
+      "captureStart": 8070.5999999940395,
+      "renderUpperBound": 8151,
+      "latencyUpperBound": 88
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 39,
+      "source": "wasd",
+      "event": 8262.699999988079,
+      "captureStart": 8270.199999988079,
+      "renderUpperBound": 8350.89999999106,
+      "latencyUpperBound": 88.20000000298023
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 40,
+      "source": "wasd",
+      "event": 8463.199999988079,
+      "captureStart": 8472.09999999404,
+      "renderUpperBound": 8551.79999999702,
+      "latencyUpperBound": 88.6000000089407
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 41,
+      "source": "wasd",
+      "event": 8662.699999988079,
+      "captureStart": 8671,
+      "renderUpperBound": 8756.59999999404,
+      "latencyUpperBound": 93.90000000596046
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 42,
+      "source": "wasd",
+      "event": 8861.59999999404,
+      "captureStart": 8870.5,
+      "renderUpperBound": 8952,
+      "latencyUpperBound": 90.40000000596046
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 43,
+      "source": "wasd",
+      "event": 9061.699999988079,
+      "captureStart": 9070.199999988079,
+      "renderUpperBound": 9154.699999988079,
+      "latencyUpperBound": 93
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 44,
+      "source": "wasd",
+      "event": 9261.199999988079,
+      "captureStart": 9269.199999988079,
+      "renderUpperBound": 9354,
+      "latencyUpperBound": 92.80000001192093
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 45,
+      "source": "wasd",
+      "event": 9463,
+      "captureStart": 9471.29999999702,
+      "renderUpperBound": 9558.29999999702,
+      "latencyUpperBound": 95.29999999701977
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 46,
+      "source": "wasd",
+      "event": 9680,
+      "captureStart": 9688.39999999106,
+      "renderUpperBound": 9767.59999999404,
+      "latencyUpperBound": 87.59999999403954
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 47,
+      "source": "wasd",
+      "event": 9880.79999999702,
+      "captureStart": 9888.59999999404,
+      "renderUpperBound": 9968.199999988079,
+      "latencyUpperBound": 87.3999999910593
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 48,
+      "source": "wasd",
+      "event": 10079.59999999404,
+      "captureStart": 10086.89999999106,
+      "renderUpperBound": 10171.89999999106,
+      "latencyUpperBound": 92.29999999701977
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 49,
+      "source": "wasd",
+      "event": 10280.89999999106,
+      "captureStart": 10290.39999999106,
+      "renderUpperBound": 10367.39999999106,
+      "latencyUpperBound": 86.5
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 50,
+      "source": "pointer",
+      "event": 10516.29999999702,
+      "captureStart": 10526.699999988079,
+      "renderUpperBound": 10607.199999988079,
+      "latencyUpperBound": 90.8999999910593
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 51,
+      "source": "pointer",
+      "event": 10716.39999999106,
+      "captureStart": 10726.199999988079,
+      "renderUpperBound": 10811.29999999702,
+      "latencyUpperBound": 94.90000000596046
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 52,
+      "source": "pointer",
+      "event": 10915.89999999106,
+      "captureStart": 10926.5,
+      "renderUpperBound": 11006,
+      "latencyUpperBound": 90.1000000089407
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 53,
+      "source": "pointer",
+      "event": 11116.39999999106,
+      "captureStart": 11126.199999988079,
+      "renderUpperBound": 11199.09999999404,
+      "latencyUpperBound": 82.70000000298023
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 54,
+      "source": "pointer",
+      "event": 11314.59999999404,
+      "captureStart": 11325.199999988079,
+      "renderUpperBound": 11402.89999999106,
+      "latencyUpperBound": 88.29999999701977
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 55,
+      "source": "pointer",
+      "event": 11530.09999999404,
+      "captureStart": 11538.39999999106,
+      "renderUpperBound": 11629.39999999106,
+      "latencyUpperBound": 99.29999999701977
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 56,
+      "source": "pointer",
+      "event": 11729.39999999106,
+      "captureStart": 11737.39999999106,
+      "renderUpperBound": 11822,
+      "latencyUpperBound": 92.6000000089407
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 57,
+      "source": "pointer",
+      "event": 11930.59999999404,
+      "captureStart": 11938.699999988079,
+      "renderUpperBound": 12056.09999999404,
+      "latencyUpperBound": 125.5
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 58,
+      "source": "pointer",
+      "event": 12129.79999999702,
+      "captureStart": 12138.5,
+      "renderUpperBound": 12215.199999988079,
+      "latencyUpperBound": 85.3999999910593
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 59,
+      "source": "pointer",
+      "event": 12328.89999999106,
+      "captureStart": 12336.89999999106,
+      "renderUpperBound": 12461.79999999702,
+      "latencyUpperBound": 132.90000000596046
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 60,
+      "source": "pointer",
+      "event": 12532,
+      "captureStart": 12540.699999988079,
+      "renderUpperBound": 12621.5,
+      "latencyUpperBound": 89.5
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 61,
+      "source": "pointer",
+      "event": 12729.5,
+      "captureStart": 12736.59999999404,
+      "renderUpperBound": 12811.59999999404,
+      "latencyUpperBound": 82.09999999403954
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 62,
+      "source": "pointer",
+      "event": 12929.79999999702,
+      "captureStart": 12939.39999999106,
+      "renderUpperBound": 13008.09999999404,
+      "latencyUpperBound": 78.29999999701977
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 63,
+      "source": "pointer",
+      "event": 13128.699999988079,
+      "captureStart": 13136.89999999106,
+      "renderUpperBound": 13216.5,
+      "latencyUpperBound": 87.80000001192093
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 64,
+      "source": "pointer",
+      "event": 13329.09999999404,
+      "captureStart": 13337,
+      "renderUpperBound": 13419.5,
+      "latencyUpperBound": 90.40000000596046
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 65,
+      "source": "pointer",
+      "event": 13529.199999988079,
+      "captureStart": 13537.59999999404,
+      "renderUpperBound": 13621.699999988079,
+      "latencyUpperBound": 92.5
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 66,
+      "source": "pointer",
+      "event": 13729.39999999106,
+      "captureStart": 13737.09999999404,
+      "renderUpperBound": 13823,
+      "latencyUpperBound": 93.6000000089407
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 67,
+      "source": "pointer",
+      "event": 13929.89999999106,
+      "captureStart": 13938.29999999702,
+      "renderUpperBound": 14042,
+      "latencyUpperBound": 112.1000000089407
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 68,
+      "source": "pointer",
+      "event": 14129.29999999702,
+      "captureStart": 14136.59999999404,
+      "renderUpperBound": 14216.699999988079,
+      "latencyUpperBound": 87.3999999910593
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 69,
+      "source": "pointer",
+      "event": 14346.39999999106,
+      "captureStart": 14355.59999999404,
+      "renderUpperBound": 14435.79999999702,
+      "latencyUpperBound": 89.40000000596046
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 70,
+      "source": "pointer",
+      "event": 14545.5,
+      "captureStart": 14554.199999988079,
+      "renderUpperBound": 14636.5,
+      "latencyUpperBound": 91
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 71,
+      "source": "pointer",
+      "event": 14747.699999988079,
+      "captureStart": 14757.89999999106,
+      "renderUpperBound": 14830.699999988079,
+      "latencyUpperBound": 83
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 72,
+      "source": "pointer",
+      "event": 14947.5,
+      "captureStart": 14957.59999999404,
+      "renderUpperBound": 15045.5,
+      "latencyUpperBound": 98
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 73,
+      "source": "pointer",
+      "event": 15146.39999999106,
+      "captureStart": 15153.5,
+      "renderUpperBound": 15236.699999988079,
+      "latencyUpperBound": 90.29999999701977
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 74,
+      "source": "pointer",
+      "event": 15346.09999999404,
+      "captureStart": 15354.5,
+      "renderUpperBound": 15430.09999999404,
+      "latencyUpperBound": 84
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 75,
+      "source": "pointer",
+      "event": 15546.199999988079,
+      "captureStart": 15554.79999999702,
+      "renderUpperBound": 15661.199999988079,
+      "latencyUpperBound": 115
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 76,
+      "source": "pointer",
+      "event": 15745.89999999106,
+      "captureStart": 15754.5,
+      "renderUpperBound": 15861.699999988079,
+      "latencyUpperBound": 115.79999999701977
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 77,
+      "source": "pointer",
+      "event": 15948.699999988079,
+      "captureStart": 15959.699999988079,
+      "renderUpperBound": 16058.29999999702,
+      "latencyUpperBound": 109.6000000089407
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 78,
+      "source": "pointer",
+      "event": 16146.199999988079,
+      "captureStart": 16158.89999999106,
+      "renderUpperBound": 16258.39999999106,
+      "latencyUpperBound": 112.20000000298023
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 79,
+      "source": "pointer",
+      "event": 16345.39999999106,
+      "captureStart": 16354.09999999404,
+      "renderUpperBound": 16455.09999999404,
+      "latencyUpperBound": 109.70000000298023
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 80,
+      "source": "pointer",
+      "event": 16546,
+      "captureStart": 16554.59999999404,
+      "renderUpperBound": 16639.5,
+      "latencyUpperBound": 93.5
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 81,
+      "source": "pointer",
+      "event": 16745.69999998808,
+      "captureStart": 16754.19999998808,
+      "renderUpperBound": 16846.79999999702,
+      "latencyUpperBound": 101.1000000089407
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 82,
+      "source": "pointer",
+      "event": 16947.29999999702,
+      "captureStart": 16957.69999998808,
+      "renderUpperBound": 17038.59999999404,
+      "latencyUpperBound": 91.29999999701977
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 83,
+      "source": "pointer",
+      "event": 17156.19999998808,
+      "captureStart": 17174.39999999106,
+      "renderUpperBound": 17289.89999999106,
+      "latencyUpperBound": 133.70000000298023
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 84,
+      "source": "pointer",
+      "event": 17346.79999999702,
+      "captureStart": 17354.19999998808,
+      "renderUpperBound": 17461.09999999404,
+      "latencyUpperBound": 114.29999999701977
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 85,
+      "source": "pointer",
+      "event": 17564.5,
+      "captureStart": 17574.59999999404,
+      "renderUpperBound": 17665.5,
+      "latencyUpperBound": 101
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 86,
+      "source": "pointer",
+      "event": 17765.39999999106,
+      "captureStart": 17776.29999999702,
+      "renderUpperBound": 17854.5,
+      "latencyUpperBound": 89.1000000089407
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 87,
+      "source": "pointer",
+      "event": 17964.5,
+      "captureStart": 17976.19999998808,
+      "renderUpperBound": 18056.19999998808,
+      "latencyUpperBound": 91.69999998807907
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 88,
+      "source": "pointer",
+      "event": 18161.79999999702,
+      "captureStart": 18169,
+      "renderUpperBound": 18254.39999999106,
+      "latencyUpperBound": 92.59999999403954
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 89,
+      "source": "pointer",
+      "event": 18363.19999998808,
+      "captureStart": 18373.69999998808,
+      "renderUpperBound": 18455.09999999404,
+      "latencyUpperBound": 91.90000000596046
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 90,
+      "source": "pointer",
+      "event": 18563.69999998808,
+      "captureStart": 18572.59999999404,
+      "renderUpperBound": 18654.09999999404,
+      "latencyUpperBound": 90.40000000596046
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 91,
+      "source": "pointer",
+      "event": 18764.39999999106,
+      "captureStart": 18775,
+      "renderUpperBound": 18854.69999998808,
+      "latencyUpperBound": 90.29999999701977
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 92,
+      "source": "pointer",
+      "event": 18963.89999999106,
+      "captureStart": 18971.69999998808,
+      "renderUpperBound": 19056.5,
+      "latencyUpperBound": 92.6000000089407
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 93,
+      "source": "pointer",
+      "event": 19164.69999998808,
+      "captureStart": 19174,
+      "renderUpperBound": 19257.29999999702,
+      "latencyUpperBound": 92.6000000089407
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 94,
+      "source": "pointer",
+      "event": 19363.09999999404,
+      "captureStart": 19371.89999999106,
+      "renderUpperBound": 19457,
+      "latencyUpperBound": 93.90000000596046
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 95,
+      "source": "pointer",
+      "event": 19564.09999999404,
+      "captureStart": 19573.59999999404,
+      "renderUpperBound": 19658.09999999404,
+      "latencyUpperBound": 94
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 96,
+      "source": "pointer",
+      "event": 19763.59999999404,
+      "captureStart": 19772.39999999106,
+      "renderUpperBound": 19854.29999999702,
+      "latencyUpperBound": 90.70000000298023
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 97,
+      "source": "pointer",
+      "event": 19964.29999999702,
+      "captureStart": 19974,
+      "renderUpperBound": 20061.29999999702,
+      "latencyUpperBound": 97
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 98,
+      "source": "pointer",
+      "event": 20180,
+      "captureStart": 20188.09999999404,
+      "renderUpperBound": 20265.89999999106,
+      "latencyUpperBound": 85.8999999910593
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "i": 99,
+      "source": "pointer",
+      "event": 20381.69999998808,
+      "captureStart": 20390.59999999404,
+      "renderUpperBound": 20471.19999998808,
+      "latencyUpperBound": 89.5
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 0,
+      "source": "arrows",
+      "event": 342.79999999701977,
+      "captureStart": 353,
+      "renderUpperBound": 397.5,
+      "latencyUpperBound": 54.70000000298023
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 1,
+      "source": "arrows",
+      "event": 542.4000000059605,
+      "captureStart": 551.6000000089407,
+      "renderUpperBound": 601.1000000089407,
+      "latencyUpperBound": 58.70000000298023
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 2,
+      "source": "arrows",
+      "event": 758,
+      "captureStart": 764.7999999970198,
+      "renderUpperBound": 814.1000000089407,
+      "latencyUpperBound": 56.1000000089407
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 3,
+      "source": "arrows",
+      "event": 958.5,
+      "captureStart": 964.7999999970198,
+      "renderUpperBound": 1013.6000000089407,
+      "latencyUpperBound": 55.1000000089407
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 4,
+      "source": "arrows",
+      "event": 1159.2000000029802,
+      "captureStart": 1168.5,
+      "renderUpperBound": 1213,
+      "latencyUpperBound": 53.79999999701977
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 5,
+      "source": "arrows",
+      "event": 1359.7999999970198,
+      "captureStart": 1367.1000000089407,
+      "renderUpperBound": 1407.7000000029802,
+      "latencyUpperBound": 47.900000005960464
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 6,
+      "source": "arrows",
+      "event": 1558.1000000089407,
+      "captureStart": 1564.7999999970198,
+      "renderUpperBound": 1591.7999999970198,
+      "latencyUpperBound": 33.69999998807907
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 7,
+      "source": "arrows",
+      "event": 1758.2999999970198,
+      "captureStart": 1764.2999999970198,
+      "renderUpperBound": 1800,
+      "latencyUpperBound": 41.70000000298023
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 8,
+      "source": "arrows",
+      "event": 1958.7000000029802,
+      "captureStart": 1966.4000000059605,
+      "renderUpperBound": 2017.6000000089407,
+      "latencyUpperBound": 58.900000005960464
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 9,
+      "source": "arrows",
+      "event": 2159.5,
+      "captureStart": 2168.1000000089407,
+      "renderUpperBound": 2213.4000000059605,
+      "latencyUpperBound": 53.900000005960464
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 10,
+      "source": "arrows",
+      "event": 2357.9000000059605,
+      "captureStart": 2365.2000000029802,
+      "renderUpperBound": 2413.7000000029802,
+      "latencyUpperBound": 55.79999999701977
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 11,
+      "source": "arrows",
+      "event": 2558.6000000089407,
+      "captureStart": 2565.7999999970198,
+      "renderUpperBound": 2611.6000000089407,
+      "latencyUpperBound": 53
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 12,
+      "source": "arrows",
+      "event": 2759.2000000029802,
+      "captureStart": 2767.6000000089407,
+      "renderUpperBound": 2812,
+      "latencyUpperBound": 52.79999999701977
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 13,
+      "source": "arrows",
+      "event": 2958.2000000029802,
+      "captureStart": 2964.4000000059605,
+      "renderUpperBound": 2997,
+      "latencyUpperBound": 38.79999999701977
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 14,
+      "source": "arrows",
+      "event": 3158,
+      "captureStart": 3164.2000000029802,
+      "renderUpperBound": 3198.5,
+      "latencyUpperBound": 40.5
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 15,
+      "source": "arrows",
+      "event": 3359,
+      "captureStart": 3365.6000000089407,
+      "renderUpperBound": 3418.6000000089407,
+      "latencyUpperBound": 59.6000000089407
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 16,
+      "source": "arrows",
+      "event": 3557.5,
+      "captureStart": 3562.5,
+      "renderUpperBound": 3597.2000000029802,
+      "latencyUpperBound": 39.70000000298023
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 17,
+      "source": "arrows",
+      "event": 3759.6000000089407,
+      "captureStart": 3765.5,
+      "renderUpperBound": 3798.6000000089407,
+      "latencyUpperBound": 39
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 18,
+      "source": "arrows",
+      "event": 3975.7000000029802,
+      "captureStart": 3982.6000000089407,
+      "renderUpperBound": 4010.6000000089407,
+      "latencyUpperBound": 34.900000005960464
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 19,
+      "source": "arrows",
+      "event": 4175.70000000298,
+      "captureStart": 4183.600000008941,
+      "renderUpperBound": 4233,
+      "latencyUpperBound": 57.29999999701977
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 20,
+      "source": "arrows",
+      "event": 4375.79999999702,
+      "captureStart": 4383.79999999702,
+      "renderUpperBound": 4435.600000008941,
+      "latencyUpperBound": 59.80000001192093
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 21,
+      "source": "arrows",
+      "event": 4576.4000000059605,
+      "captureStart": 4586.20000000298,
+      "renderUpperBound": 4641.4000000059605,
+      "latencyUpperBound": 65
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 22,
+      "source": "arrows",
+      "event": 4775.600000008941,
+      "captureStart": 4784.4000000059605,
+      "renderUpperBound": 4824.70000000298,
+      "latencyUpperBound": 49.099999994039536
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 23,
+      "source": "arrows",
+      "event": 4976.29999999702,
+      "captureStart": 4983.4000000059605,
+      "renderUpperBound": 5030.100000008941,
+      "latencyUpperBound": 53.80000001192093
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 24,
+      "source": "arrows",
+      "event": 5175.79999999702,
+      "captureStart": 5183,
+      "renderUpperBound": 5227.79999999702,
+      "latencyUpperBound": 52
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 25,
+      "source": "wasd",
+      "event": 5375.600000008941,
+      "captureStart": 5384,
+      "renderUpperBound": 5432.600000008941,
+      "latencyUpperBound": 57
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 26,
+      "source": "wasd",
+      "event": 5574.79999999702,
+      "captureStart": 5582,
+      "renderUpperBound": 5628.9000000059605,
+      "latencyUpperBound": 54.1000000089407
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 27,
+      "source": "wasd",
+      "event": 5774.9000000059605,
+      "captureStart": 5783,
+      "renderUpperBound": 5827.79999999702,
+      "latencyUpperBound": 52.8999999910593
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 28,
+      "source": "wasd",
+      "event": 5974.4000000059605,
+      "captureStart": 5980.600000008941,
+      "renderUpperBound": 6013.70000000298,
+      "latencyUpperBound": 39.29999999701977
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 29,
+      "source": "wasd",
+      "event": 6176.29999999702,
+      "captureStart": 6183.600000008941,
+      "renderUpperBound": 6233.4000000059605,
+      "latencyUpperBound": 57.1000000089407
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 30,
+      "source": "wasd",
+      "event": 6375.4000000059605,
+      "captureStart": 6382.70000000298,
+      "renderUpperBound": 6429.70000000298,
+      "latencyUpperBound": 54.29999999701977
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 31,
+      "source": "wasd",
+      "event": 6594.600000008941,
+      "captureStart": 6603.20000000298,
+      "renderUpperBound": 6646.70000000298,
+      "latencyUpperBound": 52.099999994039536
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 32,
+      "source": "wasd",
+      "event": 6793.9000000059605,
+      "captureStart": 6802,
+      "renderUpperBound": 6844.79999999702,
+      "latencyUpperBound": 50.8999999910593
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 33,
+      "source": "wasd",
+      "event": 6991.70000000298,
+      "captureStart": 6999.4000000059605,
+      "renderUpperBound": 7044.20000000298,
+      "latencyUpperBound": 52.5
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 34,
+      "source": "wasd",
+      "event": 7194.20000000298,
+      "captureStart": 7201.600000008941,
+      "renderUpperBound": 7249.5,
+      "latencyUpperBound": 55.29999999701977
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 35,
+      "source": "wasd",
+      "event": 7393.5,
+      "captureStart": 7401.4000000059605,
+      "renderUpperBound": 7443.29999999702,
+      "latencyUpperBound": 49.79999999701977
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 36,
+      "source": "wasd",
+      "event": 7591.600000008941,
+      "captureStart": 7599.29999999702,
+      "renderUpperBound": 7643.20000000298,
+      "latencyUpperBound": 51.599999994039536
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 37,
+      "source": "wasd",
+      "event": 7791.5,
+      "captureStart": 7799.70000000298,
+      "renderUpperBound": 7842.20000000298,
+      "latencyUpperBound": 50.70000000298023
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 38,
+      "source": "wasd",
+      "event": 7991.5,
+      "captureStart": 7999.600000008941,
+      "renderUpperBound": 8041.79999999702,
+      "latencyUpperBound": 50.29999999701977
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 39,
+      "source": "wasd",
+      "event": 8193.5,
+      "captureStart": 8200.60000000894,
+      "renderUpperBound": 8246.29999999702,
+      "latencyUpperBound": 52.79999999701977
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 40,
+      "source": "wasd",
+      "event": 8392.40000000596,
+      "captureStart": 8399.90000000596,
+      "renderUpperBound": 8449.29999999702,
+      "latencyUpperBound": 56.8999999910593
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 41,
+      "source": "wasd",
+      "event": 8593.90000000596,
+      "captureStart": 8601.60000000894,
+      "renderUpperBound": 8648.20000000298,
+      "latencyUpperBound": 54.29999999701977
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 42,
+      "source": "wasd",
+      "event": 8793.29999999702,
+      "captureStart": 8800.70000000298,
+      "renderUpperBound": 8849.40000000596,
+      "latencyUpperBound": 56.1000000089407
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 43,
+      "source": "wasd",
+      "event": 8995.29999999702,
+      "captureStart": 9002.79999999702,
+      "renderUpperBound": 9047.5,
+      "latencyUpperBound": 52.20000000298023
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 44,
+      "source": "wasd",
+      "event": 9210.5,
+      "captureStart": 9218.79999999702,
+      "renderUpperBound": 9261.40000000596,
+      "latencyUpperBound": 50.900000005960464
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 45,
+      "source": "wasd",
+      "event": 9410.29999999702,
+      "captureStart": 9417.70000000298,
+      "renderUpperBound": 9461.70000000298,
+      "latencyUpperBound": 51.400000005960464
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 46,
+      "source": "wasd",
+      "event": 9610,
+      "captureStart": 9618.29999999702,
+      "renderUpperBound": 9665.5,
+      "latencyUpperBound": 55.5
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 47,
+      "source": "wasd",
+      "event": 9808,
+      "captureStart": 9813.79999999702,
+      "renderUpperBound": 9843.90000000596,
+      "latencyUpperBound": 35.900000005960464
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 48,
+      "source": "wasd",
+      "event": 10010.10000000894,
+      "captureStart": 10021.60000000894,
+      "renderUpperBound": 10065.70000000298,
+      "latencyUpperBound": 55.599999994039536
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 49,
+      "source": "wasd",
+      "event": 10208.29999999702,
+      "captureStart": 10216.40000000596,
+      "renderUpperBound": 10265.10000000894,
+      "latencyUpperBound": 56.80000001192093
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 50,
+      "source": "tap",
+      "event": 10458.20000000298,
+      "captureStart": 10466.60000000894,
+      "renderUpperBound": 10508.70000000298,
+      "latencyUpperBound": 50.5
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 51,
+      "source": "tap",
+      "event": 10658.20000000298,
+      "captureStart": 10666.79999999702,
+      "renderUpperBound": 10711.5,
+      "latencyUpperBound": 53.29999999701977
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 52,
+      "source": "tap",
+      "event": 10856.70000000298,
+      "captureStart": 10863,
+      "renderUpperBound": 10901.5,
+      "latencyUpperBound": 44.79999999701977
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 53,
+      "source": "tap",
+      "event": 11058.40000000596,
+      "captureStart": 11067.10000000894,
+      "renderUpperBound": 11110.70000000298,
+      "latencyUpperBound": 52.29999999701977
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 54,
+      "source": "tap",
+      "event": 11259,
+      "captureStart": 11267,
+      "renderUpperBound": 11312.79999999702,
+      "latencyUpperBound": 53.79999999701977
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 55,
+      "source": "tap",
+      "event": 11458.5,
+      "captureStart": 11466.5,
+      "renderUpperBound": 11510.5,
+      "latencyUpperBound": 52
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 56,
+      "source": "tap",
+      "event": 11659,
+      "captureStart": 11667.90000000596,
+      "renderUpperBound": 11708.90000000596,
+      "latencyUpperBound": 49.900000005960464
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 57,
+      "source": "tap",
+      "event": 11875.40000000596,
+      "captureStart": 11883.90000000596,
+      "renderUpperBound": 11928.70000000298,
+      "latencyUpperBound": 53.29999999701977
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 58,
+      "source": "tap",
+      "event": 12075,
+      "captureStart": 12084.29999999702,
+      "renderUpperBound": 12130.10000000894,
+      "latencyUpperBound": 55.1000000089407
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 59,
+      "source": "tap",
+      "event": 12273.5,
+      "captureStart": 12282,
+      "renderUpperBound": 12328,
+      "latencyUpperBound": 54.5
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 60,
+      "source": "tap",
+      "event": 12473.20000000298,
+      "captureStart": 12481.79999999702,
+      "renderUpperBound": 12527.5,
+      "latencyUpperBound": 54.29999999701977
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 61,
+      "source": "tap",
+      "event": 12673.60000000894,
+      "captureStart": 12681.60000000894,
+      "renderUpperBound": 12730.20000000298,
+      "latencyUpperBound": 56.599999994039536
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 62,
+      "source": "tap",
+      "event": 12874.40000000596,
+      "captureStart": 12881.90000000596,
+      "renderUpperBound": 12932.40000000596,
+      "latencyUpperBound": 58
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 63,
+      "source": "tap",
+      "event": 13074.10000000894,
+      "captureStart": 13082.90000000596,
+      "renderUpperBound": 13132.70000000298,
+      "latencyUpperBound": 58.599999994039536
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 64,
+      "source": "tap",
+      "event": 13274.60000000894,
+      "captureStart": 13284,
+      "renderUpperBound": 13330.60000000894,
+      "latencyUpperBound": 56
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 65,
+      "source": "tap",
+      "event": 13474.79999999702,
+      "captureStart": 13482,
+      "renderUpperBound": 13531.90000000596,
+      "latencyUpperBound": 57.1000000089407
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 66,
+      "source": "tap",
+      "event": 13691.60000000894,
+      "captureStart": 13699.90000000596,
+      "renderUpperBound": 13742.79999999702,
+      "latencyUpperBound": 51.19999998807907
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 67,
+      "source": "tap",
+      "event": 13891.10000000894,
+      "captureStart": 13899.5,
+      "renderUpperBound": 13945.70000000298,
+      "latencyUpperBound": 54.599999994039536
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 68,
+      "source": "tap",
+      "event": 14090.60000000894,
+      "captureStart": 14099.40000000596,
+      "renderUpperBound": 14144,
+      "latencyUpperBound": 53.3999999910593
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 69,
+      "source": "tap",
+      "event": 14290.79999999702,
+      "captureStart": 14297.70000000298,
+      "renderUpperBound": 14344.70000000298,
+      "latencyUpperBound": 53.900000005960464
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 70,
+      "source": "tap",
+      "event": 14490.5,
+      "captureStart": 14499.70000000298,
+      "renderUpperBound": 14555.5,
+      "latencyUpperBound": 65
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 71,
+      "source": "tap",
+      "event": 14690.40000000596,
+      "captureStart": 14698.60000000894,
+      "renderUpperBound": 14749.10000000894,
+      "latencyUpperBound": 58.70000000298023
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 72,
+      "source": "tap",
+      "event": 14890.40000000596,
+      "captureStart": 14897.5,
+      "renderUpperBound": 14934.20000000298,
+      "latencyUpperBound": 43.79999999701977
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 73,
+      "source": "tap",
+      "event": 15091,
+      "captureStart": 15100.20000000298,
+      "renderUpperBound": 15151.60000000894,
+      "latencyUpperBound": 60.6000000089407
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 74,
+      "source": "tap",
+      "event": 15290.90000000596,
+      "captureStart": 15298.90000000596,
+      "renderUpperBound": 15343.79999999702,
+      "latencyUpperBound": 52.8999999910593
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 75,
+      "source": "tap",
+      "event": 15490.70000000298,
+      "captureStart": 15498.40000000596,
+      "renderUpperBound": 15542.40000000596,
+      "latencyUpperBound": 51.70000000298023
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 76,
+      "source": "tap",
+      "event": 15690.10000000894,
+      "captureStart": 15697.40000000596,
+      "renderUpperBound": 15724,
+      "latencyUpperBound": 33.8999999910593
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 77,
+      "source": "tap",
+      "event": 15891.40000000596,
+      "captureStart": 15901.10000000894,
+      "renderUpperBound": 15941.10000000894,
+      "latencyUpperBound": 49.70000000298023
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 78,
+      "source": "tap",
+      "event": 16106.90000000596,
+      "captureStart": 16116.20000000298,
+      "renderUpperBound": 16160.60000000894,
+      "latencyUpperBound": 53.70000000298023
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 79,
+      "source": "tap",
+      "event": 16306.20000000298,
+      "captureStart": 16314.5,
+      "renderUpperBound": 16362.90000000596,
+      "latencyUpperBound": 56.70000000298023
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 80,
+      "source": "tap",
+      "event": 16506.10000000894,
+      "captureStart": 16514.60000000894,
+      "renderUpperBound": 16559.70000000298,
+      "latencyUpperBound": 53.599999994039536
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 81,
+      "source": "tap",
+      "event": 16705.90000000596,
+      "captureStart": 16712.70000000298,
+      "renderUpperBound": 16743.20000000298,
+      "latencyUpperBound": 37.29999999701977
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 82,
+      "source": "tap",
+      "event": 16908.29999999702,
+      "captureStart": 16917.5,
+      "renderUpperBound": 16958.10000000894,
+      "latencyUpperBound": 49.80000001192093
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 83,
+      "source": "tap",
+      "event": 17108.10000000894,
+      "captureStart": 17118.20000000298,
+      "renderUpperBound": 17162.60000000894,
+      "latencyUpperBound": 54.5
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 84,
+      "source": "tap",
+      "event": 17307.20000000298,
+      "captureStart": 17314.79999999702,
+      "renderUpperBound": 17341.20000000298,
+      "latencyUpperBound": 34
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 85,
+      "source": "tap",
+      "event": 17507.79999999702,
+      "captureStart": 17516.79999999702,
+      "renderUpperBound": 17563.20000000298,
+      "latencyUpperBound": 55.400000005960464
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 86,
+      "source": "tap",
+      "event": 17707.79999999702,
+      "captureStart": 17716.5,
+      "renderUpperBound": 17759.60000000894,
+      "latencyUpperBound": 51.80000001192093
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 87,
+      "source": "tap",
+      "event": 17906.5,
+      "captureStart": 17914.40000000596,
+      "renderUpperBound": 17958.60000000894,
+      "latencyUpperBound": 52.1000000089407
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 88,
+      "source": "tap",
+      "event": 18107.60000000894,
+      "captureStart": 18117.20000000298,
+      "renderUpperBound": 18161,
+      "latencyUpperBound": 53.3999999910593
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 89,
+      "source": "tap",
+      "event": 18307.79999999702,
+      "captureStart": 18317,
+      "renderUpperBound": 18358.40000000596,
+      "latencyUpperBound": 50.6000000089407
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 90,
+      "source": "tap",
+      "event": 18507.5,
+      "captureStart": 18516,
+      "renderUpperBound": 18562.5,
+      "latencyUpperBound": 55
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 91,
+      "source": "tap",
+      "event": 18722.70000000298,
+      "captureStart": 18731.10000000894,
+      "renderUpperBound": 18776.20000000298,
+      "latencyUpperBound": 53.5
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 92,
+      "source": "tap",
+      "event": 18923.70000000298,
+      "captureStart": 18932.79999999702,
+      "renderUpperBound": 18980.60000000894,
+      "latencyUpperBound": 56.900000005960464
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 93,
+      "source": "tap",
+      "event": 19124.79999999702,
+      "captureStart": 19133.70000000298,
+      "renderUpperBound": 19177.79999999702,
+      "latencyUpperBound": 53
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 94,
+      "source": "tap",
+      "event": 19324.60000000894,
+      "captureStart": 19333.29999999702,
+      "renderUpperBound": 19378.29999999702,
+      "latencyUpperBound": 53.69999998807907
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 95,
+      "source": "tap",
+      "event": 19524.60000000894,
+      "captureStart": 19532.90000000596,
+      "renderUpperBound": 19579.60000000894,
+      "latencyUpperBound": 55
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 96,
+      "source": "tap",
+      "event": 19724.90000000596,
+      "captureStart": 19733.29999999702,
+      "renderUpperBound": 19778.60000000894,
+      "latencyUpperBound": 53.70000000298023
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 97,
+      "source": "tap",
+      "event": 19924,
+      "captureStart": 19932.5,
+      "renderUpperBound": 19977.29999999702,
+      "latencyUpperBound": 53.29999999701977
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 98,
+      "source": "tap",
+      "event": 20124.60000000894,
+      "captureStart": 20133.40000000596,
+      "renderUpperBound": 20175.90000000596,
+      "latencyUpperBound": 51.29999999701977
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "i": 99,
+      "source": "tap",
+      "event": 20324.79999999702,
+      "captureStart": 20333.79999999702,
+      "renderUpperBound": 20373.70000000298,
+      "latencyUpperBound": 48.900000005960464
+    }
+  ],
+  "ticks": [
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "records": [
+        {
+          "t": 109.19999998807907,
+          "x": 258,
+          "y": 258
+        },
+        {
+          "t": 118.19999998807907,
+          "x": 258,
+          "y": 258
+        },
+        {
+          "t": 185.5,
+          "x": 258,
+          "y": 258
+        },
+        {
+          "t": 387.8999999910593,
+          "x": 290,
+          "y": 258
+        },
+        {
+          "t": 589.8999999910593,
+          "x": 290,
+          "y": 290
+        },
+        {
+          "t": 791.3999999910593,
+          "x": 258,
+          "y": 290
+        },
+        {
+          "t": 993.1999999880791,
+          "x": 258,
+          "y": 258
+        },
+        {
+          "t": 1195.0999999940395,
+          "x": 290,
+          "y": 258
+        },
+        {
+          "t": 1396.8999999910593,
+          "x": 290,
+          "y": 290
+        },
+        {
+          "t": 1598.3999999910593,
+          "x": 258,
+          "y": 290
+        },
+        {
+          "t": 1799.7999999970198,
+          "x": 258,
+          "y": 258
+        },
+        {
+          "t": 2000.8999999910593,
+          "x": 290,
+          "y": 258
+        },
+        {
+          "t": 2201.8999999910593,
+          "x": 290,
+          "y": 290
+        },
+        {
+          "t": 2402.699999988079,
+          "x": 258,
+          "y": 290
+        },
+        {
+          "t": 2603.8999999910593,
+          "x": 258,
+          "y": 258
+        },
+        {
+          "t": 2805.5999999940395,
+          "x": 290,
+          "y": 258
+        },
+        {
+          "t": 3007.2999999970198,
+          "x": 290,
+          "y": 290
+        },
+        {
+          "t": 3208.5,
+          "x": 258,
+          "y": 290
+        },
+        {
+          "t": 3409.5999999940395,
+          "x": 258,
+          "y": 258
+        },
+        {
+          "t": 3610.8999999910593,
+          "x": 290,
+          "y": 258
+        },
+        {
+          "t": 3812.2999999970198,
+          "x": 290,
+          "y": 290
+        },
+        {
+          "t": 4013.5,
+          "x": 258,
+          "y": 290
+        },
+        {
+          "t": 4215.199999988079,
+          "x": 258,
+          "y": 258
+        },
+        {
+          "t": 4416.29999999702,
+          "x": 290,
+          "y": 258
+        },
+        {
+          "t": 4617.199999988079,
+          "x": 290,
+          "y": 290
+        },
+        {
+          "t": 4818.29999999702,
+          "x": 258,
+          "y": 290
+        },
+        {
+          "t": 5019.29999999702,
+          "x": 258,
+          "y": 258
+        },
+        {
+          "t": 5221.0999999940395,
+          "x": 290,
+          "y": 258
+        },
+        {
+          "t": 5422.5999999940395,
+          "x": 290,
+          "y": 290
+        },
+        {
+          "t": 5624.399999991059,
+          "x": 258,
+          "y": 290
+        },
+        {
+          "t": 5826.0999999940395,
+          "x": 258,
+          "y": 258
+        },
+        {
+          "t": 6031.199999988079,
+          "x": 290,
+          "y": 258
+        },
+        {
+          "t": 6232.899999991059,
+          "x": 290,
+          "y": 290
+        },
+        {
+          "t": 6434.29999999702,
+          "x": 258,
+          "y": 290
+        },
+        {
+          "t": 6636,
+          "x": 258,
+          "y": 258
+        },
+        {
+          "t": 6837.29999999702,
+          "x": 290,
+          "y": 258
+        },
+        {
+          "t": 7038.5,
+          "x": 290,
+          "y": 290
+        },
+        {
+          "t": 7239.5,
+          "x": 258,
+          "y": 290
+        },
+        {
+          "t": 7441.0999999940395,
+          "x": 258,
+          "y": 258
+        },
+        {
+          "t": 7642.199999988079,
+          "x": 290,
+          "y": 258
+        },
+        {
+          "t": 7843.899999991059,
+          "x": 290,
+          "y": 290
+        },
+        {
+          "t": 8045.199999988079,
+          "x": 258,
+          "y": 290
+        },
+        {
+          "t": 8247,
+          "x": 258,
+          "y": 258
+        },
+        {
+          "t": 8448.89999999106,
+          "x": 290,
+          "y": 258
+        },
+        {
+          "t": 8650.79999999702,
+          "x": 290,
+          "y": 290
+        },
+        {
+          "t": 8852.699999988079,
+          "x": 258,
+          "y": 290
+        },
+        {
+          "t": 9054.29999999702,
+          "x": 258,
+          "y": 258
+        },
+        {
+          "t": 9255.29999999702,
+          "x": 290,
+          "y": 258
+        },
+        {
+          "t": 9456.699999988079,
+          "x": 290,
+          "y": 290
+        },
+        {
+          "t": 9658.89999999106,
+          "x": 258,
+          "y": 290
+        },
+        {
+          "t": 9860.199999988079,
+          "x": 258,
+          "y": 258
+        },
+        {
+          "t": 10061.39999999106,
+          "x": 290,
+          "y": 258
+        },
+        {
+          "t": 10263.09999999404,
+          "x": 290,
+          "y": 290
+        },
+        {
+          "t": 10464.59999999404,
+          "x": 258,
+          "y": 290
+        },
+        {
+          "t": 10665.39999999106,
+          "x": 258,
+          "y": 258
+        },
+        {
+          "t": 10867.29999999702,
+          "x": 290,
+          "y": 258
+        },
+        {
+          "t": 11068.39999999106,
+          "x": 290,
+          "y": 290
+        },
+        {
+          "t": 11269.5,
+          "x": 258,
+          "y": 290
+        },
+        {
+          "t": 11474.09999999404,
+          "x": 258,
+          "y": 258
+        },
+        {
+          "t": 11678.39999999106,
+          "x": 290,
+          "y": 258
+        },
+        {
+          "t": 11879.5,
+          "x": 290,
+          "y": 290
+        },
+        {
+          "t": 12080.39999999106,
+          "x": 258,
+          "y": 290
+        },
+        {
+          "t": 12281.39999999106,
+          "x": 258,
+          "y": 258
+        },
+        {
+          "t": 12482.5,
+          "x": 290,
+          "y": 258
+        },
+        {
+          "t": 12683.39999999106,
+          "x": 290,
+          "y": 290
+        },
+        {
+          "t": 12884.5,
+          "x": 258,
+          "y": 290
+        },
+        {
+          "t": 13085.5,
+          "x": 258,
+          "y": 258
+        },
+        {
+          "t": 13286.5,
+          "x": 290,
+          "y": 258
+        },
+        {
+          "t": 13487.39999999106,
+          "x": 290,
+          "y": 290
+        },
+        {
+          "t": 13688.09999999404,
+          "x": 258,
+          "y": 290
+        },
+        {
+          "t": 13888.89999999106,
+          "x": 258,
+          "y": 258
+        },
+        {
+          "t": 14090,
+          "x": 290,
+          "y": 258
+        },
+        {
+          "t": 14291.09999999404,
+          "x": 290,
+          "y": 290
+        },
+        {
+          "t": 14492.09999999404,
+          "x": 258,
+          "y": 290
+        },
+        {
+          "t": 14693.199999988079,
+          "x": 258,
+          "y": 258
+        },
+        {
+          "t": 14894.09999999404,
+          "x": 290,
+          "y": 258
+        },
+        {
+          "t": 15095,
+          "x": 290,
+          "y": 290
+        },
+        {
+          "t": 15296.199999988079,
+          "x": 258,
+          "y": 290
+        },
+        {
+          "t": 15497.29999999702,
+          "x": 258,
+          "y": 258
+        },
+        {
+          "t": 15698.5,
+          "x": 290,
+          "y": 258
+        },
+        {
+          "t": 15899.5,
+          "x": 290,
+          "y": 290
+        },
+        {
+          "t": 16100.39999999106,
+          "x": 258,
+          "y": 290
+        },
+        {
+          "t": 16301.39999999106,
+          "x": 258,
+          "y": 258
+        },
+        {
+          "t": 16502.29999999702,
+          "x": 290,
+          "y": 258
+        },
+        {
+          "t": 16703.29999999702,
+          "x": 290,
+          "y": 290
+        },
+        {
+          "t": 16904.5,
+          "x": 258,
+          "y": 290
+        },
+        {
+          "t": 17105.39999999106,
+          "x": 258,
+          "y": 258
+        },
+        {
+          "t": 17306.79999999702,
+          "x": 290,
+          "y": 258
+        },
+        {
+          "t": 17508.39999999106,
+          "x": 290,
+          "y": 290
+        },
+        {
+          "t": 17709.29999999702,
+          "x": 258,
+          "y": 290
+        },
+        {
+          "t": 17910.59999999404,
+          "x": 258,
+          "y": 258
+        },
+        {
+          "t": 18112,
+          "x": 290,
+          "y": 258
+        },
+        {
+          "t": 18313.09999999404,
+          "x": 290,
+          "y": 290
+        },
+        {
+          "t": 18514.29999999702,
+          "x": 258,
+          "y": 290
+        },
+        {
+          "t": 18715.19999998808,
+          "x": 258,
+          "y": 258
+        },
+        {
+          "t": 18916.19999998808,
+          "x": 290,
+          "y": 258
+        },
+        {
+          "t": 19117.19999998808,
+          "x": 290,
+          "y": 290
+        },
+        {
+          "t": 19318.29999999702,
+          "x": 258,
+          "y": 290
+        },
+        {
+          "t": 19519.5,
+          "x": 258,
+          "y": 258
+        },
+        {
+          "t": 19720.79999999702,
+          "x": 290,
+          "y": 258
+        },
+        {
+          "t": 19922.69999998808,
+          "x": 290,
+          "y": 290
+        },
+        {
+          "t": 20124.39999999106,
+          "x": 258,
+          "y": 290
+        },
+        {
+          "t": 20325.79999999702,
+          "x": 258,
+          "y": 258
+        }
+      ]
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "records": [
+        {
+          "t": 69.6000000089407,
+          "x": 166,
+          "y": 166
+        },
+        {
+          "t": 75.79999999701977,
+          "x": 166,
+          "y": 166
+        },
+        {
+          "t": 131.29999999701977,
+          "x": 166,
+          "y": 166
+        },
+        {
+          "t": 336.6000000089407,
+          "x": 186.5,
+          "y": 166
+        },
+        {
+          "t": 537.6000000089407,
+          "x": 186.5,
+          "y": 186.5
+        },
+        {
+          "t": 738.7999999970198,
+          "x": 166,
+          "y": 186.5
+        },
+        {
+          "t": 939.7999999970198,
+          "x": 166,
+          "y": 166
+        },
+        {
+          "t": 1141.1000000089407,
+          "x": 186.5,
+          "y": 166
+        },
+        {
+          "t": 1341.9000000059605,
+          "x": 186.5,
+          "y": 186.5
+        },
+        {
+          "t": 1542.7999999970198,
+          "x": 166,
+          "y": 186.5
+        },
+        {
+          "t": 1743.7000000029802,
+          "x": 166,
+          "y": 166
+        },
+        {
+          "t": 1944.7999999970198,
+          "x": 186.5,
+          "y": 166
+        },
+        {
+          "t": 2145.7999999970198,
+          "x": 186.5,
+          "y": 186.5
+        },
+        {
+          "t": 2346.6000000089407,
+          "x": 166,
+          "y": 186.5
+        },
+        {
+          "t": 2547.7000000029802,
+          "x": 166,
+          "y": 166
+        },
+        {
+          "t": 2748.7000000029802,
+          "x": 186.5,
+          "y": 166
+        },
+        {
+          "t": 2949.6000000089407,
+          "x": 186.5,
+          "y": 186.5
+        },
+        {
+          "t": 3150.7000000029802,
+          "x": 166,
+          "y": 186.5
+        },
+        {
+          "t": 3351.6000000089407,
+          "x": 166,
+          "y": 166
+        },
+        {
+          "t": 3552.7999999970198,
+          "x": 186.5,
+          "y": 166
+        },
+        {
+          "t": 3754.2000000029802,
+          "x": 186.5,
+          "y": 186.5
+        },
+        {
+          "t": 3955.4000000059605,
+          "x": 166,
+          "y": 186.5
+        },
+        {
+          "t": 4156.70000000298,
+          "x": 166,
+          "y": 166
+        },
+        {
+          "t": 4358,
+          "x": 186.5,
+          "y": 166
+        },
+        {
+          "t": 4559.100000008941,
+          "x": 186.5,
+          "y": 186.5
+        },
+        {
+          "t": 4760.20000000298,
+          "x": 166,
+          "y": 186.5
+        },
+        {
+          "t": 4961.20000000298,
+          "x": 166,
+          "y": 166
+        },
+        {
+          "t": 5162.20000000298,
+          "x": 186.5,
+          "y": 166
+        },
+        {
+          "t": 5363.4000000059605,
+          "x": 186.5,
+          "y": 186.5
+        },
+        {
+          "t": 5564.600000008941,
+          "x": 166,
+          "y": 186.5
+        },
+        {
+          "t": 5766.100000008941,
+          "x": 166,
+          "y": 166
+        },
+        {
+          "t": 5967,
+          "x": 186.5,
+          "y": 166
+        },
+        {
+          "t": 6168.79999999702,
+          "x": 186.5,
+          "y": 186.5
+        },
+        {
+          "t": 6370.29999999702,
+          "x": 166,
+          "y": 186.5
+        },
+        {
+          "t": 6572,
+          "x": 166,
+          "y": 166
+        },
+        {
+          "t": 6773.20000000298,
+          "x": 186.5,
+          "y": 166
+        },
+        {
+          "t": 6974.4000000059605,
+          "x": 186.5,
+          "y": 186.5
+        },
+        {
+          "t": 7175.5,
+          "x": 166,
+          "y": 186.5
+        },
+        {
+          "t": 7376.4000000059605,
+          "x": 166,
+          "y": 166
+        },
+        {
+          "t": 7577.29999999702,
+          "x": 186.5,
+          "y": 166
+        },
+        {
+          "t": 7778.4000000059605,
+          "x": 186.5,
+          "y": 186.5
+        },
+        {
+          "t": 7979.29999999702,
+          "x": 166,
+          "y": 186.5
+        },
+        {
+          "t": 8180.5,
+          "x": 166,
+          "y": 166
+        },
+        {
+          "t": 8382.29999999702,
+          "x": 186.5,
+          "y": 166
+        },
+        {
+          "t": 8584.29999999702,
+          "x": 186.5,
+          "y": 186.5
+        },
+        {
+          "t": 8786.20000000298,
+          "x": 166,
+          "y": 186.5
+        },
+        {
+          "t": 8988,
+          "x": 166,
+          "y": 166
+        },
+        {
+          "t": 9189.5,
+          "x": 186.5,
+          "y": 166
+        },
+        {
+          "t": 9390.79999999702,
+          "x": 186.5,
+          "y": 186.5
+        },
+        {
+          "t": 9592.10000000894,
+          "x": 166,
+          "y": 186.5
+        },
+        {
+          "t": 9793.29999999702,
+          "x": 166,
+          "y": 166
+        },
+        {
+          "t": 9994.29999999702,
+          "x": 186.5,
+          "y": 166
+        },
+        {
+          "t": 10195.40000000596,
+          "x": 186.5,
+          "y": 186.5
+        },
+        {
+          "t": 10396.5,
+          "x": 166,
+          "y": 186.5
+        },
+        {
+          "t": 10597.70000000298,
+          "x": 166,
+          "y": 166
+        },
+        {
+          "t": 10798.79999999702,
+          "x": 186.5,
+          "y": 166
+        },
+        {
+          "t": 10999.79999999702,
+          "x": 186.5,
+          "y": 186.5
+        },
+        {
+          "t": 11201.40000000596,
+          "x": 166,
+          "y": 186.5
+        },
+        {
+          "t": 11402.70000000298,
+          "x": 166,
+          "y": 166
+        },
+        {
+          "t": 11604.40000000596,
+          "x": 186.5,
+          "y": 166
+        },
+        {
+          "t": 11806.29999999702,
+          "x": 186.5,
+          "y": 186.5
+        },
+        {
+          "t": 12007.70000000298,
+          "x": 166,
+          "y": 186.5
+        },
+        {
+          "t": 12208.90000000596,
+          "x": 166,
+          "y": 166
+        },
+        {
+          "t": 12410,
+          "x": 186.5,
+          "y": 166
+        },
+        {
+          "t": 12610.90000000596,
+          "x": 186.5,
+          "y": 186.5
+        },
+        {
+          "t": 12812.40000000596,
+          "x": 166,
+          "y": 186.5
+        },
+        {
+          "t": 13017.5,
+          "x": 166,
+          "y": 166
+        },
+        {
+          "t": 13218.90000000596,
+          "x": 186.5,
+          "y": 166
+        },
+        {
+          "t": 13420.70000000298,
+          "x": 186.5,
+          "y": 186.5
+        },
+        {
+          "t": 13622.29999999702,
+          "x": 166,
+          "y": 186.5
+        },
+        {
+          "t": 13823.5,
+          "x": 166,
+          "y": 166
+        },
+        {
+          "t": 14025,
+          "x": 186.5,
+          "y": 166
+        },
+        {
+          "t": 14226.40000000596,
+          "x": 186.5,
+          "y": 186.5
+        },
+        {
+          "t": 14427.5,
+          "x": 166,
+          "y": 186.5
+        },
+        {
+          "t": 14628.60000000894,
+          "x": 166,
+          "y": 166
+        },
+        {
+          "t": 14829.5,
+          "x": 186.5,
+          "y": 166
+        },
+        {
+          "t": 15030.40000000596,
+          "x": 186.5,
+          "y": 186.5
+        },
+        {
+          "t": 15232.40000000596,
+          "x": 166,
+          "y": 186.5
+        },
+        {
+          "t": 15434.10000000894,
+          "x": 166,
+          "y": 166
+        },
+        {
+          "t": 15635,
+          "x": 186.5,
+          "y": 166
+        },
+        {
+          "t": 15836.5,
+          "x": 186.5,
+          "y": 186.5
+        },
+        {
+          "t": 16038,
+          "x": 166,
+          "y": 186.5
+        },
+        {
+          "t": 16239.10000000894,
+          "x": 166,
+          "y": 166
+        },
+        {
+          "t": 16439.90000000596,
+          "x": 186.5,
+          "y": 166
+        },
+        {
+          "t": 16640.79999999702,
+          "x": 186.5,
+          "y": 186.5
+        },
+        {
+          "t": 16841.60000000894,
+          "x": 166,
+          "y": 186.5
+        },
+        {
+          "t": 17042.70000000298,
+          "x": 166,
+          "y": 166
+        },
+        {
+          "t": 17244.40000000596,
+          "x": 186.5,
+          "y": 166
+        },
+        {
+          "t": 17446.29999999702,
+          "x": 186.5,
+          "y": 186.5
+        },
+        {
+          "t": 17648.20000000298,
+          "x": 166,
+          "y": 186.5
+        },
+        {
+          "t": 17849.79999999702,
+          "x": 166,
+          "y": 166
+        },
+        {
+          "t": 18051.10000000894,
+          "x": 186.5,
+          "y": 166
+        },
+        {
+          "t": 18252.70000000298,
+          "x": 186.5,
+          "y": 186.5
+        },
+        {
+          "t": 18453.90000000596,
+          "x": 166,
+          "y": 186.5
+        },
+        {
+          "t": 18654.70000000298,
+          "x": 166,
+          "y": 166
+        },
+        {
+          "t": 18855.60000000894,
+          "x": 186.5,
+          "y": 166
+        },
+        {
+          "t": 19057.20000000298,
+          "x": 186.5,
+          "y": 186.5
+        },
+        {
+          "t": 19258.79999999702,
+          "x": 166,
+          "y": 186.5
+        },
+        {
+          "t": 19460.40000000596,
+          "x": 166,
+          "y": 166
+        },
+        {
+          "t": 19662,
+          "x": 186.5,
+          "y": 166
+        },
+        {
+          "t": 19863.29999999702,
+          "x": 186.5,
+          "y": 186.5
+        },
+        {
+          "t": 20064.60000000894,
+          "x": 166,
+          "y": 186.5
+        },
+        {
+          "t": 20266.10000000894,
+          "x": 166,
+          "y": 166
+        }
+      ]
+    }
+  ]
+}

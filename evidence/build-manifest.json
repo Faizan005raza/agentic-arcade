@@ -1,0 +1,95 @@
+{
+  "capturedAt": "2026-12-16T07:26:30.804Z",
+  "sourceCommit": "859dfd6da28cf304e6f259eaaab32660da3f8f75",
+  "node": "v24.23.0",
+  "source": [
+    {
+      "path": "src/games/snake/engine.ts",
+      "bytes": 2961,
+      "gzipBytes": 1069,
+      "sha256": "38e54d46d75316d0c0c159166992100037d370847730e999b5eb37da3ce33c27"
+    },
+    {
+      "path": "src/games/snake/session.ts",
+      "bytes": 10318,
+      "gzipBytes": 3696,
+      "sha256": "762f834b9898a366da8e2a143d345229af87c6e9832e06e6c2bbb267c1039525"
+    },
+    {
+      "path": "src/main.ts",
+      "bytes": 4179,
+      "gzipBytes": 1794,
+      "sha256": "4c3f1e8904424cb33752e2e9a95295c491da90a5910188533382255a0216ec7f"
+    },
+    {
+      "path": "src/platform/scope.ts",
+      "bytes": 2150,
+      "gzipBytes": 780,
+      "sha256": "6b011ce979c003f529609f9ffd6b50f94fd8d9a7032398343cafb6d3f4640104"
+    },
+    {
+      "path": "src/platform/scores.ts",
+      "bytes": 3287,
+      "gzipBytes": 1008,
+      "sha256": "f0e934e1d7ce906550249b76a274cc37949a669a486f92086dd8cc3561cb43e2"
+    },
+    {
+      "path": "src/platform/ticker.ts",
+      "bytes": 1268,
+      "gzipBytes": 451,
+      "sha256": "29bf280d9892a1981470ecb1a2253108b5a9288e411d93c92b71a127ea81ba88"
+    },
+    {
+      "path": "src/ui/styles.css",
+      "bytes": 3979,
+      "gzipBytes": 1343,
+      "sha256": "c49e539ba9ce82ea82b0cfc4592913695ed29d9775b83952c6fd23394149cb82"
+    },
+    {
+      "path": "package.json",
+      "sha256": "0f1d98f94b7cda23725c12e9d5735e546f5a71cddfcbc2af5ddc125a5595c23e"
+    },
+    {
+      "path": "package-lock.json",
+      "sha256": "5856a77da1ae2204b31b1eec7d570f1231646a14b16284871c8a00d94b98ab62"
+    },
+    {
+      "path": "scripts/build.mjs",
+      "sha256": "5a88c04cff06d12352e1facbb9dd42158068559c79df219246c618c616f9ad89"
+    },
+    {
+      "path": "vite.config.ts",
+      "sha256": "01adbfa754590050aa7381b5af2969ee820b54f79ff4bab5059762e384bbb59c"
+    },
+    {
+      "path": "index.html",
+      "sha256": "0979f9a7ce1edd02d1e5410b0c74c6beea31fd1655a62453dfc69b57cae19f82"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "dist/assets/index-__SAYm4h.css",
+      "bytes": 3149,
+      "gzipBytes": 1244,
+      "sha256": "a66ba398c9656331247de539cc81234e7bd4db738d9e6818b93849fe370d8c82"
+    },
+    {
+      "path": "dist/assets/index-D4PnTx14.js",
+      "bytes": 7991,
+      "gzipBytes": 3374,
+      "sha256": "8b7a25ba736ccdc6c9192d7e69fc91a758b4c3e2d343f02c8b874e1561853bd8"
+    },
+    {
+      "path": "dist/assets/snake-ef75a1b7dc94.js",
+      "bytes": 10009,
+      "gzipBytes": 3976,
+      "sha256": "ef75a1b7dc94c0e74e2d37bd14a54bb0b93ec6355b29278c0d592dd65b771396"
+    },
+    {
+      "path": "dist/index.html",
+      "bytes": 464,
+      "gzipBytes": 305,
+      "sha256": "4e22b795785594aa56a4c686c02f86557df8f5cf1b71c25c579b701509e0b736"
+    }
+  ]
+}

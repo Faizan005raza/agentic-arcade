@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.tooling/
+test-results/
+playwright-report/
+.browser-cache/
+evidence/frames/
+evidence/input-frames.zip
+
+evidence/prior/*.zip
+evidence/input-frames-*.zip
+evidence/candidate-dist.zip
+
+evidence/performance-full-viewport.json

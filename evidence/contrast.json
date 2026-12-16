@@ -1,0 +1,56 @@
+[
+  {
+    "name": "primary text",
+    "fg": "10180B",
+    "bg": "B9F56B",
+    "contrast": 14.113068742838614
+  },
+  {
+    "name": "body",
+    "fg": "B8C4D8",
+    "bg": "0B1020",
+    "contrast": 10.751518251916574
+  },
+  {
+    "name": "card secondary",
+    "fg": "B8C4D8",
+    "bg": "151D30",
+    "contrast": 9.538111460487823
+  },
+  {
+    "name": "text",
+    "fg": "F3F6FC",
+    "bg": "151D30",
+    "contrast": 15.515248180491195
+  },
+  {
+    "name": "disabled",
+    "fg": "B8C4D8",
+    "bg": "26324a",
+    "contrast": 7.282652622480073
+  },
+  {
+    "name": "border page",
+    "fg": "74839C",
+    "bg": "0B1020",
+    "contrast": 4.9307310236893445
+  },
+  {
+    "name": "border surface",
+    "fg": "74839C",
+    "bg": "151D30",
+    "contrast": 4.3742531039512125
+  },
+  {
+    "name": "focus",
+    "fg": "F8E16C",
+    "bg": "151D30",
+    "contrast": 12.779146822953418
+  },
+  {
+    "name": "error",
+    "fg": "FFB4B4",
+    "bg": "0B1020",
+    "contrast": 11.214866071063845
+  }
+]

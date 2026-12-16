@@ -1,0 +1,26 @@
+[
+  {
+    "path": "dist/index.html",
+    "bytes": 464,
+    "gzipBytes": 307,
+    "sha256": "764aa772900c13c3237239031f5e927ab436da3faf33c4c7c13d405b6efc66ab"
+  },
+  {
+    "path": "dist/assets/index-BhAuWBPL.js",
+    "bytes": 7991,
+    "gzipBytes": 3376,
+    "sha256": "327462217bd022a19ad6aefeb147b0416f0f6298049ed932d4efaf00b9275df9"
+  },
+  {
+    "path": "dist/assets/index-__SAYm4h.css",
+    "bytes": 3149,
+    "gzipBytes": 1244,
+    "sha256": "a66ba398c9656331247de539cc81234e7bd4db738d9e6818b93849fe370d8c82"
+  },
+  {
+    "path": "dist/assets/snake-1e505789a4f3.js",
+    "bytes": 9952,
+    "gzipBytes": 3913,
+    "sha256": "1e505789a4f376d28700ca6e70948023b2b29102a1e78808ce8362001e593b05"
+  }
+]

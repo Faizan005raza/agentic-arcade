@@ -1,0 +1,29 @@
+{
+  "name": "agentic-arcade",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "24.23.0",
+    "npm": "11.6.4"
+  },
+  "packageManager": "npm@11.6.4",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "lint": "eslint src tests *.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "build": "tsc --noEmit && node scripts/build.mjs",
+    "preview": "vite preview --host 127.0.0.1",
+    "test:e2e": "playwright test"
+  },
+  "devDependencies": {
+    "vite": "8.4.4",
+    "typescript": "6.0.3",
+    "vitest": "5.1.2",
+    "eslint": "10.17.0",
+    "typescript-eslint": "8.76.0",
+    "@eslint/js": "10.0.1",
+    "@playwright/test": "1.66.0"
+  }
+}
