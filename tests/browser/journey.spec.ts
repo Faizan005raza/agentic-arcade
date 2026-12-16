@@ -217,6 +217,9 @@ test("pending initialization times out and late continuation cannot revive aband
 test("controlled full-board browser win commits final score and locks steering", async ({
   page,
 }) => {
+  await page.addInitScript(() => {
+    Storage.prototype.setItem = () => { throw Error("denied"); };
+  });
   await page.route("**/snake-*.js?*", async (route) => {
     const response = await route.fetch();
     const source = await response.text();
@@ -250,6 +253,7 @@ test("controlled full-board browser win commits final score and locks steering",
   await page.getByRole("button", { name: "Start", exact: true }).focus();
   await page.keyboard.press("Enter");
   await expect(page.locator("#state")).toHaveText("You won!");
+  await expect(page.locator("#live")).toHaveText("You won. Final score 2530. Best for this visit; could not save.");
   await expect(page.locator("#score")).toHaveText("2530");
   await expect(page.locator("#best")).toHaveText("2530");
   await expect(page.locator("#state")).toBeFocused();
@@ -328,4 +332,77 @@ test("keyboard exclusions and native direction-button activation share one ackno
   await expect(acknowledgement).toHaveText("Last accepted turn: Right · input 4");
   await expect(acknowledgement).not.toHaveAttribute("aria-live");
   expect(await acknowledgement.evaluate(node=>!!node.closest('[aria-live], [role="status"]'))).toBe(false);
+});
+
+
+test("storage notice and lifecycle share one publication without tick or input chatter", async ({ page }) => {
+  await page.addInitScript(() => {
+    Storage.prototype.getItem = () => { throw Error("denied"); };
+    Storage.prototype.removeItem = () => { throw Error("denied"); };
+    const descriptor = Object.getOwnPropertyDescriptor(Node.prototype, "textContent")!;
+    const messages: string[] = [];
+    Object.defineProperty(Node.prototype, "textContent", {
+      ...descriptor,
+      set(value: string) {
+        descriptor.set!.call(this, value);
+        if (this instanceof HTMLElement && this.id === "live") {
+          messages.push(value);
+          document.body.dataset.announcements = JSON.stringify(messages);
+        }
+      },
+    });
+  });
+  await page.goto("./#/games/snake");
+  await expect(page.locator("#live")).toHaveText("Ready. Start when ready. Saved best unavailable; scores work for this visit.");
+  const messages = () => page.evaluate(() => JSON.parse(document.body.dataset.announcements!) as string[]);
+  expect(await messages()).toHaveLength(1);
+  await page.clock.install();
+  await page.locator("#primary").click();
+  await page.locator('[data-dir="down"]').click();
+  await page.clock.runFor(200);
+  expect(await messages()).toEqual([
+    "Ready. Start when ready. Saved best unavailable; scores work for this visit.", "Running.",
+  ]);
+  await page.locator("#primary").click();
+  await expect(page.locator("#live")).toHaveText("Paused — manual. Resume when ready.");
+  await page.locator("#reset").click();
+  await page.locator("#confirm-reset").click();
+  const reset = "Saved best reset to 0. Reset for this visit; prior saved best may return on reload.";
+  await expect(page.locator("#live")).toHaveText(reset);
+  await page.locator("#reset").click();
+  await page.locator("#confirm-reset").click();
+  expect((await messages()).slice(-2)).toEqual([reset, reset]);
+  await page.locator("#restart").click();
+  await expect(page.locator("#live")).toHaveText("Ready. Start a new run.");
+  const beforeLeave = await messages();
+  await page.getByRole("link", { name: "Back to games" }).click();
+  await page.clock.runFor(2000);
+  expect(await messages()).toEqual(beforeLeave);
+});
+
+test("pause preserves a storage notice first observed during that transition", async ({ page }) => {
+  // Inject the snapshot boundary; the real session still owns rendering and pause.
+  await page.route("**/snake-*.js?*", async (route) => {
+    const response = await route.fetch();
+    const source = await response.text();
+    const exported = /export \{ (\w+) as initialize \};/;
+    expect(source).toMatch(exported);
+    const body = source.replace(exported, (_all, name) => `
+      export async function initialize(root, deps, scope) {
+        const read = deps.scores.getSnapshot;
+        deps.scores.getSnapshot = () => ({...read(), notice: document.body.dataset.fixtureNotice || ""});
+        return ${name}(root, deps, scope);
+      }
+    `);
+    await route.fulfill({ response, body, contentType: "text/javascript" });
+  });
+  await page.goto("./#/games/snake");
+  await page.clock.install();
+  await page.locator("#primary").click();
+  await page.evaluate(() => { document.body.dataset.fixtureNotice = "Best for this visit; could not save."; });
+  await page.locator("#primary").click();
+  await expect(page.locator("#live")).toHaveText("Paused — manual. Resume when ready. Best for this visit; could not save.");
+  await expect(page.locator("#storage")).toHaveText("Best for this visit; could not save.");
+  await page.clock.runFor(1000);
+  await expect(page.locator("#live")).toHaveText("Paused — manual. Resume when ready. Best for this visit; could not save.");
 });

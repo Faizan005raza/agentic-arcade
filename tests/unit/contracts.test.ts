@@ -285,6 +285,28 @@ describe("S6 tick policy", () => {
     expect(s.move).toHaveBeenCalledOnce();
     expect(s.delay()).toBe(200);
   });
+  it("retains timer B cancellation after stale A fires across stop/start", () => {
+    let id = 0;
+    const pending = new Map<number, () => void>();
+    const move = vi.fn(), stall = vi.fn();
+    const ticker = new Ticker({
+      now: () => 0,
+      schedule: (fn) => { pending.set(++id, fn); return id; },
+      cancel: (handle) => { pending.delete(handle as number); },
+    }, move, stall);
+    ticker.start();
+    const staleA = pending.get(1)!;
+    ticker.stop();
+    expect(pending.size).toBe(0);
+    ticker.start();
+    const timerB = pending.get(2);
+    staleA();
+    expect(pending.get(2)).toBe(timerB);
+    expect(move).not.toHaveBeenCalled();
+    expect(stall).not.toHaveBeenCalled();
+    ticker.stop();
+    expect(pending.size).toBe(0);
+  });
   it("pauses at +101 without catch-up, and stale callback cannot move", () => {
     const s = setup();
     s.ticker.start();

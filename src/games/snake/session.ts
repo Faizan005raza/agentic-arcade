@@ -45,10 +45,10 @@ export async function initialize(
         const old = state;
         state = engine.step(state, Math.random);
         if (state.score > old.score) deps.scores.observe(state.score);
-        render();
-        if (state.status === "lost" || state.status === "won") {
+        const terminal = state.status === "lost" || state.status === "won";
+        render(terminal ? `${state.status === "won" ? "You won" : "Game over"}. Final score ${state.score}.` : "");
+        if (terminal) {
           ticker.stop();
-          live.textContent = `${state.status === "won" ? "You won" : "Game over"}. Final score ${state.score}.`;
           status.focus();
         }
       }),
@@ -104,14 +104,17 @@ export async function initialize(
       ctx!.fill();
     }
   }
-  function render() {
+  function render(transition = "", announce = true, repeatNotice = false) {
     const scores = deps.scores.getSnapshot();
     get("score").textContent = String(state.score);
     get("best").textContent = String(scores.bestScore);
     get("storage").textContent = scores.notice;
-    if (scores.notice !== lastNotice) {
+    if (announce) {
+      // Publish once per action so a synchronous transition cannot erase a new notice.
+      const notice = repeatNotice || scores.notice !== lastNotice ? scores.notice : "";
       lastNotice = scores.notice;
-      if (lastNotice) live.textContent = lastNotice;
+      const message = [transition, notice].filter(Boolean).join(" ");
+      if (message) live.textContent = message;
     }
     status.textContent =
       state.status === "paused"
@@ -141,8 +144,7 @@ export async function initialize(
     if (state.status !== "running") return;
     ticker.stop();
     state = engine.pause(state, reason);
-    render();
-    live.textContent = `Paused — ${reason}. Resume when ready.`;
+    render(`Paused — ${reason}. Resume when ready.`);
   }
   function turn(direction: Direction) {
     const next = engine.enqueue(state, direction);
@@ -163,8 +165,7 @@ export async function initialize(
       state.status === "paused" ? engine.resume(state) : engine.start(state);
     if (next === state) return;
     state = next;
-    render();
-    live.textContent = "Running.";
+    render("Running.");
     ticker.start();
     if ((e as MouseEvent).detail === 0) play.focus();
   });
@@ -173,8 +174,7 @@ export async function initialize(
     state = engine.createReady(Math.random);
     sequence = 0;
     get("accepted").textContent = "Last accepted turn: —";
-    render();
-    live.textContent = "Ready. Start a new run.";
+    render("Ready. Start a new run.");
     primary.focus();
   });
   for (const button of root.querySelectorAll<HTMLButtonElement>("[data-dir]"))
@@ -238,18 +238,16 @@ export async function initialize(
   bind(get("cancel-reset"), "click", close);
   bind(get("confirm-reset"), "click", () => {
     const result = deps.scores.reset(state.score);
-    render();
+    render(`Saved best reset to ${result.bestScore}.`, true, true);
     close();
-    live.textContent =
-      result.notice || `Saved best reset to ${result.bestScore}.`;
   });
-  render();
+  render("", false);
   if (!scope.canCommit()) throw new Error("Expired attempt");
   return {
     dispose: scope.dispose,
     activate: () => {
       primary.focus();
-      live.textContent = "Ready. Start when ready.";
+      render("Ready. Start when ready.");
     },
   };
 }

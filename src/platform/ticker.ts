@@ -26,8 +26,8 @@ export class Ticker {
   private schedule(due: number, generation: number) {
     this.handle = this.clock.schedule(
       () => {
-        this.handle = undefined;
         if (!this.active || generation !== this.generation) return;
+        this.handle = undefined;
         const now = this.clock.now();
         if (now < due) {
           this.schedule(due, generation);
