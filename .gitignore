@@ -10,3 +10,5 @@ evidence/input-frames.zip
 evidence/prior/*.zip
 evidence/input-frames-*.zip
 evidence/candidate-dist.zip
+
+evidence/performance-full-viewport.json

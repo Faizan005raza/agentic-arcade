@@ -1,0 +1,35 @@
+- main:
+  - link "← Back to games":
+    - /url: "#/"
+  - heading "Classic Snake" [level=1]
+  - text: Score
+  - strong: "0"
+  - text: Local best
+  - strong: "0"
+  - group "Snake gameplay":
+    - img "Snake playing board"
+    - heading "Paused — manual" [level=2]
+    - paragraph: "Last accepted turn: —"
+    - button "Resume"
+    - button "Restart"
+    - button "↑ Up"
+    - button "← Left"
+    - button "↓ Down"
+    - button "→ Right"
+    - button "Show paused board details"
+    - paragraph: Heading right. Length 3. Head (8, 8). Food (10, 3).
+  - complementary:
+    - heading "How to play" [level=2]
+    - paragraph: Eat the diamond. Grow your snake. Beat your best.
+    - list:
+      - listitem: Arrow keys or W/A/S/D, or direction buttons.
+      - listitem: One cell every 200 ms. Food earns 10 points.
+      - listitem: Walls and your body end the run. Fill all 256 cells to win.
+      - listitem: Queue up to two turns. Accepted turns execute on subsequent ticks.
+      - listitem: P or Escape pauses from gameplay. Resume explicitly after interruptions.
+    - paragraph: Real-time play requires seeing the board. Controls and text status are accessible; there is no independent nonvisual mode.
+    - heading "Your local best" [level=2]
+    - paragraph: Scores stay in this browser profile and origin. Private mode, clearing data or browser policy may remove them. No cloud save or cross-device recovery. Tabs can race; the surviving saved record is read on reload.
+    - button "Reset saved best"
+  - paragraph
+  - status: Paused — manual. Resume when ready.
