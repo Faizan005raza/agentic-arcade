@@ -367,7 +367,7 @@ test("storage notice and lifecycle share one publication without tick or input c
   await expect(page.locator("#live")).toHaveText("Paused — manual. Resume when ready.");
   await page.locator("#reset").click();
   await page.locator("#confirm-reset").click();
-  const reset = "Saved best reset to 0. Reset for this visit; prior saved best may return on reload.";
+  const reset = "Reset for this visit; prior saved best may return on reload.";
   await expect(page.locator("#live")).toHaveText(reset);
   await page.locator("#reset").click();
   await page.locator("#confirm-reset").click();

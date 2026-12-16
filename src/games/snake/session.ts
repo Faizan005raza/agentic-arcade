@@ -238,7 +238,7 @@ export async function initialize(
   bind(get("cancel-reset"), "click", close);
   bind(get("confirm-reset"), "click", () => {
     const result = deps.scores.reset(state.score);
-    render(`Saved best reset to ${result.bestScore}.`, true, true);
+    render(result.notice ? "" : `Saved best reset to ${result.bestScore}.`, true, true);
     close();
   });
   render("", false);
