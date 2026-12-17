@@ -186,6 +186,7 @@ test("pending initialization times out and late continuation cannot revive aband
   page,
 }) => {
   await page.clock.install();
+  await page.clock.pauseAt(new Date());
   await page.route("**/snake-*.js?*", async (route) => {
     await route.fulfill({
       contentType: "text/javascript",

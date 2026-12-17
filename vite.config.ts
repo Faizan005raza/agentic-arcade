@@ -1,2 +1,3 @@
+import process from "node:process";
 import { defineConfig } from "vite";
-export default defineConfig({ base: "/agentic-arcade/" });
+export default defineConfig({ base: process.env.VERCEL ? "/" : "/agentic-arcade/" });
