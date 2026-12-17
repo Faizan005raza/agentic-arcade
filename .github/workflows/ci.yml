@@ -12,6 +12,11 @@ jobs:
   verify:
     if: github.event.repository.private == false
     runs-on: ubuntu-24.04
+    strategy:
+      matrix:
+        hosting: [pages, vercel]
+    env:
+      VERCEL: ${{ matrix.hosting == 'vercel' && '1' || '' }}
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
